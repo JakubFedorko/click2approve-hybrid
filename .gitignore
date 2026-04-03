@@ -3,3 +3,7 @@
 
 # Ignore the filestorage directory where uploaded files are stored during development
 filestorage
+
+# Functions build artifacts
+functions/Click2Approve.Functions/obj/
+functions/Click2Approve.Functions/bin/
