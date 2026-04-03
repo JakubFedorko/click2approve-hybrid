@@ -6,7 +6,8 @@
 2. [Demo.](#demo)
 3. [How to run locally.](#how-to-run-locally)
 4. [How to host on-premises.](#how-to-host-on-premises)
-5. [Architecture and design decisions.](#architecture-and-design-decisions)
+5. [Hybrid Azure implementation branch strategy.](#hybrid-azure-implementation-branch-strategy)
+6. [Architecture and design decisions.](#architecture-and-design-decisions)
 
 # Product Overview
 
@@ -95,6 +96,21 @@ Welcome to the `click2approve` service! 🎉🎉🎉
 The same Docker-based setup can be used as a foundation: run the containers on your own servers, place the UI and API behind your internal load balancer or reverse proxy, and persist the database volume on managed storage. The steps above cover a local run, but the approach is identical for an on-prem deployment with your environment-specific networking, DNS, and TLS configuration.
 
 For production on-prem, consider using a dedicated VM or Kubernetes node pool, configuring externalized secrets for database credentials and email settings, and enabling regular backups for the database volume. These details depend on your infrastructure, so adapt them to your internal standards.
+
+# Hybrid Azure Implementation Branch Strategy
+
+This repository is prepared for a thesis-aligned migration workflow:
+
+- `original`: baseline click2approve solution
+- `serverless-solution`: selective hybrid serverless migration on Azure
+
+Detailed implementation playbook is in [docs/azure-hybrid-implementation-tutorial.md](docs/azure-hybrid-implementation-tutorial.md).
+
+Infrastructure artifacts:
+
+- CLI provisioning script: [infra/cli/provision.ps1](infra/cli/provision.ps1)
+- Bicep template: [infra/bicep/main.bicep](infra/bicep/main.bicep)
+- Functions scaffold: [functions/Click2Approve.Functions](functions/Click2Approve.Functions)
 
 # Architecture and Design Decisions
 
