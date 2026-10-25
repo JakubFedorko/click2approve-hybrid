@@ -1,0 +1,12 @@
+# Runs the stack locally but connects the API to the Azure resources from infra/bicep/main.bicep,
+# so approval notifications flow through Azure Service Bus to the deployed Function App.
+#
+#   $env:SERVICEBUS_CONNECTION = az servicebus namespace authorization-rule keys list `
+#       -g <rg> --namespace-name <namespace> -n click2approve-app --query primaryConnectionString -o tsv
+#   $env:BLOB_CONNECTION = az storage account show-connection-string -g <rg> -n <storage> -o tsv   # optional
+#   docker compose -f docker-compose.yaml -f docker-compose.azure.yaml up -d --build
+services:
+  api:
+    environment:
+      - ServiceBusConnection=${SERVICEBUS_CONNECTION:?set SERVICEBUS_CONNECTION}
+      - BlobStorage__ConnectionString=${BLOB_CONNECTION:-}

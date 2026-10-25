@@ -110,7 +110,18 @@ Infrastructure artifacts:
 
 - CLI provisioning script: [infra/cli/provision.ps1](infra/cli/provision.ps1)
 - Bicep template: [infra/bicep/main.bicep](infra/bicep/main.bicep)
-- Functions scaffold: [functions/Click2Approve.Functions](functions/Click2Approve.Functions)
+- Functions project: [functions/Click2Approve.Functions](functions/Click2Approve.Functions) (includes a `Dockerfile` for local end-to-end runs)
+
+Running the local API against the deployed Azure resources (Service Bus, Blob Storage):
+
+```powershell
+$env:SERVICEBUS_CONNECTION = az servicebus namespace authorization-rule keys list -g <rg> --namespace-name <namespace> -n click2approve-app --query primaryConnectionString -o tsv
+$env:BLOB_CONNECTION = az storage account show-connection-string -g <rg> -n <storage> -o tsv   # optional
+docker compose -f docker-compose.yaml -f docker-compose.azure.yaml up -d --build
+cd functions/Click2Approve.Functions; func azure functionapp publish <functionApp>
+```
+
+For local development, copy `functions/Click2Approve.Functions/local.settings.example.json` to `local.settings.json` (git-ignored) and fill in your own connection strings.
 
 # Architecture and Design Decisions
 
