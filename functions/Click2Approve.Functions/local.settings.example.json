@@ -3,7 +3,7 @@
   "Values": {
     "AzureWebJobsStorage": "UseDevelopmentStorage=true",
     "FUNCTIONS_WORKER_RUNTIME": "dotnet-isolated",
-    "ServiceBusConnection": "",
+    "ServiceBusConnection": "<Service Bus connection string with Listen+Send rights>",
     "Email:ConnectionString": "",
     "Email:FromAddress": "no-reply@example.com"
   },

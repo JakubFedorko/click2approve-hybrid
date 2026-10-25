@@ -7,3 +7,4 @@ filestorage
 # Functions build artifacts
 functions/Click2Approve.Functions/obj/
 functions/Click2Approve.Functions/bin/
+functions/Click2Approve.Functions/local.settings.json
