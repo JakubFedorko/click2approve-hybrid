@@ -1,4 +1,5 @@
 using Azure.Communication.Email;
+using Microsoft.Extensions.Configuration;
 
 namespace Click2Approve.Functions.Services;
 
