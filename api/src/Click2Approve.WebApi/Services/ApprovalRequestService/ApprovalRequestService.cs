@@ -1,11 +1,10 @@
 using Click2Approve.WebApi.Exceptions;
 using Click2Approve.WebApi.Helpers;
 using Click2Approve.WebApi.Models;
-using Click2Approve.WebApi.Models.Auxiliary;
 using Click2Approve.WebApi.Models.DTOs;
 using Click2Approve.WebApi.Persistence;
 using Click2Approve.WebApi.Services.AuditLogService;
-using Click2Approve.WebApi.Services.EmailService;
+using Click2Approve.WebApi.Services.ServiceBusPublisher;
 using Microsoft.EntityFrameworkCore;
 
 namespace Click2Approve.WebApi.Services.ApprovalRequestService;
@@ -15,12 +14,12 @@ namespace Click2Approve.WebApi.Services.ApprovalRequestService;
 /// </summary>
 public class ApprovalRequestService(ApiDbContext db,
     IAuditLogService auditLogService,
-    IEmailService emailService,
+    IServiceBusPublisher serviceBusPublisher,
     IConfiguration configuration) : IApprovalRequestService
 {
     private readonly ApiDbContext _db = db;
     private readonly IAuditLogService _auditLogService = auditLogService;
-    private readonly IEmailService _emailService = emailService;
+    private readonly IServiceBusPublisher _serviceBusPublisher = serviceBusPublisher;
     private readonly IConfiguration _configuration = configuration;
 
     /// <summary>
@@ -70,7 +69,7 @@ public class ApprovalRequestService(ApiDbContext db,
             cancellationToken
         );
 
-        // Notify approvers via email.
+        // Notify approvers via Service Bus queue.
         foreach (var email in payload.Emails)
         {
             var sentHeadingTemplate = _configuration["Email:Templates:ApprovalRequestSentHeading"]!;
@@ -79,19 +78,29 @@ public class ApprovalRequestService(ApiDbContext db,
             var sentSubject = _configuration["Email:Templates:ApprovalRequestSentSubject"]!;
             var sentLink = $"{_configuration["UI:BaseUrl"]}/inbox";
 
-            await _emailService.SendAsync(new EmailMessage
-            {
-                ToAddress = email.ToLower(),
-                Subject = sentSubject,
-                Body = EmailHelpers.BuildHtmlEmail(
+            await _serviceBusPublisher.PublishNotificationAsync(
+                $"{newApprovalRequest.Entity.Id}-created-{email}",
+                email.ToLower(),
+                sentSubject,
+                EmailHelpers.BuildHtmlEmail(
                     sentHeadingTemplate,
                     string.Format(sentMessageTemplate,
                         newApprovalRequest.Entity.Author.ToLower(),
                         string.Join(", ", newApprovalRequest.Entity.UserFiles.Select(f => f.Name))),
                     sentLink,
-                    sentLinkText)
-            }, cancellationToken);
+                    sentLinkText),
+                cancellationToken);
         }
+
+        // Publish workflow event.
+        await _serviceBusPublisher.PublishWorkflowEventAsync(
+            $"{newApprovalRequest.Entity.Id}-submitted",
+            "RequestSubmitted",
+            newApprovalRequest.Entity.Id,
+            user.NormalizedEmail!,
+            newApprovalRequest.Entity.Author,
+            null,
+            cancellationToken);
     }
 
     /// <summary>
@@ -115,7 +124,7 @@ public class ApprovalRequestService(ApiDbContext db,
             cancellationToken
         );
 
-        // Notify approvers via email.
+        // Notify approvers via Service Bus queue.
         foreach (var email in approvalRequest.Approvers)
         {
             var deletedHeadingTemplate = _configuration["Email:Templates:ApprovalRequestDeletedHeading"]!;
@@ -124,19 +133,29 @@ public class ApprovalRequestService(ApiDbContext db,
             var deletedSubject = _configuration["Email:Templates:ApprovalRequestDeletedSubject"]!;
             var deletedLink = $"{_configuration["UI:BaseUrl"]}/inbox";
 
-            await _emailService.SendAsync(new EmailMessage
-            {
-                ToAddress = email.ToLower(),
-                Subject = deletedSubject,
-                Body = EmailHelpers.BuildHtmlEmail(
+            await _serviceBusPublisher.PublishNotificationAsync(
+                $"{approvalRequest.Id}-deleted-{email}",
+                email.ToLower(),
+                deletedSubject,
+                EmailHelpers.BuildHtmlEmail(
                     deletedHeadingTemplate,
                     string.Format(deletedMessageTemplate,
                         approvalRequest.Author.ToLower(),
                         string.Join(", ", approvalRequest.UserFiles.Select(f => f.Name))),
                     deletedLink,
-                    deletedLinkText)
-            }, cancellationToken);
+                    deletedLinkText),
+                cancellationToken);
         }
+
+        // Publish workflow event.
+        await _serviceBusPublisher.PublishWorkflowEventAsync(
+            $"{id}-deleted",
+            "RequestDeleted",
+            id,
+            user.NormalizedEmail!,
+            approvalRequest.Author,
+            null,
+            cancellationToken);
     }
 
     /// <summary>
@@ -209,25 +228,51 @@ public class ApprovalRequestService(ApiDbContext db,
             cancellationToken
         );
 
-        // Notify requester via email.
+        // Notify requester via Service Bus queue.
         var reviewedHeadingTemplate = _configuration["Email:Templates:ApprovalRequestReviewedHeading"]!;
         var reviewedMessageTemplate = _configuration["Email:Templates:ApprovalRequestReviewedMessage"]!;
         var reviewedLinkText = _configuration["Email:Templates:ApprovalRequestReviewedLinkText"]!;
         var reviewedSubject = _configuration["Email:Templates:ApprovalRequestReviewedSubject"]!;
         var reviewedLink = $"{_configuration["UI:BaseUrl"]}/sent";
 
-        await _emailService.SendAsync(new EmailMessage
-        {
-            ToAddress = approvalRequestTask.ApprovalRequest.Author.ToLower(),
-            Subject = reviewedSubject,
-            Body = EmailHelpers.BuildHtmlEmail(
+        await _serviceBusPublisher.PublishNotificationAsync(
+            $"{approvalRequestTask.Id}-reviewed-{user.NormalizedEmail}",
+            approvalRequestTask.ApprovalRequest.Author.ToLower(),
+            reviewedSubject,
+            EmailHelpers.BuildHtmlEmail(
                 reviewedHeadingTemplate,
                 string.Format(reviewedMessageTemplate,
                     user.Email!.ToLower(),
                     string.Join(", ", approvalRequestTask.ApprovalRequest.UserFiles.Select(f => f.Name))),
                 reviewedLink,
-                reviewedLinkText)
-        }, cancellationToken);
+                reviewedLinkText),
+            cancellationToken);
+
+        // Publish workflow event.
+        var eventType = payload.Status == ApprovalStatus.Approved ? "TaskApproved" : "TaskRejected";
+        await _serviceBusPublisher.PublishWorkflowEventAsync(
+            $"{approvalRequestTask.ApprovalRequest.Id}-{eventType.ToLower()}-{approvalRequestTask.Id}",
+            eventType,
+            approvalRequestTask.ApprovalRequest.Id,
+            user.NormalizedEmail!,
+            approvalRequestTask.ApprovalRequest.Author,
+            null,
+            cancellationToken);
+
+        // If the entire request is now completed, publish a completion event.
+        if (approvalRequestTask.ApprovalRequest.Status != ApprovalStatus.Submitted)
+        {
+            var completionType = approvalRequestTask.ApprovalRequest.Status == ApprovalStatus.Approved
+                ? "RequestCompleted" : "RequestRejected";
+            await _serviceBusPublisher.PublishWorkflowEventAsync(
+                $"{approvalRequestTask.ApprovalRequest.Id}-{completionType.ToLower()}",
+                completionType,
+                approvalRequestTask.ApprovalRequest.Id,
+                user.NormalizedEmail!,
+                approvalRequestTask.ApprovalRequest.Author,
+                null,
+                cancellationToken);
+        }
     }
 
     /// <summary>

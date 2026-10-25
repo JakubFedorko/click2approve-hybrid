@@ -1,10 +1,13 @@
 using System.Text.Json.Serialization;
+using Azure.Messaging.ServiceBus;
+using Azure.Storage.Blobs;
 using Click2Approve.WebApi.Extensions;
 using Click2Approve.WebApi.Middlewares;
 using Click2Approve.WebApi.Models;
 using Click2Approve.WebApi.Persistence;
 using Click2Approve.WebApi.Services.ApprovalRequestService;
 using Click2Approve.WebApi.Services.AuditLogService;
+using Click2Approve.WebApi.Services.ServiceBusPublisher;
 using Click2Approve.WebApi.Services.StoreService;
 using Click2Approve.WebApi.Services.UserFileService;
 using Hangfire;
@@ -34,7 +37,31 @@ builder.Services.AddSwagger();
 builder.Services.AddScoped<IAuditLogService, AuditLogService>();
 builder.Services.AddScoped<IUserFileService, UserFileService>();
 builder.Services.AddScoped<IApprovalRequestService, ApprovalRequestService>();
-builder.Services.AddScoped<IStoreService, StoreService>();
+
+// Use BlobStoreService when BlobStorage is configured; otherwise fall back to local filesystem.
+var blobConnectionString = builder.Configuration["BlobStorage:ConnectionString"];
+if (!string.IsNullOrEmpty(blobConnectionString))
+{
+    var containerName = builder.Configuration["BlobStorage:ContainerName"] ?? "user-files";
+    builder.Services.AddSingleton(new BlobContainerClient(blobConnectionString, containerName));
+    builder.Services.AddScoped<IStoreService, BlobStoreService>();
+}
+else
+{
+    builder.Services.AddScoped<IStoreService, StoreService>();
+}
+
+// Use ServiceBusPublisher when ServiceBusConnection is configured; otherwise fall back to stub.
+var serviceBusConnectionString = builder.Configuration["ServiceBusConnection"];
+if (!string.IsNullOrEmpty(serviceBusConnectionString))
+{
+    builder.Services.AddSingleton(new ServiceBusClient(serviceBusConnectionString));
+    builder.Services.AddSingleton<IServiceBusPublisher, Click2Approve.WebApi.Services.ServiceBusPublisher.ServiceBusPublisher>();
+}
+else
+{
+    builder.Services.AddSingleton<IServiceBusPublisher, Click2Approve.WebApi.Services.ServiceBusPublisher.ServiceBusPublisherStub>();
+}
 
 var app = builder.Build();
 
