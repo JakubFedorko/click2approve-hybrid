@@ -13,6 +13,7 @@ public class ApiDbContext(DbContextOptions options) : IdentityDbContext<AppUser>
     public DbSet<ApprovalRequestTask> ApprovalRequestTasks { get; set; }
     public DbSet<AuditLogEntry> AuditLogEntries { get; set; }
     public DbSet<UserFile> UserFiles { get; set; }
+    public DbSet<OutboxMessage> OutboxMessages { get; set; }
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
@@ -23,5 +24,9 @@ public class ApiDbContext(DbContextOptions options) : IdentityDbContext<AppUser>
 
         modelBuilder.Entity<ApprovalRequestTask>()
             .HasIndex(t => new { t.Approver, t.Status });
+
+        // The relay reads unsent messages in insertion order: WHERE SentAtUtc IS NULL ORDER BY Id.
+        modelBuilder.Entity<OutboxMessage>()
+            .HasIndex(m => new { m.SentAtUtc, m.Id });
     }
 }

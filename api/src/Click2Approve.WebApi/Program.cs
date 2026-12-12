@@ -1,5 +1,4 @@
 using System.Text.Json.Serialization;
-using Azure.Messaging.ServiceBus;
 using Azure.Storage.Blobs;
 using Click2Approve.WebApi.Extensions;
 using Click2Approve.WebApi.Middlewares;
@@ -7,11 +6,12 @@ using Click2Approve.WebApi.Models;
 using Click2Approve.WebApi.Persistence;
 using Click2Approve.WebApi.Services.ApprovalRequestService;
 using Click2Approve.WebApi.Services.AuditLogService;
-using Click2Approve.WebApi.Services.ServiceBusPublisher;
+using Click2Approve.WebApi.Services.Outbox;
 using Click2Approve.WebApi.Services.StoreService;
 using Click2Approve.WebApi.Services.UserFileService;
 using Hangfire;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.Options;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -51,17 +51,8 @@ else
     builder.Services.AddScoped<IStoreService, StoreService>();
 }
 
-// Use ServiceBusPublisher when ServiceBusConnection is configured; otherwise fall back to stub.
-var serviceBusConnectionString = builder.Configuration["ServiceBusConnection"];
-if (!string.IsNullOrEmpty(serviceBusConnectionString))
-{
-    builder.Services.AddSingleton(new ServiceBusClient(serviceBusConnectionString));
-    builder.Services.AddSingleton<IServiceBusPublisher, Click2Approve.WebApi.Services.ServiceBusPublisher.ServiceBusPublisher>();
-}
-else
-{
-    builder.Services.AddSingleton<IServiceBusPublisher, Click2Approve.WebApi.Services.ServiceBusPublisher.ServiceBusPublisherStub>();
-}
+// Transactional outbox or direct publishing, see Reliability:Outbox in appsettings.json.
+builder.Services.AddPublishingServices(builder.Configuration);
 
 var app = builder.Build();
 
@@ -71,6 +62,10 @@ using (var scope = app.Services.CreateScope())
 {
     var db = scope.ServiceProvider.GetRequiredService<ApiDbContext>();
     db.Database.EnsureCreated();
+    if (app.Services.GetRequiredService<IOptions<OutboxOptions>>().Value.Enabled)
+    {
+        OutboxSchema.EnsureTable(db);
+    }
 }
 
 var allowedOrigins = builder.Configuration.GetSection("AllowedOrigins").Get<string[]>();

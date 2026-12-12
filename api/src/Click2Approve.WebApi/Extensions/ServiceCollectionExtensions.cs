@@ -1,9 +1,12 @@
 using System.Net;
 using System.Net.Mail;
 using Azure.Core;
+using Azure.Messaging.ServiceBus;
 using Click2Approve.WebApi.Models;
 using Click2Approve.WebApi.Persistence;
 using Click2Approve.WebApi.Services.EmailService;
+using Click2Approve.WebApi.Services.Outbox;
+using Click2Approve.WebApi.Services.ServiceBusPublisher;
 using FluentEmail.Core.Interfaces;
 using FluentEmail.Smtp;
 using Hangfire;
@@ -11,7 +14,9 @@ using Hangfire.MemoryStorage;
 using Microsoft.AspNetCore.Authentication.BearerToken;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.Extensions.Azure;
+using Microsoft.Extensions.Options;
 using Microsoft.OpenApi;
+using DirectServiceBusPublisher = Click2Approve.WebApi.Services.ServiceBusPublisher.ServiceBusPublisher;
 
 namespace Click2Approve.WebApi.Extensions;
 
@@ -20,6 +25,45 @@ namespace Click2Approve.WebApi.Extensions;
 /// </summary>
 public static class ServiceCollectionExtensions
 {
+    /// <summary>
+    /// Adds the publishing of notifications and workflow events (configuration section Reliability:Outbox).
+    /// Enabled = true: transactional outbox, i.e. the messages are committed with the data and the relay
+    /// sends them. Enabled = false: direct publishing inside the request (first iteration).
+    /// Without ServiceBusConnection, the stub publisher or the logging transport replaces Service Bus.
+    /// </summary>
+    public static IServiceCollection AddPublishingServices(this IServiceCollection services, IConfiguration configuration)
+    {
+        var serviceBusConnectionString = configuration["ServiceBusConnection"];
+        var serviceBusConfigured = !string.IsNullOrEmpty(serviceBusConnectionString);
+        if (serviceBusConfigured)
+        {
+            // Created by the container, which disposes it, and with it every sender, when the application stops.
+            services.AddSingleton(_ => new ServiceBusClient(serviceBusConnectionString));
+            services.AddSingleton<DirectServiceBusPublisher>();
+            services.AddSingleton<IOutboxTransport, ServiceBusOutboxTransport>();
+        }
+        else
+        {
+            services.AddSingleton<ServiceBusPublisherStub>();
+            services.AddSingleton<IOutboxTransport, LoggingOutboxTransport>();
+        }
+        services.Configure<OutboxOptions>(configuration.GetSection(OutboxOptions.SectionName));
+        services.AddSingleton<OutboxSignal>();
+        services.AddScoped<OutboxPublisher>();
+        // Chosen per request from the options, so configuration overrides (tests) apply. A scope disposes every
+        // disposable object that its factory returns, so the singleton publishers must not be disposable.
+        services.AddScoped<IServiceBusPublisher>(provider =>
+            provider.GetRequiredService<IOptions<OutboxOptions>>().Value.Enabled
+                ? provider.GetRequiredService<OutboxPublisher>()
+                : serviceBusConfigured
+                    ? provider.GetRequiredService<DirectServiceBusPublisher>()
+                    : provider.GetRequiredService<ServiceBusPublisherStub>());
+        // The relay is registered always and returns at once when the outbox or the relay is disabled.
+        services.AddSingleton<OutboxRelay>();
+        services.AddHostedService(provider => provider.GetRequiredService<OutboxRelay>());
+        return services;
+    }
+
     /// <summary>
     /// Adds and configures AuthN/Z services to the service collection.
     /// </summary>

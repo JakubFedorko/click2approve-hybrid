@@ -9,6 +9,11 @@ public class ServiceBusPublisherStub(ILogger<ServiceBusPublisherStub> logger) : 
 {
     private readonly ILogger<ServiceBusPublisherStub> _logger = logger;
 
+    public Task<IPublishScope> BeginAsync(CancellationToken cancellationToken)
+    {
+        return Task.FromResult<IPublishScope>(NoopPublishScope.Instance);
+    }
+
     public Task PublishNotificationAsync(string correlationId, string recipientEmail, string subject, string htmlBody, CancellationToken cancellationToken)
     {
         _logger.LogWarning("ServiceBus not configured. Skipping notification {CorrelationId} to {Recipient}.", correlationId, recipientEmail);

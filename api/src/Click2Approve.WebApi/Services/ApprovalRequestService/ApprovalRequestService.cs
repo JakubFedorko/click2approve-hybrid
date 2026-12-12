@@ -36,6 +36,10 @@ public class ApprovalRequestService(ApiDbContext db,
         var normalizedEmails = payload.Emails.Select(e => e.ToUpper()).ToList();
         var utcNow = DateTime.UtcNow;
 
+        // With the transactional outbox, the request, its tasks, the audit entry and the outgoing
+        // messages are committed in one transaction; with direct publishing, the scope does nothing.
+        await using var publishScope = await _serviceBusPublisher.BeginAsync(cancellationToken);
+
         // Add request.
         var newApprovalRequest = await _db.ApprovalRequests.AddAsync(new ApprovalRequest
         {
@@ -101,6 +105,8 @@ public class ApprovalRequestService(ApiDbContext db,
             newApprovalRequest.Entity.Author,
             null,
             cancellationToken);
+
+        await publishScope.CompleteAsync(cancellationToken);
     }
 
     /// <summary>
@@ -113,6 +119,9 @@ public class ApprovalRequestService(ApiDbContext db,
             .Include(r => r.UserFiles)
             .FirstAsync(r => r.Id == id && r.Author == user.NormalizedEmail, cancellationToken);
         var approvalRequestJson = approvalRequest.ToString();
+
+        // Deletion, audit entry and notifications are committed together (see SubmitApprovalRequestAsync).
+        await using var publishScope = await _serviceBusPublisher.BeginAsync(cancellationToken);
         _db.ApprovalRequests.Remove(approvalRequest);
         await _db.SaveChangesAsync(cancellationToken);
 
@@ -156,6 +165,8 @@ public class ApprovalRequestService(ApiDbContext db,
             approvalRequest.Author,
             null,
             cancellationToken);
+
+        await publishScope.CompleteAsync(cancellationToken);
     }
 
     /// <summary>
@@ -196,6 +207,10 @@ public class ApprovalRequestService(ApiDbContext db,
         {
             throw new TaskAlreadyCompletedException();
         }
+
+        // Task completion, audit entry, notification and events are committed together
+        // (see SubmitApprovalRequestAsync).
+        await using var publishScope = await _serviceBusPublisher.BeginAsync(cancellationToken);
 
         // Complete approval request task.
         approvalRequestTask.Status = payload.Status;
@@ -273,6 +288,8 @@ public class ApprovalRequestService(ApiDbContext db,
                 null,
                 cancellationToken);
         }
+
+        await publishScope.CompleteAsync(cancellationToken);
     }
 
     /// <summary>
