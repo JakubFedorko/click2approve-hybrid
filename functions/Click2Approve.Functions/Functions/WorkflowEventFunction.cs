@@ -1,3 +1,4 @@
+using Azure.Messaging.ServiceBus;
 using Click2Approve.Functions.Models;
 using Click2Approve.Functions.Services;
 using Microsoft.Azure.Functions.Worker;
@@ -5,16 +6,47 @@ using Microsoft.Extensions.Logging;
 
 namespace Click2Approve.Functions.Functions;
 
-public class WorkflowEventFunction(INotificationPublisher notificationPublisher, ILogger<WorkflowEventFunction> logger)
+public class WorkflowEventFunction(INotificationPublisher notificationPublisher, RetryScheduler retryScheduler, ILogger<WorkflowEventFunction> logger)
 {
+    public const string QueueName = "workflow-events";
+
     private readonly INotificationPublisher _notificationPublisher = notificationPublisher;
+    private readonly RetryScheduler _retryScheduler = retryScheduler;
     private readonly ILogger<WorkflowEventFunction> _logger = logger;
 
+    // Settles the message itself, like NotificationFunction, so that failures are retried with back-off.
     [Function("ProcessWorkflowEvent")]
     public async Task Run(
-        [ServiceBusTrigger("workflow-events", Connection = "ServiceBusConnection")]
-        WorkflowEvent workflowEvent,
+        [ServiceBusTrigger(QueueName, Connection = "ServiceBusConnection", AutoCompleteMessages = false)]
+        ServiceBusReceivedMessage message,
+        ServiceBusMessageActions messageActions,
         FunctionContext context)
+    {
+        var workflowEvent = await MessageBody.ReadOrDeadLetterAsync<WorkflowEvent>(message, messageActions, _logger, context.CancellationToken);
+        if (workflowEvent is null)
+        {
+            return;
+        }
+
+        try
+        {
+            await HandleAsync(workflowEvent, context);
+        }
+        catch (Exception ex) when (_retryScheduler.Enabled && !context.CancellationToken.IsCancellationRequested)
+        {
+            await _retryScheduler.RetryLaterAsync(QueueName, message, messageActions, ex, context.CancellationToken);
+            return;
+        }
+        catch
+        {
+            // Without back-off (first iteration): immediate redelivery by Service Bus.
+            await messageActions.AbandonMessageAsync(message);
+            throw;
+        }
+        await messageActions.CompleteMessageAsync(message, context.CancellationToken);
+    }
+
+    private async Task HandleAsync(WorkflowEvent workflowEvent, FunctionContext context)
     {
         _logger.LogInformation("Processing workflow event {EventType} for request {RequestId} (correlation: {CorrelationId})",
             workflowEvent.EventType,

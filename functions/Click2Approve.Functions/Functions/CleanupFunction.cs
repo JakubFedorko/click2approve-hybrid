@@ -10,7 +10,9 @@ public class CleanupFunction(DatabaseSettings databaseSettings, ILogger<CleanupF
     private readonly DatabaseSettings _databaseSettings = databaseSettings;
     private readonly ILogger<CleanupFunction> _logger = logger;
 
+    // Runtime retry policy for timer triggers; the UPDATE statements are idempotent, so a repeated run is safe.
     [Function("CleanupExpiredRequests")]
+    [ExponentialBackoffRetry(3, "00:00:30", "00:05:00")]
     public async Task Run([TimerTrigger("0 0 2 * * 0")] TimerInfo timerInfo)
     {
         _logger.LogInformation("Cleanup timer fired at {UtcNow}", DateTime.UtcNow);

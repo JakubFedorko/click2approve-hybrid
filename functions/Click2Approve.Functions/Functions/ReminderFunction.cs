@@ -12,7 +12,11 @@ public class ReminderFunction(INotificationPublisher notificationPublisher, Data
     private readonly DatabaseSettings _databaseSettings = databaseSettings;
     private readonly ILogger<ReminderFunction> _logger = logger;
 
+    // Timer triggers are covered by the runtime's retry policies: a failed run (for example, the database
+    // is briefly unavailable) is repeated with growing delays. Reminders keep their deterministic
+    // correlation IDs, so a repeated run does not send a second copy (duplicate detection).
     [Function("SendReminders")]
+    [ExponentialBackoffRetry(3, "00:00:30", "00:05:00")]
     public async Task Run([TimerTrigger("0 0 8 * * *")] TimerInfo timerInfo, FunctionContext context)
     {
         _logger.LogInformation("Reminder timer fired at {UtcNow}", DateTime.UtcNow);

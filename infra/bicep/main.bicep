@@ -208,6 +208,12 @@ var baseAppSettings = [
     name: 'Email__FromAddress'
     value: emailFromAddress
   }
+  {
+    // Retry with back-off: failed messages are rescheduled with growing delays (30 s, 1, 2, 4, 8, 10 min ...)
+    // instead of being redelivered immediately; the e-mail SDK then does not retry by itself.
+    name: 'Reliability__RetryBackoff__Enabled'
+    value: 'true'
+  }
 ]
 
 var databaseAppSettings = empty(databaseConnectionString) ? [] : [
