@@ -8,6 +8,7 @@ FROM mcr.microsoft.com/dotnet/aspnet:10.0
 WORKDIR /app
 COPY --from=build-env /app/out .
 COPY ./wait-for-it.sh .
+RUN sed -i 's/\r$//' wait-for-it.sh
 RUN chmod +x wait-for-it.sh
 
 CMD ["dotnet", "Click2Approve.WebApi.dll"]
