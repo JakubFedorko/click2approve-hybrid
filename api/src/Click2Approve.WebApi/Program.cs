@@ -21,10 +21,14 @@ builder.Services.AddControllers()
         options.JsonSerializerOptions.ReferenceHandler = ReferenceHandler.IgnoreCycles;
     });
 builder.Services.AddCors();
+// ServerVersion.AutoDetect opens a database connection; inside the options action it would run for every
+// DbContext, i.e. on every request. Detect the server version once per process instead.
+ServerVersion? mySqlServerVersion = null;
 builder.Services.AddDbContext<ApiDbContext>(options =>
 {
     var connectionString = builder.Configuration.GetConnectionString("Default");
-    options.UseMySql(connectionString, ServerVersion.AutoDetect(connectionString));
+    mySqlServerVersion ??= ServerVersion.AutoDetect(connectionString);
+    options.UseMySql(connectionString, mySqlServerVersion);
 });
 // Use AddEmailServices() instead of AddAzureEmailServices() to switch to the SmtpEmailService implementation.
 builder.Services.AddAzureEmailServices(builder.Configuration);
