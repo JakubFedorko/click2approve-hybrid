@@ -1,0 +1,36 @@
+{
+    "$schema":  "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+    "contentVersion":  "1.0.0.0",
+    "parameters":  {
+                       "location":  {
+                                        "value":  "swedencentral"
+                                    },
+                       "image":  {
+                                     "value":  "crc2acii6flnv63l2g.azurecr.io/c2a/loadgen:202612131456"
+                                 },
+                       "envVars":  {
+                                       "value":  {
+                                                     "RUN_ID":  "cloud-final",
+                                                     "LEG":  "original",
+                                                     "TRIAL":  "rep3",
+                                                     "BASE_URL":  "https://app-c2a-api-cii6flnv63l2g.azurewebsites.net",
+                                                     "MOCK_URL":  "http://c2a-mock-cii6flnv63l2g.swedencentral.azurecontainer.io:8080",
+                                                     "MODE":  "rep",
+                                                     "SEED":  "1",
+                                                     "COLD_PROBE":  "0",
+                                                     "ID_OFFSET":  "10300000",
+                                                     "USER_COUNT":  "20",
+                                                     "APPROVERS":  "3",
+                                                     "WARMUP_RPS":  "10",
+                                                     "WARMUP_SECONDS":  "30",
+                                                     "LATENCY_RPS":  "2",
+                                                     "LATENCY_SECONDS":  "120",
+                                                     "CAPACITY_STEPS":  "5,10,20,40",
+                                                     "CAPACITY_SECONDS":  "60"
+                                                 }
+                                   },
+                       "dbName":  {
+                                      "value":  "c2a_original_rep3_151758"
+                                  }
+                   }
+}

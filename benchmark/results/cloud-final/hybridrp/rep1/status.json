@@ -1,0 +1,19 @@
+{
+  "status": "ok",
+  "leg": "hybridrp",
+  "trial": "rep1",
+  "mode": "rep",
+  "started_ms": 1797174119992,
+  "ended_ms": 1797174533941,
+  "base_url": "https://app-c2a-api-cii6flnv63l2g.azurewebsites.net",
+  "config": {
+    "capacity_steps": "5,10,20,40",
+    "capacity_seconds": 60,
+    "latency_rps": 2,
+    "latency_seconds": 120,
+    "approvers": 3,
+    "cold_probe": 0,
+    "id_offset": 30100000,
+    "database": "c2a_hybridrp_rep1_155929"
+  }
+}

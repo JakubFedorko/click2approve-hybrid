@@ -1,0 +1,4 @@
+leg,trial,idle_min,submit_ms,first_ms,last_ms,delivered,expected
+hybrid,rep1,36.2,344.8964935,8828.25,9833.25,6,6
+probe,probe1,25,349.1431325,241.0,1137.0,6,6
+probe,probe2,25,139.594146,220.0,328.0,6,6

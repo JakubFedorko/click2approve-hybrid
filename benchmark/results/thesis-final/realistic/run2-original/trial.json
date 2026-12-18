@@ -1,0 +1,202 @@
+﻿{
+    "arch":  "original",
+    "experiment":  "realistic",
+    "mode":  "realistic",
+    "run":  2,
+    "order":  3,
+    "config":  {
+                   "Preset":  "thorough",
+                   "UserCount":  20,
+                   "Approvers":  3,
+                   "WarmupRps":  10,
+                   "LatencyRps":  2,
+                   "DrainIdleSeconds":  20,
+                   "EmailDelayMs":  150,
+                   "BurstRps":  15,
+                   "BurstEmailDelayMs":  500,
+                   "RestartAfterSeconds":  2,
+                   "DurabilityIdleSeconds":  45,
+                   "OutageRps":  5,
+                   "SoakRps":  8,
+                   "FanoutRps":  2,
+                   "CooldownSeconds":  15,
+                   "K6Image":  "grafana/k6:1.7.1",
+                   "CoreRuns":  10,
+                   "FanoutRuns":  3,
+                   "OutageRuns":  5,
+                   "SoakRuns":  3,
+                   "HighloadRuns":  3,
+                   "IdleSeconds":  30,
+                   "WarmupSeconds":  30,
+                   "LatencySeconds":  120,
+                   "CapacitySeconds":  30,
+                   "StubbedSteps":  "10,25,50,75,100,125,150,175,200,250,300",
+                   "RealisticSteps":  "2,4,6,8,10",
+                   "HighloadSteps":  "10,25,50,75,100,125,150,200",
+                   "BurstSeconds":  10,
+                   "DurabilityTimeoutSeconds":  180,
+                   "DrainTimeoutSeconds":  120,
+                   "OutageBurstSeconds":  20,
+                   "OutageSeconds":  90,
+                   "RecoverySeconds":  360,
+                   "SoakMinutes":  10,
+                   "FanoutApprovers":  "1,3,5,10",
+                   "FanoutSeconds":  40
+               },
+    "startup_ms":  2885,
+    "idle_start":  {
+                       "c2a-bench-original-api-1":  {
+                                                        "ts_ms":  1797122410961,
+                                                        "usage_usec":  5572283,
+                                                        "user_usec":  5011875,
+                                                        "system_usec":  560407,
+                                                        "nr_periods":  67,
+                                                        "nr_throttled":  0,
+                                                        "throttled_usec":  0,
+                                                        "nr_bursts":  0,
+                                                        "burst_usec":  0,
+                                                        "memory_current":  92483584,
+                                                        "memory_peak":  93831168,
+                                                        "Threads":  39
+                                                    }
+                   },
+    "idle":  {
+                 "c2a-bench-original-api-1":  {
+                                                  "ts_ms":  1797122443255,
+                                                  "usage_usec":  6615856,
+                                                  "user_usec":  5714974,
+                                                  "system_usec":  900882,
+                                                  "nr_periods":  219,
+                                                  "nr_throttled":  0,
+                                                  "throttled_usec":  0,
+                                                  "nr_bursts":  0,
+                                                  "burst_usec":  0,
+                                                  "memory_current":  92925952,
+                                                  "memory_peak":  95387648,
+                                                  "Threads":  36
+                                              }
+             },
+    "latency_email":  {
+                          "received":  720,
+                          "unique_recipients":  720,
+                          "duplicates":  0,
+                          "failed":  0,
+                          "first_ms":  1797122480757,
+                          "last_ms":  1797122600253,
+                          "delay_ms":  {
+                                           "count":  720,
+                                           "p50":  181.0,
+                                           "p90":  189.10000000000002,
+                                           "p95":  192.0,
+                                           "p99":  197.0,
+                                           "max":  458
+                                       },
+                          "config":  {
+                                         "delay_ms":  150,
+                                         "fail":  false
+                                     },
+                          "now_ms":  1797122602549,
+                          "expected":  720
+                      },
+    "durability":  {
+                       "expected":  453,
+                       "delivered_before_restart":  221,
+                       "delivered_unique":  233,
+                       "duplicates":  0,
+                       "burst_end_ms":  1797122617438,
+                       "last_email_ms":  1797122620457,
+                       "email":  {
+                                     "received":  233,
+                                     "unique_recipients":  233,
+                                     "duplicates":  0,
+                                     "failed":  0,
+                                     "first_ms":  1797122607962,
+                                     "last_ms":  1797122620457,
+                                     "delay_ms":  {
+                                                      "count":  233,
+                                                      "p50":  559.0,
+                                                      "p90":  2383.800000000004,
+                                                      "p95":  3555.0000000000005,
+                                                      "p99":  4433.480000000002,
+                                                      "max":  4620
+                                                  },
+                                     "config":  {
+                                                    "delay_ms":  500,
+                                                    "fail":  false
+                                                },
+                                     "now_ms":  1797122667844
+                                 }
+                   },
+    "capacity_cgroup_before":  {
+                                   "c2a-bench-original-api-1":  {
+                                                                    "ts_ms":  1797122706969,
+                                                                    "usage_usec":  17734935,
+                                                                    "user_usec":  14626154,
+                                                                    "system_usec":  3108781,
+                                                                    "nr_periods":  389,
+                                                                    "nr_throttled":  0,
+                                                                    "throttled_usec":  0,
+                                                                    "nr_bursts":  0,
+                                                                    "burst_usec":  0,
+                                                                    "memory_current":  169787392,
+                                                                    "memory_peak":  171331584,
+                                                                    "Threads":  40
+                                                                }
+                               },
+    "capacity_cgroup_after":  {
+                                  "c2a-bench-original-api-1":  {
+                                                                   "ts_ms":  1797122859467,
+                                                                   "usage_usec":  38846404,
+                                                                   "user_usec":  27076627,
+                                                                   "system_usec":  11769776,
+                                                                   "nr_periods":  1869,
+                                                                   "nr_throttled":  0,
+                                                                   "throttled_usec":  0,
+                                                                   "nr_bursts":  0,
+                                                                   "burst_usec":  0,
+                                                                   "memory_current":  190533632,
+                                                                   "memory_peak":  192479232,
+                                                                   "Threads":  38
+                                                               }
+                              },
+    "capacity_email":  {
+                           "received":  2709,
+                           "unique_recipients":  2709,
+                           "duplicates":  0,
+                           "failed":  0,
+                           "first_ms":  1797122709000,
+                           "last_ms":  1797122858991,
+                           "delay_ms":  {
+                                            "count":  2709,
+                                            "p50":  173.0,
+                                            "p90":  177.0,
+                                            "p95":  179.0,
+                                            "p99":  182.0,
+                                            "max":  202
+                                        },
+                           "config":  {
+                                          "delay_ms":  150,
+                                          "fail":  false
+                                      },
+                           "now_ms":  1797122859475,
+                           "expected":  2709,
+                           "load_end_ms":  1797122858822
+                       },
+    "final_cgroup":  {
+                         "c2a-bench-original-api-1":  {
+                                                          "ts_ms":  1797122861128,
+                                                          "usage_usec":  38938809,
+                                                          "user_usec":  27133089,
+                                                          "system_usec":  11805719,
+                                                          "nr_periods":  1875,
+                                                          "nr_throttled":  0,
+                                                          "throttled_usec":  0,
+                                                          "nr_bursts":  0,
+                                                          "burst_usec":  0,
+                                                          "memory_current":  189476864,
+                                                          "memory_peak":  193253376,
+                                                          "Threads":  38
+                                                      }
+                     },
+    "status":  "ok"
+}

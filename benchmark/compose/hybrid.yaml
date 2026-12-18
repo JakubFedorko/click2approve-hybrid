@@ -1,0 +1,133 @@
+# Hybrid click2approve (API publishes to Service Bus; Azure Functions send notifications).
+# Used by ../run.ps1; resource limits are identical to original.yaml for the shared services.
+#
+# Modes (set by run.ps1 through environment variables):
+#   stubbed    HYBRID_SB_CONNECTION empty -> ServiceBusPublisherStub (control / A-A comparison)
+#   realistic  API publishes to the Service Bus emulator; the Functions host consumes and sends
+#              every notification via the ACS SDK to email-mock
+#
+# Architectures served by this file (run.ps1 sets RELIABILITY_PATTERNS):
+#   hybrid     RELIABILITY_PATTERNS=false: direct publishing inside the request, immediate redelivery
+#              (first iteration)
+#   hybridrp   RELIABILITY_PATTERNS=true: transactional outbox in the API, retry with back-off in the
+#              Functions (second iteration); same images, only the configuration differs
+#
+# The Service Bus emulator and SQL Server stand in for managed Azure services. They are reported
+# separately from the application tier (api, functions) and are not counted as application footprint.
+services:
+  db:
+    image: mysql:8.4
+    environment:
+      MYSQL_USER: user
+      MYSQL_PASSWORD: password
+      MYSQL_ROOT_PASSWORD: password
+      MYSQL_DATABASE: click2approve
+    healthcheck:
+      # TCP probe: the socket answers already during the entrypoint's init server (--skip-networking).
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "--protocol=tcp", "-uuser", "-ppassword"]
+      interval: 2s
+      timeout: 3s
+      retries: 90
+    cpus: 2
+    mem_limit: 1g
+
+  api:
+    build: ${HYBRID_REPO:-../../../c2a-hybrid}/api
+    image: c2a-bench/api-hybrid:latest
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      ASPNETCORE_ENVIRONMENT: Docker
+      Logging__LogLevel__Default: Warning
+      Limitations__MaxApprovalRequestsPerDay: "100000000"
+      # Identity emails (confirmation/reset) still go through the in-process Hangfire path in the hybrid.
+      Email__IsEnabled: ${EMAIL_ENABLED:-false}
+      Email__FromEmailAddress: bench@example.com
+      AzureEmailCommunication__ConnectionString: ${EMAIL_CONNECTION:-}
+      ServiceBusConnection: ${HYBRID_SB_CONNECTION:-}
+      Reliability__Outbox__Enabled: ${RELIABILITY_PATTERNS:-false}
+    command: dotnet /app/Click2Approve.WebApi.dll
+    ports:
+      - "5555:5555"
+    cpus: 2
+    mem_limit: 1g
+
+  functions:
+    profiles: [realistic]
+    build: ${HYBRID_REPO:-../../../c2a-hybrid}/functions/Click2Approve.Functions
+    image: c2a-bench/functions:latest
+    environment:
+      FUNCTIONS_WORKER_RUNTIME: dotnet-isolated
+      AzureWebJobsStorage: "DefaultEndpointsProtocol=http;AccountName=devstoreaccount1;AccountKey=Eby8vdM02xNOcqFlqUwJPLlmEtlCDXJ1OUzFT50uSRZ6IFsuFq2UVErCz4I6tq/K1SZFPTOtr/KBHBeksoGMGw==;BlobEndpoint=http://azurite:10000/devstoreaccount1;QueueEndpoint=http://azurite:10001/devstoreaccount1;TableEndpoint=http://azurite:10002/devstoreaccount1;"
+      ServiceBusConnection: ${HYBRID_SB_CONNECTION:-}
+      Email__ConnectionString: ${EMAIL_CONNECTION:-}
+      Email__FromAddress: bench@example.com
+      # With back-off, the e-mail SDK does not retry by itself (Email:MaxRetries defaults to 0);
+      # without it, the SDK keeps its default policy (3 retries), as in the first iteration.
+      Reliability__RetryBackoff__Enabled: ${RELIABILITY_PATTERNS:-false}
+      ConnectionStrings__Default: "server=db;database=click2approve;uid=user;pwd=password"
+      # Same log level as the API (Warning), so console logging costs the same on both sides.
+      AzureFunctionsJobHost__logging__logLevel__default: Warning
+      Logging__LogLevel__Default: Warning
+      # Timers would not fire during a run anyway; disabling them keeps the host quiet.
+      AzureWebJobs__SendReminders__Disabled: "true"
+      AzureWebJobs__CleanupExpiredRequests__Disabled: "true"
+    depends_on:
+      - azurite
+    ports:
+      - "7071:80"   # readiness probe only (host landing page)
+    cpus: 2
+    mem_limit: 1g
+
+  sqlserver:
+    profiles: [realistic]
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_SA_PASSWORD: "Bench_Passw0rd!"
+    cpus: 2
+    mem_limit: 2g
+
+  servicebus:
+    profiles: [realistic]
+    image: mcr.microsoft.com/azure-messaging/servicebus-emulator:latest
+    environment:
+      SQL_SERVER: sqlserver
+      MSSQL_SA_PASSWORD: "Bench_Passw0rd!"
+      ACCEPT_EULA: "Y"
+      SQL_WAIT_INTERVAL: "10"
+    volumes:
+      - ./servicebus-config.json:/ServiceBus_Emulator/ConfigFiles/Config.json:ro
+    depends_on:
+      - sqlserver
+    cpus: 2
+    mem_limit: 1g
+
+  azurite:
+    profiles: [realistic]
+    image: mcr.microsoft.com/azure-storage/azurite:latest
+    command: azurite --blobHost 0.0.0.0 --queueHost 0.0.0.0 --tableHost 0.0.0.0 --skipApiVersionCheck --loose
+    cpus: 1
+    mem_limit: 512m
+
+  # Dead-letter inspection/replay for the outage experiment: `docker compose run --rm sbtools count <queue>`.
+  sbtools:
+    profiles: [tools]
+    build: ../sbtools
+    image: c2a-bench/sbtools:latest
+    environment:
+      SB_CONNECTION: ${HYBRID_SB_CONNECTION:-}
+
+  email-mock:
+    profiles: [realistic]
+    image: python:3.12-alpine
+    command: python -u /app/server.py
+    environment:
+      EMAIL_DELAY_MS: ${EMAIL_DELAY_MS:-150}
+    volumes:
+      - ../email-mock:/app:ro
+    ports:
+      - "8025:8080"
+    cpus: 1
+    mem_limit: 256m

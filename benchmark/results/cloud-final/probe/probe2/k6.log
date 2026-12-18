@@ -1,0 +1,4 @@
+[clock] offset=10 ms (+/- 1.5 ms), 40 samples
+[coldprobe]
+  s0001: ok=2 fail=0 dropped=0 achieved=2.0/s p50=139.6 p95=186.7 p99=190.8 ms
+[clock] offset=10 ms (+/- 1.5 ms), 40 samples

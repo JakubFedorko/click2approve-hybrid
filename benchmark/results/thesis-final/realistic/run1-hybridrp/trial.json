@@ -1,0 +1,273 @@
+﻿{
+    "arch":  "hybridrp",
+    "experiment":  "realistic",
+    "mode":  "realistic",
+    "run":  1,
+    "order":  3,
+    "config":  {
+                   "Preset":  "thorough",
+                   "UserCount":  20,
+                   "Approvers":  3,
+                   "WarmupRps":  10,
+                   "LatencyRps":  2,
+                   "DrainIdleSeconds":  20,
+                   "EmailDelayMs":  150,
+                   "BurstRps":  15,
+                   "BurstEmailDelayMs":  500,
+                   "RestartAfterSeconds":  2,
+                   "DurabilityIdleSeconds":  45,
+                   "OutageRps":  5,
+                   "SoakRps":  8,
+                   "FanoutRps":  2,
+                   "CooldownSeconds":  15,
+                   "K6Image":  "grafana/k6:1.7.1",
+                   "CoreRuns":  10,
+                   "FanoutRuns":  3,
+                   "OutageRuns":  5,
+                   "SoakRuns":  3,
+                   "HighloadRuns":  3,
+                   "IdleSeconds":  30,
+                   "WarmupSeconds":  30,
+                   "LatencySeconds":  120,
+                   "CapacitySeconds":  30,
+                   "StubbedSteps":  "10,25,50,75,100,125,150,175,200,250,300",
+                   "RealisticSteps":  "2,4,6,8,10",
+                   "HighloadSteps":  "10,25,50,75,100,125,150,200",
+                   "BurstSeconds":  10,
+                   "DurabilityTimeoutSeconds":  180,
+                   "DrainTimeoutSeconds":  120,
+                   "OutageBurstSeconds":  20,
+                   "OutageSeconds":  90,
+                   "RecoverySeconds":  360,
+                   "SoakMinutes":  10,
+                   "FanoutApprovers":  "1,3,5,10",
+                   "FanoutSeconds":  40
+               },
+    "startup_ms":  3225,
+    "functions_startup_ms":  2930,
+    "idle_start":  {
+                       "c2a-bench-hybridrp-api-1":  {
+                                                        "ts_ms":  1797121036082,
+                                                        "usage_usec":  6460306,
+                                                        "user_usec":  5874475,
+                                                        "system_usec":  585831,
+                                                        "nr_periods":  97,
+                                                        "nr_throttled":  1,
+                                                        "throttled_usec":  1231,
+                                                        "nr_bursts":  0,
+                                                        "burst_usec":  0,
+                                                        "memory_current":  100638720,
+                                                        "memory_peak":  103358464,
+                                                        "Threads":  40
+                                                    },
+                       "c2a-bench-hybridrp-functions-1":  {
+                                                              "ts_ms":  1797121036229,
+                                                              "usage_usec":  2651464,
+                                                              "user_usec":  2129457,
+                                                              "system_usec":  522006,
+                                                              "nr_periods":  63,
+                                                              "nr_throttled":  0,
+                                                              "throttled_usec":  0,
+                                                              "nr_bursts":  0,
+                                                              "burst_usec":  0,
+                                                              "memory_current":  86450176,
+                                                              "memory_peak":  88338432,
+                                                              "Threads":  1
+                                                          }
+                   },
+    "idle":  {
+                 "c2a-bench-hybridrp-api-1":  {
+                                                  "ts_ms":  1797121067693,
+                                                  "usage_usec":  8825852,
+                                                  "user_usec":  7853340,
+                                                  "system_usec":  972512,
+                                                  "nr_periods":  278,
+                                                  "nr_throttled":  1,
+                                                  "throttled_usec":  1231,
+                                                  "nr_bursts":  0,
+                                                  "burst_usec":  0,
+                                                  "memory_current":  120057856,
+                                                  "memory_peak":  121778176,
+                                                  "Threads":  38
+                                              },
+                 "c2a-bench-hybridrp-functions-1":  {
+                                                        "ts_ms":  1797121067851,
+                                                        "usage_usec":  3658349,
+                                                        "user_usec":  2749123,
+                                                        "system_usec":  909226,
+                                                        "nr_periods":  279,
+                                                        "nr_throttled":  0,
+                                                        "throttled_usec":  0,
+                                                        "nr_bursts":  0,
+                                                        "burst_usec":  0,
+                                                        "memory_current":  86585344,
+                                                        "memory_peak":  89354240,
+                                                        "Threads":  1
+                                                    }
+             },
+    "latency_email":  {
+                          "received":  723,
+                          "unique_recipients":  723,
+                          "duplicates":  0,
+                          "failed":  0,
+                          "first_ms":  1797121105386,
+                          "last_ms":  1797121225395,
+                          "delay_ms":  {
+                                           "count":  723,
+                                           "p50":  192.0,
+                                           "p90":  203.0,
+                                           "p95":  206.0,
+                                           "p99":  214.77999999999997,
+                                           "max":  478
+                                       },
+                          "config":  {
+                                         "delay_ms":  150,
+                                         "fail":  false
+                                     },
+                          "now_ms":  1797121227664,
+                          "expected":  723
+                      },
+    "durability":  {
+                       "expected":  453,
+                       "delivered_before_restart":  372,
+                       "delivered_unique":  453,
+                       "duplicates":  0,
+                       "burst_end_ms":  1797121242666,
+                       "last_email_ms":  1797121251535,
+                       "email":  {
+                                     "received":  453,
+                                     "unique_recipients":  453,
+                                     "duplicates":  0,
+                                     "failed":  0,
+                                     "first_ms":  1797121233218,
+                                     "last_ms":  1797121251535,
+                                     "delay_ms":  {
+                                                      "count":  453,
+                                                      "p50":  539.0,
+                                                      "p90":  9037.8,
+                                                      "p95":  9179.4,
+                                                      "p99":  9429.24,
+                                                      "max":  9511
+                                                  },
+                                     "config":  {
+                                                    "delay_ms":  500,
+                                                    "fail":  false
+                                                },
+                                     "now_ms":  1797121251897
+                                 }
+                   },
+    "capacity_cgroup_before":  {
+                                   "c2a-bench-hybridrp-api-1":  {
+                                                                    "ts_ms":  1797121290635,
+                                                                    "usage_usec":  20207979,
+                                                                    "user_usec":  15808500,
+                                                                    "system_usec":  4399478,
+                                                                    "nr_periods":  391,
+                                                                    "nr_throttled":  0,
+                                                                    "throttled_usec":  0,
+                                                                    "nr_bursts":  0,
+                                                                    "burst_usec":  0,
+                                                                    "memory_current":  153837568,
+                                                                    "memory_peak":  155389952,
+                                                                    "Threads":  39
+                                                                },
+                                   "c2a-bench-hybridrp-functions-1":  {
+                                                                          "ts_ms":  1797121290792,
+                                                                          "usage_usec":  14107266,
+                                                                          "user_usec":  9511194,
+                                                                          "system_usec":  4596071,
+                                                                          "nr_periods":  393,
+                                                                          "nr_throttled":  3,
+                                                                          "throttled_usec":  159635,
+                                                                          "nr_bursts":  0,
+                                                                          "burst_usec":  0,
+                                                                          "memory_current":  172175360,
+                                                                          "memory_peak":  173555712,
+                                                                          "Threads":  1
+                                                                      }
+                               },
+    "capacity_cgroup_after":  {
+                                  "c2a-bench-hybridrp-api-1":  {
+                                                                   "ts_ms":  1797121443415,
+                                                                   "usage_usec":  50536897,
+                                                                   "user_usec":  33317251,
+                                                                   "system_usec":  17219646,
+                                                                   "nr_periods":  1843,
+                                                                   "nr_throttled":  0,
+                                                                   "throttled_usec":  0,
+                                                                   "nr_bursts":  0,
+                                                                   "burst_usec":  0,
+                                                                   "memory_current":  126402560,
+                                                                   "memory_peak":  157179904,
+                                                                   "Threads":  39
+                                                               },
+                                  "c2a-bench-hybridrp-functions-1":  {
+                                                                         "ts_ms":  1797121443591,
+                                                                         "usage_usec":  43308933,
+                                                                         "user_usec":  27337580,
+                                                                         "system_usec":  15971353,
+                                                                         "nr_periods":  1892,
+                                                                         "nr_throttled":  3,
+                                                                         "throttled_usec":  159635,
+                                                                         "nr_bursts":  0,
+                                                                         "burst_usec":  0,
+                                                                         "memory_current":  184193024,
+                                                                         "memory_peak":  187170816,
+                                                                         "Threads":  1
+                                                                     }
+                              },
+    "capacity_email":  {
+                           "received":  2715,
+                           "unique_recipients":  2715,
+                           "duplicates":  0,
+                           "failed":  0,
+                           "first_ms":  1797121292925,
+                           "last_ms":  1797121442930,
+                           "delay_ms":  {
+                                            "count":  2715,
+                                            "p50":  188.0,
+                                            "p90":  195.0,
+                                            "p95":  199.0,
+                                            "p99":  209.0,
+                                            "max":  536
+                                        },
+                           "config":  {
+                                          "delay_ms":  150,
+                                          "fail":  false
+                                      },
+                           "now_ms":  1797121443604,
+                           "expected":  2715,
+                           "load_end_ms":  1797121442739
+                       },
+    "final_cgroup":  {
+                         "c2a-bench-hybridrp-api-1":  {
+                                                          "ts_ms":  1797121444175,
+                                                          "usage_usec":  50592488,
+                                                          "user_usec":  33351564,
+                                                          "system_usec":  17240924,
+                                                          "nr_periods":  1849,
+                                                          "nr_throttled":  0,
+                                                          "throttled_usec":  0,
+                                                          "nr_bursts":  0,
+                                                          "burst_usec":  0,
+                                                          "memory_current":  126414848,
+                                                          "memory_peak":  157179904,
+                                                          "Threads":  39
+                                                      },
+                         "c2a-bench-hybridrp-functions-1":  {
+                                                                "ts_ms":  1797121444323,
+                                                                "usage_usec":  43360210,
+                                                                "user_usec":  27375897,
+                                                                "system_usec":  15984312,
+                                                                "nr_periods":  1900,
+                                                                "nr_throttled":  3,
+                                                                "throttled_usec":  159635,
+                                                                "nr_bursts":  0,
+                                                                "burst_usec":  0,
+                                                                "memory_current":  185126912,
+                                                                "memory_peak":  187170816,
+                                                                "Threads":  1
+                                                            }
+                     },
+    "status":  "ok"
+}

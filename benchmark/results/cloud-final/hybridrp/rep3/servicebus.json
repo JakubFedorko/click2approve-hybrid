@@ -1,0 +1,16 @@
+{
+    "approval-notifications":  {
+                                   "activeMessageCount":  0,
+                                   "deadLetterMessageCount":  0,
+                                   "scheduledMessageCount":  0,
+                                   "transferDeadLetterMessageCount":  0,
+                                   "transferMessageCount":  0
+                               },
+    "workflow-events":  {
+                            "activeMessageCount":  0,
+                            "deadLetterMessageCount":  0,
+                            "scheduledMessageCount":  0,
+                            "transferDeadLetterMessageCount":  0,
+                            "transferMessageCount":  0
+                        }
+}

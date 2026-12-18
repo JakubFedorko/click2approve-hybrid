@@ -1,0 +1,27 @@
+{
+ "test": "latency",
+ "step_seconds": 120,
+ "approvers": 3,
+ "start_ms": 1797126720720,
+ "steps": [
+  {
+   "step": "s0002",
+   "target_rps": 2,
+   "window_start_ms": 1797126720720,
+   "window_end_ms": 1797126840720,
+   "ok": 241,
+   "failed": 0,
+   "dropped": 0,
+   "latency_ms": {
+    "count": 241,
+    "avg": 22.113784564315342,
+    "min": 15.972815,
+    "med": 19.645249,
+    "p90": 26.089691,
+    "p95": 29.614558,
+    "p99": 35.54886879999998,
+    "max": 359.105894
+   }
+  }
+ ]
+}

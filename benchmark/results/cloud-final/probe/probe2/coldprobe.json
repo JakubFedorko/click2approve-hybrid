@@ -1,0 +1,27 @@
+{
+ "test": "coldprobe",
+ "step_seconds": 1,
+ "approvers": 3,
+ "start_ms": 1797178939340,
+ "steps": [
+  {
+   "step": "s0001",
+   "target_rps": 1,
+   "window_start_ms": 1797178939340,
+   "window_end_ms": 1797178940340,
+   "ok": 2,
+   "failed": 0,
+   "dropped": 0,
+   "latency_ms": {
+    "count": 2,
+    "avg": 139.594146,
+    "min": 87.307946,
+    "med": 139.594146,
+    "p90": 181.42310600000002,
+    "p95": 186.651726,
+    "p99": 190.834622,
+    "max": 191.880346
+   }
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+    "leg":  "probe",
+    "trial":  "probe2",
+    "arch":  "hybrid",
+    "mode":  "probe",
+    "image":  "crc2acii6flnv63l2g.azurecr.io/c2a/api-hybrid:202612131456",
+    "cold_probe":  true,
+    "started_utc":  "2026-12-13T16:21:30Z",
+    "hours_since_created":  3.52,
+    "functions_idle_min":  25,
+    "database":  "c2a_probe_163017",
+    "environment":  {
+                        "MODE":  "probe",
+                        "SEED":  0,
+                        "COLD_PROBE":  1,
+                        "ID_OFFSET":  40200000,
+                        "USER_COUNT":  20,
+                        "APPROVERS":  3,
+                        "WARMUP_RPS":  10,
+                        "WARMUP_SECONDS":  30,
+                        "LATENCY_RPS":  2,
+                        "LATENCY_SECONDS":  120,
+                        "CAPACITY_STEPS":  "5,10,20,40",
+                        "CAPACITY_SECONDS":  60
+                    },
+    "loadgen_state":  "Terminated",
+    "ended_utc":  "2026-12-13T16:23:26Z",
+    "estimated_cost_eur":  2.15,
+    "status":  "ok"
+}

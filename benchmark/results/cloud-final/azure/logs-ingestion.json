@@ -1,0 +1,39 @@
+{
+    "tables":  [
+                   {
+                       "columns":  [
+                                       {
+                                           "name":  "DataType",
+                                           "type":  "string"
+                                       },
+                                       {
+                                           "name":  "MB",
+                                           "type":  "real"
+                                       }
+                                   ],
+                       "name":  "PrimaryResult",
+                       "rows":  [
+                                    [
+                                        "AppMetrics",
+                                        2.345567
+                                    ],
+                                    [
+                                        "AppRequests",
+                                        32.622542
+                                    ],
+                                    [
+                                        "AppTraces",
+                                        0.11979500000000001
+                                    ],
+                                    [
+                                        "AppPerformanceCounters",
+                                        0.559344
+                                    ],
+                                    [
+                                        "AppExceptions",
+                                        0.131828
+                                    ]
+                                ]
+                   }
+               ]
+}

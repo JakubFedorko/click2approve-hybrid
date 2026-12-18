@@ -1,0 +1,263 @@
+{
+    "tables":  [
+                   {
+                       "columns":  [
+                                       {
+                                           "name":  "TimeGenerated",
+                                           "type":  "datetime"
+                                       },
+                                       {
+                                           "name":  "AppRoleInstance",
+                                           "type":  "string"
+                                       },
+                                       {
+                                           "name":  "Message",
+                                           "type":  "string"
+                                       }
+                                   ],
+                       "name":  "PrimaryResult",
+                       "rows":  [
+                                    [
+                                        "2026-12-13T12:58:01.551254Z",
+                                        "788e85910656592249b448e53efcbfd2ed0aec088218896c585ff04596ebc538",
+                                        "Starting Host (HostId=func-c2a-cii6flnv63l2g, InstanceId=5ab918dc-a0d6-4634-95e5-81bc74d1d16d, Version=4.1055.300.26527, ProcessId=2496, AppDomainId=1, InDebugMode=False, InDiagnosticMode=False, FunctionsExtensionVersion=~4)"
+                                    ],
+                                    [
+                                        "2026-12-13T12:58:01.5999039Z",
+                                        "788e85910656592249b448e53efcbfd2ed0aec088218896c585ff04596ebc538",
+                                        "Host initialized (48ms)"
+                                    ],
+                                    [
+                                        "2026-12-13T12:58:01.8224681Z",
+                                        "788e85910656592249b448e53efcbfd2ed0aec088218896c585ff04596ebc538",
+                                        "Host started (271ms)"
+                                    ],
+                                    [
+                                        "2026-12-13T12:58:01.8224903Z",
+                                        "788e85910656592249b448e53efcbfd2ed0aec088218896c585ff04596ebc538",
+                                        "Job host started"
+                                    ],
+                                    [
+                                        "2026-12-13T14:30:31.8240845Z",
+                                        "04b7aac5f078c4dc7707f3aefd5eea442bd7d23f727f4e72fb0b9a4994831493",
+                                        "Starting Host (HostId=func-c2a-cii6flnv63l2g, InstanceId=b3adc145-4803-4e6f-b1ae-80fdd35c7b5b, Version=4.1055.300.26527, ProcessId=6764, AppDomainId=1, InDebugMode=False, InDiagnosticMode=False, FunctionsExtensionVersion=~4)"
+                                    ],
+                                    [
+                                        "2026-12-13T14:30:31.8749041Z",
+                                        "04b7aac5f078c4dc7707f3aefd5eea442bd7d23f727f4e72fb0b9a4994831493",
+                                        "Host initialized (50ms)"
+                                    ],
+                                    [
+                                        "2026-12-13T14:30:32.0917777Z",
+                                        "04b7aac5f078c4dc7707f3aefd5eea442bd7d23f727f4e72fb0b9a4994831493",
+                                        "Host started (267ms)"
+                                    ],
+                                    [
+                                        "2026-12-13T14:30:32.091815Z",
+                                        "04b7aac5f078c4dc7707f3aefd5eea442bd7d23f727f4e72fb0b9a4994831493",
+                                        "Job host started"
+                                    ],
+                                    [
+                                        "2026-12-13T14:38:24.9039399Z",
+                                        "ed520c0d2a03810997f35204511adb007fe18a59902597b58bd5f1a77fc8ba11",
+                                        "Starting Host (HostId=func-c2a-cii6flnv63l2g, InstanceId=e838272f-c588-486f-b002-fcc8aff3c760, Version=4.1055.300.26527, ProcessId=6920, AppDomainId=1, InDebugMode=False, InDiagnosticMode=False, FunctionsExtensionVersion=~4)"
+                                    ],
+                                    [
+                                        "2026-12-13T14:38:24.9569271Z",
+                                        "ed520c0d2a03810997f35204511adb007fe18a59902597b58bd5f1a77fc8ba11",
+                                        "Host initialized (52ms)"
+                                    ],
+                                    [
+                                        "2026-12-13T14:38:25.199703Z",
+                                        "ed520c0d2a03810997f35204511adb007fe18a59902597b58bd5f1a77fc8ba11",
+                                        "Host started (295ms)"
+                                    ],
+                                    [
+                                        "2026-12-13T14:38:25.1997566Z",
+                                        "ed520c0d2a03810997f35204511adb007fe18a59902597b58bd5f1a77fc8ba11",
+                                        "Job host started"
+                                    ],
+                                    [
+                                        "2026-12-13T14:39:07.2263716Z",
+                                        "10e11898ad63099ca74fb3e2bb0e2d3d7875cb61e0c46530c6c0cddb9098254a",
+                                        "Starting Host (HostId=func-c2a-cii6flnv63l2g, InstanceId=0ce472ac-dcc2-4ae2-b4a0-6a2084c20ac4, Version=4.1055.300.26527, ProcessId=3956, AppDomainId=1, InDebugMode=False, InDiagnosticMode=False, FunctionsExtensionVersion=~4)"
+                                    ],
+                                    [
+                                        "2026-12-13T14:39:07.287212Z",
+                                        "10e11898ad63099ca74fb3e2bb0e2d3d7875cb61e0c46530c6c0cddb9098254a",
+                                        "Host initialized (60ms)"
+                                    ],
+                                    [
+                                        "2026-12-13T14:39:07.5318414Z",
+                                        "10e11898ad63099ca74fb3e2bb0e2d3d7875cb61e0c46530c6c0cddb9098254a",
+                                        "Host started (305ms)"
+                                    ],
+                                    [
+                                        "2026-12-13T14:39:07.5318873Z",
+                                        "10e11898ad63099ca74fb3e2bb0e2d3d7875cb61e0c46530c6c0cddb9098254a",
+                                        "Job host started"
+                                    ],
+                                    [
+                                        "2026-12-13T14:41:30.5386235Z",
+                                        "49016c1efb102c03cd5d70ff2e6d5484bffe245c107c4657eef35fc570978dc6",
+                                        "Starting Host (HostId=func-c2a-cii6flnv63l2g, InstanceId=571015e6-12e5-42b7-9cf0-915259dbf0f0, Version=4.1055.300.26527, ProcessId=3736, AppDomainId=1, InDebugMode=False, InDiagnosticMode=False, FunctionsExtensionVersion=~4)"
+                                    ],
+                                    [
+                                        "2026-12-13T14:41:30.6078969Z",
+                                        "49016c1efb102c03cd5d70ff2e6d5484bffe245c107c4657eef35fc570978dc6",
+                                        "Host initialized (69ms)"
+                                    ],
+                                    [
+                                        "2026-12-13T14:41:30.8752853Z",
+                                        "49016c1efb102c03cd5d70ff2e6d5484bffe245c107c4657eef35fc570978dc6",
+                                        "Host started (336ms)"
+                                    ],
+                                    [
+                                        "2026-12-13T14:41:30.8753462Z",
+                                        "49016c1efb102c03cd5d70ff2e6d5484bffe245c107c4657eef35fc570978dc6",
+                                        "Job host started"
+                                    ],
+                                    [
+                                        "2026-12-13T14:59:03.554724Z",
+                                        "ed520c0d2a03810997f35204511adb007fe18a59902597b58bd5f1a77fc8ba11",
+                                        "Starting Host (HostId=func-c2a-cii6flnv63l2g, InstanceId=830b69e3-baf6-457c-aa80-cfd1e56bcab9, Version=4.1055.300.26527, ProcessId=5348, AppDomainId=1, InDebugMode=False, InDiagnosticMode=False, FunctionsExtensionVersion=~4)"
+                                    ],
+                                    [
+                                        "2026-12-13T14:59:03.7662383Z",
+                                        "ed520c0d2a03810997f35204511adb007fe18a59902597b58bd5f1a77fc8ba11",
+                                        "Host initialized (197ms)"
+                                    ],
+                                    [
+                                        "2026-12-13T14:59:04.0177164Z",
+                                        "ed520c0d2a03810997f35204511adb007fe18a59902597b58bd5f1a77fc8ba11",
+                                        "Host started (462ms)"
+                                    ],
+                                    [
+                                        "2026-12-13T14:59:04.0178101Z",
+                                        "ed520c0d2a03810997f35204511adb007fe18a59902597b58bd5f1a77fc8ba11",
+                                        "Job host started"
+                                    ],
+                                    [
+                                        "2026-12-13T14:59:09.4477572Z",
+                                        "04b7aac5f078c4dc7707f3aefd5eea442bd7d23f727f4e72fb0b9a4994831493",
+                                        "Starting Host (HostId=func-c2a-cii6flnv63l2g, InstanceId=3332112b-3fe3-441e-9896-ebf40b90db39, Version=4.1055.300.26527, ProcessId=2864, AppDomainId=1, InDebugMode=False, InDiagnosticMode=False, FunctionsExtensionVersion=~4)"
+                                    ],
+                                    [
+                                        "2026-12-13T14:59:09.6369053Z",
+                                        "04b7aac5f078c4dc7707f3aefd5eea442bd7d23f727f4e72fb0b9a4994831493",
+                                        "Host initialized (178ms)"
+                                    ],
+                                    [
+                                        "2026-12-13T14:59:09.8879678Z",
+                                        "04b7aac5f078c4dc7707f3aefd5eea442bd7d23f727f4e72fb0b9a4994831493",
+                                        "Host started (439ms)"
+                                    ],
+                                    [
+                                        "2026-12-13T14:59:09.8880741Z",
+                                        "04b7aac5f078c4dc7707f3aefd5eea442bd7d23f727f4e72fb0b9a4994831493",
+                                        "Job host started"
+                                    ],
+                                    [
+                                        "2026-12-13T14:59:15.8654118Z",
+                                        "49016c1efb102c03cd5d70ff2e6d5484bffe245c107c4657eef35fc570978dc6",
+                                        "Starting Host (HostId=func-c2a-cii6flnv63l2g, InstanceId=0a9c8139-b92f-46c9-9e7c-43f02f8ded40, Version=4.1055.300.26527, ProcessId=6804, AppDomainId=1, InDebugMode=False, InDiagnosticMode=False, FunctionsExtensionVersion=~4)"
+                                    ],
+                                    [
+                                        "2026-12-13T14:59:16.1197388Z",
+                                        "49016c1efb102c03cd5d70ff2e6d5484bffe245c107c4657eef35fc570978dc6",
+                                        "Host initialized (240ms)"
+                                    ],
+                                    [
+                                        "2026-12-13T14:59:16.4036094Z",
+                                        "49016c1efb102c03cd5d70ff2e6d5484bffe245c107c4657eef35fc570978dc6",
+                                        "Host started (536ms)"
+                                    ],
+                                    [
+                                        "2026-12-13T14:59:16.4037977Z",
+                                        "49016c1efb102c03cd5d70ff2e6d5484bffe245c107c4657eef35fc570978dc6",
+                                        "Job host started"
+                                    ],
+                                    [
+                                        "2026-12-13T14:59:21.3916341Z",
+                                        "10e11898ad63099ca74fb3e2bb0e2d3d7875cb61e0c46530c6c0cddb9098254a",
+                                        "Starting Host (HostId=func-c2a-cii6flnv63l2g, InstanceId=5f21fb54-b244-455f-95c5-bbaff15be78d, Version=4.1055.300.26527, ProcessId=4828, AppDomainId=1, InDebugMode=False, InDiagnosticMode=False, FunctionsExtensionVersion=~4)"
+                                    ],
+                                    [
+                                        "2026-12-13T14:59:21.4774659Z",
+                                        "10e11898ad63099ca74fb3e2bb0e2d3d7875cb61e0c46530c6c0cddb9098254a",
+                                        "Host initialized (78ms)"
+                                    ],
+                                    [
+                                        "2026-12-13T14:59:21.681759Z",
+                                        "10e11898ad63099ca74fb3e2bb0e2d3d7875cb61e0c46530c6c0cddb9098254a",
+                                        "Host started (289ms)"
+                                    ],
+                                    [
+                                        "2026-12-13T14:59:21.6818439Z",
+                                        "10e11898ad63099ca74fb3e2bb0e2d3d7875cb61e0c46530c6c0cddb9098254a",
+                                        "Job host started"
+                                    ],
+                                    [
+                                        "2026-12-13T15:07:31.4830175Z",
+                                        "c5d810c98b3cda0406d527e05a0e1bec8cf779529f469176255108f108ab0700",
+                                        "Starting Host (HostId=func-c2a-cii6flnv63l2g, InstanceId=2a9997ae-f8a8-4749-81b7-9d58346de0c9, Version=4.1055.300.26527, ProcessId=6280, AppDomainId=1, InDebugMode=False, InDiagnosticMode=False, FunctionsExtensionVersion=~4)"
+                                    ],
+                                    [
+                                        "2026-12-13T15:07:31.653658Z",
+                                        "c5d810c98b3cda0406d527e05a0e1bec8cf779529f469176255108f108ab0700",
+                                        "Host initialized (162ms)"
+                                    ],
+                                    [
+                                        "2026-12-13T15:07:31.941275Z",
+                                        "c5d810c98b3cda0406d527e05a0e1bec8cf779529f469176255108f108ab0700",
+                                        "Host started (457ms)"
+                                    ],
+                                    [
+                                        "2026-12-13T15:07:31.9413462Z",
+                                        "c5d810c98b3cda0406d527e05a0e1bec8cf779529f469176255108f108ab0700",
+                                        "Job host started"
+                                    ],
+                                    [
+                                        "2026-12-13T15:29:48.1366279Z",
+                                        "c5d810c98b3cda0406d527e05a0e1bec8cf779529f469176255108f108ab0700",
+                                        "Starting Host (HostId=func-c2a-cii6flnv63l2g, InstanceId=b86e6c79-9335-4293-85c8-317bf7b39ea4, Version=4.1055.300.26527, ProcessId=3832, AppDomainId=1, InDebugMode=False, InDiagnosticMode=False, FunctionsExtensionVersion=~4)"
+                                    ],
+                                    [
+                                        "2026-12-13T15:29:48.2251531Z",
+                                        "c5d810c98b3cda0406d527e05a0e1bec8cf779529f469176255108f108ab0700",
+                                        "Host initialized (81ms)"
+                                    ],
+                                    [
+                                        "2026-12-13T15:29:48.4032168Z",
+                                        "c5d810c98b3cda0406d527e05a0e1bec8cf779529f469176255108f108ab0700",
+                                        "Host started (265ms)"
+                                    ],
+                                    [
+                                        "2026-12-13T15:29:48.4032689Z",
+                                        "c5d810c98b3cda0406d527e05a0e1bec8cf779529f469176255108f108ab0700",
+                                        "Job host started"
+                                    ],
+                                    [
+                                        "2026-12-13T15:29:53.1474476Z",
+                                        "49016c1efb102c03cd5d70ff2e6d5484bffe245c107c4657eef35fc570978dc6",
+                                        "Starting Host (HostId=func-c2a-cii6flnv63l2g, InstanceId=2537e5b4-5dc2-4274-9fe7-0ddbb0238926, Version=4.1055.300.26527, ProcessId=1376, AppDomainId=1, InDebugMode=False, InDiagnosticMode=False, FunctionsExtensionVersion=~4)"
+                                    ],
+                                    [
+                                        "2026-12-13T15:29:53.2589201Z",
+                                        "49016c1efb102c03cd5d70ff2e6d5484bffe245c107c4657eef35fc570978dc6",
+                                        "Host initialized (102ms)"
+                                    ],
+                                    [
+                                        "2026-12-13T15:29:53.4727979Z",
+                                        "49016c1efb102c03cd5d70ff2e6d5484bffe245c107c4657eef35fc570978dc6",
+                                        "Host started (324ms)"
+                                    ],
+                                    [
+                                        "2026-12-13T15:29:53.4728632Z",
+                                        "49016c1efb102c03cd5d70ff2e6d5484bffe245c107c4657eef35fc570978dc6",
+                                        "Job host started"
+                                    ]
+                                ]
+                   }
+               ]
+}

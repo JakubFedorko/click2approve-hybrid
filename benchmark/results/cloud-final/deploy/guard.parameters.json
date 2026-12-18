@@ -1,0 +1,18 @@
+{
+    "$schema":  "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+    "contentVersion":  "1.0.0.0",
+    "parameters":  {
+                       "location":  {
+                                        "value":  "swedencentral"
+                                    },
+                       "deadlineUtc":  {
+                                           "value":  "2026-12-13T20:50:23Z"
+                                       },
+                       "budgetAmount":  {
+                                            "value":  6
+                                        },
+                       "budgetStartDate":  {
+                                               "value":  "2026-12-01T00:00:00Z"
+                                           }
+                   }
+}

@@ -1,0 +1,58 @@
+# Original click2approve (ASP.NET Core API + in-process Hangfire with MemoryStorage + MySQL).
+# Used by ../run.ps1; resource limits are identical to hybrid.yaml for the shared services.
+#
+# Modes (set by run.ps1 through environment variables):
+#   stubbed    EMAIL_ENABLED=false -> EmailServiceStub, no background work (control / A-A comparison)
+#   realistic  EMAIL_ENABLED=true  -> Hangfire jobs send every notification via the ACS SDK to email-mock
+services:
+  db:
+    image: mysql:8.4
+    environment:
+      MYSQL_USER: user
+      MYSQL_PASSWORD: password
+      MYSQL_ROOT_PASSWORD: password
+      MYSQL_DATABASE: click2approve
+    healthcheck:
+      # TCP probe: the socket answers already during the entrypoint's init server (--skip-networking).
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "--protocol=tcp", "-uuser", "-ppassword"]
+      interval: 2s
+      timeout: 3s
+      retries: 90
+    cpus: 2
+    mem_limit: 1g
+
+  api:
+    build: ${ORIGINAL_REPO:-../../../c2a-original}/api
+    image: c2a-bench/api-original:latest
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      ASPNETCORE_ENVIRONMENT: Docker
+      Logging__LogLevel__Default: Warning
+      # The per-user daily limit (10) would otherwise force hundreds of registrations per run.
+      # A huge value keeps the COUNT query on the request path while never rejecting a request.
+      Limitations__MaxApprovalRequestsPerDay: "100000000"
+      Email__IsEnabled: ${EMAIL_ENABLED:-false}
+      Email__FromEmailAddress: bench@example.com
+      AzureEmailCommunication__ConnectionString: ${EMAIL_CONNECTION:-}
+      AzureEmailCommunication__MaxRetryAttempts: "3"
+      AzureEmailCommunication__RetryDelaySeconds: "5"
+    command: dotnet /app/Click2Approve.WebApi.dll
+    ports:
+      - "5555:5555"
+    cpus: 2
+    mem_limit: 1g
+
+  email-mock:
+    profiles: [realistic]
+    image: python:3.12-alpine
+    command: python -u /app/server.py
+    environment:
+      EMAIL_DELAY_MS: ${EMAIL_DELAY_MS:-150}
+    volumes:
+      - ../email-mock:/app:ro
+    ports:
+      - "8025:8080"
+    cpus: 1
+    mem_limit: 256m

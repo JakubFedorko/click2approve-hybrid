@@ -1,0 +1,118 @@
+﻿{
+    "arch":  "original",
+    "experiment":  "soak",
+    "mode":  "soak",
+    "run":  2,
+    "order":  2,
+    "config":  {
+                   "Preset":  "thorough",
+                   "UserCount":  20,
+                   "Approvers":  3,
+                   "WarmupRps":  10,
+                   "LatencyRps":  2,
+                   "DrainIdleSeconds":  20,
+                   "EmailDelayMs":  150,
+                   "BurstRps":  15,
+                   "BurstEmailDelayMs":  500,
+                   "RestartAfterSeconds":  2,
+                   "DurabilityIdleSeconds":  45,
+                   "OutageRps":  5,
+                   "SoakRps":  8,
+                   "FanoutRps":  2,
+                   "CooldownSeconds":  15,
+                   "K6Image":  "grafana/k6:1.7.1",
+                   "CoreRuns":  10,
+                   "FanoutRuns":  3,
+                   "OutageRuns":  5,
+                   "SoakRuns":  3,
+                   "HighloadRuns":  3,
+                   "IdleSeconds":  30,
+                   "WarmupSeconds":  30,
+                   "LatencySeconds":  120,
+                   "CapacitySeconds":  30,
+                   "StubbedSteps":  "10,25,50,75,100,125,150,175,200,250,300",
+                   "RealisticSteps":  "2,4,6,8,10",
+                   "HighloadSteps":  "10,25,50,75,100,125,150,200",
+                   "BurstSeconds":  10,
+                   "DurabilityTimeoutSeconds":  180,
+                   "DrainTimeoutSeconds":  120,
+                   "OutageBurstSeconds":  20,
+                   "OutageSeconds":  90,
+                   "RecoverySeconds":  360,
+                   "SoakMinutes":  10,
+                   "FanoutApprovers":  "1,3,5,10",
+                   "FanoutSeconds":  40
+               },
+    "startup_ms":  2848,
+    "idle_start":  {
+                       "c2a-bench-original-api-1":  {
+                                                        "ts_ms":  1797163814984,
+                                                        "usage_usec":  5059252,
+                                                        "user_usec":  4492710,
+                                                        "system_usec":  566541,
+                                                        "nr_periods":  67,
+                                                        "nr_throttled":  0,
+                                                        "throttled_usec":  0,
+                                                        "nr_bursts":  0,
+                                                        "burst_usec":  0,
+                                                        "memory_current":  92934144,
+                                                        "memory_peak":  93810688,
+                                                        "Threads":  39
+                                                    }
+                   },
+    "idle":  {
+                 "c2a-bench-original-api-1":  {
+                                                  "ts_ms":  1797163846037,
+                                                  "usage_usec":  6047674,
+                                                  "user_usec":  5118485,
+                                                  "system_usec":  929189,
+                                                  "nr_periods":  201,
+                                                  "nr_throttled":  0,
+                                                  "throttled_usec":  0,
+                                                  "nr_bursts":  0,
+                                                  "burst_usec":  0,
+                                                  "memory_current":  93507584,
+                                                  "memory_peak":  95117312,
+                                                  "Threads":  36
+                                              }
+             },
+    "soak_email":  {
+                       "received":  14418,
+                       "unique_recipients":  14418,
+                       "duplicates":  0,
+                       "failed":  0,
+                       "first_ms":  1797163886473,
+                       "last_ms":  1797164486452,
+                       "delay_ms":  {
+                                        "count":  14418,
+                                        "p50":  172.0,
+                                        "p90":  175.0,
+                                        "p95":  178.0,
+                                        "p99":  187.0,
+                                        "max":  484
+                                    },
+                       "config":  {
+                                      "delay_ms":  150,
+                                      "fail":  false
+                                  },
+                       "now_ms":  1797164487306,
+                       "expected":  14418
+                   },
+    "soak_final_cgroup":  {
+                              "c2a-bench-original-api-1":  {
+                                                               "ts_ms":  1797164487455,
+                                                               "usage_usec":  115293407,
+                                                               "user_usec":  69367644,
+                                                               "system_usec":  45925762,
+                                                               "nr_periods":  6546,
+                                                               "nr_throttled":  0,
+                                                               "throttled_usec":  0,
+                                                               "nr_bursts":  0,
+                                                               "burst_usec":  0,
+                                                               "memory_current":  297267200,
+                                                               "memory_peak":  299429888,
+                                                               "Threads":  39
+                                                           }
+                          },
+    "status":  "ok"
+}

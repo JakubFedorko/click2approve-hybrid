@@ -1,0 +1,33 @@
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration..............: avg=148.09ms min=90.12ms med=114.07ms max=660.19ms p(90)=170.05ms p(95)=231.85ms
+      { expected_response:true }...: avg=148.09ms min=90.12ms med=114.07ms max=660.19ms p(90)=170.05ms p(95)=231.85ms
+    http_req_failed................: 0.00%  0 out of 20
+    http_reqs......................: 20     6.327952/s
+
+    EXECUTION
+    iteration_duration.............: avg=3.16s    min=3.16s   med=3.16s    max=3.16s    p(90)=3.16s    p(95)=3.16s   
+    iterations.....................: 1      0.316398/s
+    vus............................: 1      min=1       max=1
+    vus_max........................: 1      min=1       max=1
+
+    NETWORK
+    data_received..................: 13 kB  4.1 kB/s
+    data_sent......................: 6.7 kB 2.1 kB/s
+
+
+
+[clock] offset=13 ms (+/- 2 ms), 40 samples
+[warmup]
+  s0010: ok=300 fail=0 dropped=0 achieved=10.0/s p50=44.9 p95=69.1 p99=104.7 ms
+[latency]
+  s0002: ok=241 fail=0 dropped=0 achieved=2.0/s p50=42.3 p95=55.4 p99=67.5 ms
+[capacity]
+  s0005: ok=301 fail=0 dropped=0 achieved=5.0/s p50=44.1 p95=56.7 p99=69.9 ms
+  s0010: ok=601 fail=0 dropped=0 achieved=10.0/s p50=40.1 p95=53.4 p99=62.3 ms
+  s0020: ok=1200 fail=0 dropped=0 achieved=20.0/s p50=38.5 p95=52.6 p99=62.6 ms
+  s0040: ok=2401 fail=0 dropped=0 achieved=40.0/s p50=41.1 p95=58.4 p99=73.6 ms
+[clock] offset=6 ms (+/- 2 ms), 40 samples

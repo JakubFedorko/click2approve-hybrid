@@ -1,0 +1,54 @@
+﻿db-1   | 2026-12-13 10:16:56+00:00 [Note] [Entrypoint]: Entrypoint script for MySQL Server 8.4.13-1.el9 started.
+api-1  | warn: Microsoft.AspNetCore.DataProtection.Repositories.FileSystemXmlRepository[60]
+db-1   | 2026-12-13 10:16:57+00:00 [Note] [Entrypoint]: Switching to dedicated user 'mysql'
+db-1   | 2026-12-13 10:16:57+00:00 [Note] [Entrypoint]: Entrypoint script for MySQL Server 8.4.13-1.el9 started.
+db-1   | 2026-12-13 10:16:57+00:00 [Note] [Entrypoint]: Initializing database files
+db-1   | 2026-12-13T10:16:57.593131Z 0 [System] [MY-015017] [Server] MySQL Server Initialization - start.
+api-1  |       Storing keys in a directory '/root/.aspnet/DataProtection-Keys' that may not be persisted outside of the container. Protected data will be unavailable when container is destroyed. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+api-1  | warn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[35]
+api-1  |       No XML encryptor configured. Key {54ed0998-ad0a-4917-a997-a3415ca32228} may be persisted to storage in unencrypted form.
+api-1  | warn: Microsoft.AspNetCore.Hosting.Diagnostics[15]
+api-1  |       Overriding HTTP_PORTS '8080' and HTTPS_PORTS ''. Binding to values defined by URLS instead 'http://*:5555'.
+db-1   | 2026-12-13T10:16:57.594516Z 0 [System] [MY-013169] [Server] /usr/sbin/mysqld (mysqld 8.4.13) initializing of server in progress as process 80
+db-1   | 2026-12-13T10:16:57.594518Z 0 [System] [MY-015150] [Server] Server version with update: '8.4.13.0'
+db-1   | 2026-12-13T10:16:57.602809Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+db-1   | 2026-12-13T10:16:57.981029Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+db-1   | 2026-12-13T10:16:59.288001Z 6 [Warning] [MY-010453] [Server] root@localhost is created with an empty password ! Please consider switching off the --initialize-insecure option.
+db-1   | 2026-12-13T10:17:01.914071Z 0 [System] [MY-015018] [Server] MySQL Server Initialization - end.
+db-1   | 2026-12-13 10:17:01+00:00 [Note] [Entrypoint]: Database files initialized
+db-1   | 2026-12-13 10:17:01+00:00 [Note] [Entrypoint]: Starting temporary server
+db-1   | 2026-12-13T10:17:01.991493Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+db-1   | 2026-12-13T10:17:02.292159Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.4.13) starting as process 137
+db-1   | 2026-12-13T10:17:02.292162Z 0 [System] [MY-015150] [Server] Server version with update: '8.4.13.0'
+db-1   | 2026-12-13T10:17:02.309482Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+db-1   | 2026-12-13T10:17:02.712461Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+db-1   | 2026-12-13T10:17:03.055692Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+db-1   | 2026-12-13T10:17:03.055739Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+db-1   | 2026-12-13T10:17:03.059244Z 0 [Warning] [MY-011810] [Server] Insecure configuration for --pid-file: Location '/var/run/mysqld' in the path is accessible to all OS users. Consider choosing a different directory.
+db-1   | 2026-12-13T10:17:03.083428Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Socket: /var/run/mysqld/mysqlx.sock
+db-1   | 2026-12-13T10:17:03.083636Z 0 [System] [MY-010931] [Server] /usr/sbin/mysqld: ready for connections. Version: '8.4.13'  socket: '/var/run/mysqld/mysqld.sock'  port: 0  MySQL Community Server - GPL.
+db-1   | 2026-12-13 10:17:03+00:00 [Note] [Entrypoint]: Temporary server started.
+db-1   | '/var/lib/mysql/mysql.sock' -> '/var/run/mysqld/mysqld.sock'
+db-1   | 2026-12-13 10:17:04+00:00 [Note] [Entrypoint]: Creating database click2approve
+db-1   | 2026-12-13 10:17:04+00:00 [Note] [Entrypoint]: Creating user user
+db-1   | 2026-12-13 10:17:04+00:00 [Note] [Entrypoint]: Giving user user access to schema click2approve
+db-1   | 
+db-1   | 2026-12-13 10:17:05+00:00 [Note] [Entrypoint]: Stopping temporary server
+db-1   | 2026-12-13T10:17:05.019682Z 13 [System] [MY-013172] [Server] Received SHUTDOWN from user root. Shutting down mysqld (Version: 8.4.13).
+db-1   | 2026-12-13T10:17:06.420406Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.4.13)  MySQL Community Server - GPL.
+db-1   | 2026-12-13T10:17:06.420445Z 0 [System] [MY-015016] [Server] MySQL Server - end.
+db-1   | 2026-12-13 10:17:07+00:00 [Note] [Entrypoint]: Temporary server stopped
+db-1   | 
+db-1   | 2026-12-13 10:17:07+00:00 [Note] [Entrypoint]: MySQL init process done. Ready for start up.
+db-1   | 
+db-1   | 2026-12-13T10:17:07.043969Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+db-1   | 2026-12-13T10:17:07.334028Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.4.13) starting as process 1
+db-1   | 2026-12-13T10:17:07.334032Z 0 [System] [MY-015150] [Server] Server version with update: '8.4.13.0'
+db-1   | 2026-12-13T10:17:07.340885Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+db-1   | 2026-12-13T10:17:07.683141Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+db-1   | 2026-12-13T10:17:07.975952Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+db-1   | 2026-12-13T10:17:07.976002Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+db-1   | 2026-12-13T10:17:07.980323Z 0 [Warning] [MY-011810] [Server] Insecure configuration for --pid-file: Location '/var/run/mysqld' in the path is accessible to all OS users. Consider choosing a different directory.
+db-1   | 2026-12-13T10:17:08.009994Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060, socket: /var/run/mysqld/mysqlx.sock
+db-1   | 2026-12-13T10:17:08.010103Z 0 [System] [MY-010931] [Server] /usr/sbin/mysqld: ready for connections. Version: '8.4.13'  socket: '/var/run/mysqld/mysqld.sock'  port: 3306  MySQL Community Server - GPL.
+email-mock-1  | email-mock listening on :8080 (delay_ms=150)

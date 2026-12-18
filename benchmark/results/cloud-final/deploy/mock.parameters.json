@@ -1,0 +1,12 @@
+{
+    "$schema":  "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+    "contentVersion":  "1.0.0.0",
+    "parameters":  {
+                       "location":  {
+                                        "value":  "swedencentral"
+                                    },
+                       "image":  {
+                                     "value":  "crc2acii6flnv63l2g.azurecr.io/c2a/email-mock:202612131351"
+                                 }
+                   }
+}

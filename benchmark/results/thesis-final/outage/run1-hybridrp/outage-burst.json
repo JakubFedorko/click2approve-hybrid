@@ -1,0 +1,27 @@
+{
+ "test": "outage-burst",
+ "step_seconds": 20,
+ "approvers": 3,
+ "start_ms": 1797158174106,
+ "steps": [
+  {
+   "step": "s0005",
+   "target_rps": 5,
+   "window_start_ms": 1797158174106,
+   "window_end_ms": 1797158194106,
+   "ok": 101,
+   "failed": 0,
+   "dropped": 0,
+   "latency_ms": {
+    "count": 101,
+    "avg": 21.293739722772276,
+    "min": 15.903305,
+    "med": 20.198717,
+    "p90": 24.690867,
+    "p95": 26.952536,
+    "p99": 35.608801,
+    "max": 58.565428
+   }
+  }
+ ]
+}

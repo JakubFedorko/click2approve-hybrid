@@ -1,0 +1,88 @@
+{
+    "run_id":  "cloud-final",
+    "subscription":  "00000000-0000-0000-0000-000000000000",
+    "resource_group":  "rg-c2a-cloudtest",
+    "location":  "swedencentral",
+    "loadgen_hours":  0.65698435377777775,
+    "functions_backoff":  "false",
+    "trials":  [
+                   {
+                       "leg":  "original",
+                       "trial":  "rep1",
+                       "status":  "ok",
+                       "started_utc":  "2026-12-13T12:59:32Z",
+                       "ended_utc":  "2026-12-13T13:08:53Z"
+                   },
+                   {
+                       "leg":  "original",
+                       "trial":  "rep2",
+                       "status":  "ok",
+                       "started_utc":  "2026-12-13T13:08:54Z",
+                       "ended_utc":  "2026-12-13T13:18:12Z"
+                   },
+                   {
+                       "leg":  "original",
+                       "trial":  "rep3",
+                       "status":  "ok",
+                       "started_utc":  "2026-12-13T13:18:12Z",
+                       "ended_utc":  "2026-12-13T13:27:23Z"
+                   },
+                   {
+                       "leg":  "hybrid",
+                       "trial":  "rep1",
+                       "status":  "ok",
+                       "started_utc":  "2026-12-13T13:27:23Z",
+                       "ended_utc":  "2026-12-13T13:37:21Z"
+                   },
+                   {
+                       "leg":  "hybrid",
+                       "trial":  "rep2",
+                       "status":  "ok",
+                       "started_utc":  "2026-12-13T13:37:21Z",
+                       "ended_utc":  "2026-12-13T13:47:13Z"
+                   }
+               ],
+    "local_image_ids":  {
+                            "original":  "sha256:c85a8661bd48bb1755bc43ee8e6e473c0c3facfcf2e31e83b609ea63fd2695ed",
+                            "hybrid":  "sha256:db4d3761c16996b4e436089ee0b8c30b51a4b0a174ca69384fe800fea8f2ff31",
+                            "functions":  "sha256:744df5be8fe975267e93c0734312cd7453502b73a951f988e423bb2f15b778e6"
+                        },
+    "created_utc":  "2026-12-13T12:50:23Z",
+    "deadline_utc":  "2026-12-13T20:50:23Z",
+    "guard":  {
+                  "deadline_utc":  "2026-12-13T20:50:23Z",
+                  "budget_eur":  6,
+                  "budget_ok":  true,
+                  "logic_apps":  [
+                                     "logic-c2a-deadline",
+                                     "logic-c2a-budget"
+                                 ]
+              },
+    "acr":  "crc2acii6flnv63l2g",
+    "acr_server":  "crc2acii6flnv63l2g.azurecr.io",
+    "images":  {
+                   "original":  "crc2acii6flnv63l2g.azurecr.io/c2a/api-original:202612131351",
+                   "hybrid":  "crc2acii6flnv63l2g.azurecr.io/c2a/api-hybrid:202612131351",
+                   "mock":  "crc2acii6flnv63l2g.azurecr.io/c2a/email-mock:202612131351",
+                   "loadgen":  "crc2acii6flnv63l2g.azurecr.io/c2a/loadgen:202612131351"
+               },
+    "infra":  {
+                  "apiPlan":  "asp-c2a-api-cii6flnv63l2g",
+                  "appInsights":  "appi-c2a-cii6flnv63l2g",
+                  "functionApp":  "func-c2a-cii6flnv63l2g",
+                  "logAnalyticsCustomerId":  "18b3f5bb-959f-47dc-81c7-af41740b6282",
+                  "logAnalyticsWorkspace":  "log-c2a-cii6flnv63l2g",
+                  "mockFqdn":  "c2a-mock-cii6flnv63l2g.swedencentral.azurecontainer.io",
+                  "mysqlFqdn":  "mysql-c2a-cii6flnv63l2g.mysql.database.azure.com",
+                  "mysqlServer":  "mysql-c2a-cii6flnv63l2g",
+                  "serviceBusNamespace":  "sb-c2a-cii6flnv63l2g",
+                  "storageAccount":  "stc2acii6flnv63l2g"
+              },
+    "mock_fqdn":  "c2a-mock-cii6flnv63l2g.swedencentral.azurecontainer.io",
+    "functions_deployed_utc":  "2026-12-13T12:58:02Z",
+    "functions_last_activity_utc":  "2026-12-13T13:47:13Z",
+    "api_site":  "app-c2a-api-cii6flnv63l2g",
+    "api_host":  "app-c2a-api-cii6flnv63l2g.azurewebsites.net",
+    "current_db":  "c2a_hybrid_rep3_144713",
+    "current_arch":  "hybrid"
+}

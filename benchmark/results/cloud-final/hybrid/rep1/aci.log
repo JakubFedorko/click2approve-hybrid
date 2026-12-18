@@ -1,0 +1,25 @@
+[14:30:11] trial hybrid/rep1 (mode rep, seed 1, cold probe 1) against https://app-c2a-api-cii6flnv63l2g.azurewebsites.net
+[14:30:11]   API ready
+[14:30:11]   seed: register 20 users
+      [clock] offset=17 ms (+/- 1.5 ms), 40 samples
+[14:30:18]   cold-start probe: one request, 3 notifications
+[14:30:21]   coldprobe: [1] req/s x 1 s
+      [coldprobe]
+        s0001: ok=2 fail=0 dropped=0 achieved=2.0/s p50=344.9 p95=573.5 p99=593.8 ms
+[14:30:33]   cold-start probe: 6/6 delivered, 0 duplicates, delay p50=9344.0 p95=9847.75 max=9848 ms (before clock correction)
+[14:30:33]   warmup: [10] req/s x 30 s
+      [warmup]
+        s0010: ok=300 fail=0 dropped=0 achieved=10.0/s p50=82.6 p95=104.3 p99=117.8 ms
+[14:31:10]   latency: [2] req/s x 120 s
+      [latency]
+        s0002: ok=241 fail=0 dropped=0 achieved=2.0/s p50=82.7 p95=102.2 p99=116.2 ms
+[14:33:13]   latency notifications: 723/723 delivered, 0 duplicates, delay p50=234.0 p95=257.0 max=328 ms (before clock correction)
+[14:33:16]   capacity: [5,10,20,40] req/s x 60 s
+      [capacity]
+        s0005: ok=301 fail=0 dropped=0 achieved=5.0/s p50=82.7 p95=106.6 p99=118.8 ms
+        s0010: ok=601 fail=0 dropped=0 achieved=10.0/s p50=84.9 p95=106.0 p99=130.2 ms
+        s0020: ok=1201 fail=0 dropped=0 achieved=20.0/s p50=94.8 p95=379.7 p99=470.7 ms
+        s0040: ok=2401 fail=0 dropped=0 achieved=40.0/s p50=287.2 p95=422.1 p99=491.8 ms
+[14:38:14]   capacity notifications: 13512/13512 delivered, 0 duplicates, delay p50=4328.0 p95=50827.0 max=55671 ms (before clock correction)
+      [clock] offset=12.5 ms (+/- 1.5 ms), 40 samples
+[14:38:14] done in 483 s

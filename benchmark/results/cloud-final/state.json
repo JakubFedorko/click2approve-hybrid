@@ -1,0 +1,133 @@
+{
+    "run_id":  "cloud-final",
+    "subscription":  "00000000-0000-0000-0000-000000000000",
+    "resource_group":  "rg-c2a-cloudtest",
+    "location":  "swedencentral",
+    "loadgen_hours":  1.9395066619166665,
+    "functions_backoff":  "false",
+    "trials":  [
+                   {
+                       "leg":  "original",
+                       "trial":  "rep1",
+                       "status":  "ok",
+                       "started_utc":  "2026-12-13T13:56:23Z",
+                       "ended_utc":  "2026-12-13T14:07:19Z"
+                   },
+                   {
+                       "leg":  "original",
+                       "trial":  "rep2",
+                       "status":  "ok",
+                       "started_utc":  "2026-12-13T14:07:19Z",
+                       "ended_utc":  "2026-12-13T14:17:58Z"
+                   },
+                   {
+                       "leg":  "original",
+                       "trial":  "rep3",
+                       "status":  "ok",
+                       "started_utc":  "2026-12-13T14:17:58Z",
+                       "ended_utc":  "2026-12-13T14:28:11Z"
+                   },
+                   {
+                       "leg":  "hybrid",
+                       "trial":  "rep1",
+                       "status":  "ok",
+                       "started_utc":  "2026-12-13T14:28:11Z",
+                       "ended_utc":  "2026-12-13T14:38:41Z"
+                   },
+                   {
+                       "leg":  "hybrid",
+                       "trial":  "rep2",
+                       "status":  "ok",
+                       "started_utc":  "2026-12-13T14:38:41Z",
+                       "ended_utc":  "2026-12-13T14:48:35Z"
+                   },
+                   {
+                       "leg":  "hybrid",
+                       "trial":  "rep3",
+                       "status":  "ok",
+                       "started_utc":  "2026-12-13T14:48:35Z",
+                       "ended_utc":  "2026-12-13T14:58:33Z"
+                   },
+                   {
+                       "leg":  "hybridrp",
+                       "trial":  "rep1",
+                       "status":  "ok",
+                       "started_utc":  "2026-12-13T14:59:29Z",
+                       "ended_utc":  "2026-12-13T15:09:36Z"
+                   },
+                   {
+                       "leg":  "hybridrp",
+                       "trial":  "rep2",
+                       "status":  "ok",
+                       "started_utc":  "2026-12-13T15:09:36Z",
+                       "ended_utc":  "2026-12-13T15:19:34Z"
+                   },
+                   {
+                       "leg":  "hybridrp",
+                       "trial":  "rep3",
+                       "status":  "ok",
+                       "started_utc":  "2026-12-13T15:19:34Z",
+                       "ended_utc":  "2026-12-13T15:29:20Z"
+                   },
+                   {
+                       "leg":  "probe",
+                       "trial":  "probe1",
+                       "status":  "ok",
+                       "started_utc":  "2026-12-13T15:54:32Z",
+                       "ended_utc":  "2026-12-13T15:56:30Z"
+                   },
+                   {
+                       "leg":  "probe",
+                       "trial":  "probe2",
+                       "status":  "ok",
+                       "started_utc":  "2026-12-13T16:21:30Z",
+                       "ended_utc":  "2026-12-13T16:23:26Z"
+                   }
+               ],
+    "local_image_ids":  {
+                            "original":  "sha256:ec59043d8d0b1ecc99a8842869ab06b9ba220aeb5982da3bad75503132cfe36e",
+                            "hybrid":  "sha256:4991bc614c3149ec2f604b57282851905ff90de8a2e3d86ee42bcd9da80dacb8",
+                            "functions":  "sha256:744df5be8fe975267e93c0734312cd7453502b73a951f988e423bb2f15b778e6"
+                        },
+    "created_utc":  "2026-12-13T12:50:23Z",
+    "deadline_utc":  "2026-12-13T20:50:23Z",
+    "guard":  {
+                  "deadline_utc":  "2026-12-13T20:50:23Z",
+                  "budget_eur":  6,
+                  "budget_ok":  true,
+                  "logic_apps":  [
+                                     "logic-c2a-deadline",
+                                     "logic-c2a-budget"
+                                 ]
+              },
+    "acr":  "crc2acii6flnv63l2g",
+    "acr_server":  "crc2acii6flnv63l2g.azurecr.io",
+    "images":  {
+                   "original":  "crc2acii6flnv63l2g.azurecr.io/c2a/api-original:202612131456",
+                   "hybrid":  "crc2acii6flnv63l2g.azurecr.io/c2a/api-hybrid:202612131456",
+                   "mock":  "crc2acii6flnv63l2g.azurecr.io/c2a/email-mock:202612131456",
+                   "loadgen":  "crc2acii6flnv63l2g.azurecr.io/c2a/loadgen:202612131456"
+               },
+    "infra":  {
+                  "apiPlan":  "asp-c2a-api-cii6flnv63l2g",
+                  "appInsights":  "appi-c2a-cii6flnv63l2g",
+                  "functionApp":  "func-c2a-cii6flnv63l2g",
+                  "logAnalyticsCustomerId":  "18b3f5bb-959f-47dc-81c7-af41740b6282",
+                  "logAnalyticsWorkspace":  "log-c2a-cii6flnv63l2g",
+                  "mockFqdn":  "c2a-mock-cii6flnv63l2g.swedencentral.azurecontainer.io",
+                  "mysqlFqdn":  "mysql-c2a-cii6flnv63l2g.mysql.database.azure.com",
+                  "mysqlServer":  "mysql-c2a-cii6flnv63l2g",
+                  "serviceBusNamespace":  "sb-c2a-cii6flnv63l2g",
+                  "storageAccount":  "stc2acii6flnv63l2g"
+              },
+    "mock_fqdn":  "c2a-mock-cii6flnv63l2g.swedencentral.azurecontainer.io",
+    "functions_deployed_utc":  "2026-12-13T12:58:02Z",
+    "functions_last_activity_utc":  "2026-12-13T16:23:26Z",
+    "api_site":  "app-c2a-api-cii6flnv63l2g",
+    "api_host":  "app-c2a-api-cii6flnv63l2g.azurewebsites.net",
+    "current_db":  "c2a_probe_163017",
+    "current_arch":  "hybrid",
+    "collected_utc":  "2026-12-13T16:27:26Z",
+    "deleted_utc":  "2026-12-13T16:32:40Z",
+    "estimated_cost_eur":  2.22
+}

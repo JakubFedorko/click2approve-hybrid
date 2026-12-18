@@ -1,0 +1,18 @@
+{
+    "$schema":  "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+    "contentVersion":  "1.0.0.0",
+    "parameters":  {
+                       "location":  {
+                                        "value":  "swedencentral"
+                                    },
+                       "image":  {
+                                     "value":  "crc2acii6flnv63l2g.azurecr.io/c2a/api-hybrid:202612131456"
+                                 },
+                       "arch":  {
+                                    "value":  "hybridrp"
+                                },
+                       "dbName":  {
+                                      "value":  "c2a_hybridrp_rep3_161934"
+                                  }
+                   }
+}

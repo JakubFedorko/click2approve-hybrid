@@ -1,0 +1,19 @@
+{
+  "status": "ok",
+  "leg": "original",
+  "trial": "rep1",
+  "mode": "rep",
+  "started_ms": 1797166860034,
+  "ended_ms": 1797167309489,
+  "base_url": "https://app-c2a-api-cii6flnv63l2g.azurewebsites.net",
+  "config": {
+    "capacity_steps": "5,10,20,40",
+    "capacity_seconds": 60,
+    "latency_rps": 2,
+    "latency_seconds": 120,
+    "approvers": 3,
+    "cold_probe": 0,
+    "id_offset": 10100000,
+    "database": "c2a_original_rep1_135932"
+  }
+}

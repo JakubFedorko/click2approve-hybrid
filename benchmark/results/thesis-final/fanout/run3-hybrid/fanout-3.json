@@ -1,0 +1,27 @@
+{
+ "test": "fanout-3",
+ "step_seconds": 40,
+ "approvers": 3,
+ "start_ms": 1797147228630,
+ "steps": [
+  {
+   "step": "s0002",
+   "target_rps": 2,
+   "window_start_ms": 1797147228630,
+   "window_end_ms": 1797147268630,
+   "ok": 81,
+   "failed": 0,
+   "dropped": 0,
+   "latency_ms": {
+    "count": 81,
+    "avg": 52.84257737037037,
+    "min": 47.059733,
+    "med": 51.973266,
+    "p90": 57.63127,
+    "p95": 62.440531,
+    "p99": 72.91458779999999,
+    "max": 73.479719
+   }
+  }
+ ]
+}

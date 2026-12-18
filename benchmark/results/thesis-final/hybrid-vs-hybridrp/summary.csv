@@ -1,0 +1,59 @@
+experiment,metric,label,unit,arch,n,median,q1,q3,delta_pct_hybridrp_vs_hybrid,mann_whitney_p,cliffs_delta
+realistic,startup_s,API time-to-ready,s,hybrid,10,2.9055,2.867,3.07925,-0.051626226122872376,0.811275411894607,0.07
+realistic,startup_s,API time-to-ready,s,hybridrp,10,2.904,2.88225,3.053,-0.051626226122872376,0.811275411894607,0.07
+realistic,functions_startup_s,Functions host time-to-ready,s,hybrid,10,2.8280000000000003,2.58075,2.876,1.6619519094766515,0.4696572777068133,0.2
+realistic,functions_startup_s,Functions host time-to-ready,s,hybridrp,10,2.875,2.81925,2.88275,1.6619519094766515,0.4696572777068133,0.2
+realistic,idle_api_mem_mb,"API memory, idle",MB,hybrid,10,89.2875,89.25660714285715,89.32142857142857,12.631747365052712,1.082508822446903e-05,1.0
+realistic,idle_api_mem_mb,"API memory, idle",MB,hybridrp,10,100.56607142857143,100.23803571428572,100.69571428571427,12.631747365052712,1.082508822446903e-05,1.0
+realistic,idle_api_threads,"API threads, idle",,hybrid,10,38.0,37.0,38.0,0.0,0.08668730650154799,0.3
+realistic,idle_api_threads,"API threads, idle",,hybridrp,10,38.0,38.0,38.0,0.0,0.08668730650154799,0.3
+realistic,idle_fn_mem_mb,"Functions memory, idle",MB,hybrid,10,81.83035714285714,81.54964285714286,81.94678571428571,-0.6114566284779023,0.04325705254497824,-0.54
+realistic,idle_fn_mem_mb,"Functions memory, idle",MB,hybridrp,10,81.33,81.27910714285716,81.55392857142857,-0.6114566284779023,0.04325705254497824,-0.54
+realistic,lat_p50,Submit latency p50 (unloaded),ms,hybrid,10,52.32126,51.9224575,53.23734225,-62.475740263135876,1.082508822446903e-05,-1.0
+realistic,lat_p50,Submit latency p50 (unloaded),ms,hybridrp,10,19.633165499999997,19.27587525,19.71423025,-62.475740263135876,1.082508822446903e-05,-1.0
+realistic,lat_p95,Submit latency p95 (unloaded),ms,hybrid,10,61.00324995,59.728986000000006,62.951268750000004,-57.466513634492024,1.082508822446903e-05,-1.0
+realistic,lat_p95,Submit latency p95 (unloaded),ms,hybridrp,10,25.946809000000002,23.64329465,28.86546075,-57.466513634492024,1.082508822446903e-05,-1.0
+realistic,lat_p99,Submit latency p99 (unloaded),ms,hybrid,10,68.03945327999995,65.197014,72.11594955,-56.09504771141216,1.082508822446903e-05,-1.0
+realistic,lat_p99,Submit latency p99 (unloaded),ms,hybridrp,10,29.872689499999993,26.852912764999996,35.50466844999998,-56.09504771141216,1.082508822446903e-05,-1.0
+realistic,email_delay_p50,Notification delay p50 (unloaded),ms,hybrid,10,189.5,189.0,190.0,-1.8469656992084433,0.0006495052934681418,-0.83
+realistic,email_delay_p50,Notification delay p50 (unloaded),ms,hybridrp,10,186.0,185.0,186.0,-1.8469656992084433,0.0006495052934681418,-0.83
+realistic,email_delay_p95,Notification delay p95 (unloaded),ms,hybrid,10,202.0,201.0,202.67499999999998,-3.737623762376243,0.0020026413215267704,-0.78
+realistic,email_delay_p95,Notification delay p95 (unloaded),ms,hybridrp,10,194.45,190.25,196.5,-3.737623762376243,0.0020026413215267704,-0.78
+realistic,durability_delivered_pct,Notifications delivered across restart,%,hybrid,10,100.0,100.0,100.0,0.0,1.0,0.0
+realistic,durability_delivered_pct,Notifications delivered across restart,%,hybridrp,10,100.0,100.0,100.0,0.0,1.0,0.0
+realistic,durability_duplicates,Duplicate notifications across restart,,hybrid,10,0.0,0.0,0.0,,1.0,0.0
+realistic,durability_duplicates,Duplicate notifications across restart,,hybridrp,10,0.0,0.0,0.0,,1.0,0.0
+realistic,cap_api_cpu_top_pct,API CPU at highest sustained load step,% core,hybrid,10,18.079846794261115,17.979457457645324,18.351538072513577,54.29004504280487,1.082508822446903e-05,1.0
+realistic,cap_api_cpu_top_pct,API CPU at highest sustained load step,% core,hybridrp,10,27.895403762535587,27.624244717042124,28.417463998049545,54.29004504280487,1.082508822446903e-05,1.0
+realistic,cap_fn_cpu_top_pct,Functions CPU at highest sustained load step,% core,hybrid,10,38.317284444280475,38.137565100695156,38.96482870622105,-26.027779242001593,1.082508822446903e-05,-1.0
+realistic,cap_fn_cpu_top_pct,Functions CPU at highest sustained load step,% core,hybridrp,10,28.344146237593336,28.174106347547912,28.91251926509483,-26.027779242001593,1.082508822446903e-05,-1.0
+realistic,cap_api_mem_avg_mb,"API memory during capacity test, mean",MB,hybrid,10,130.3310810810811,129.89481081081078,131.08295945945946,-2.3085696510964904,0.00012990105869362836,-0.92
+realistic,cap_api_mem_avg_mb,"API memory during capacity test, mean",MB,hybridrp,10,127.3222972972973,125.83412162162162,127.53918918918919,-2.3085696510964904,0.00012990105869362836,-0.92
+realistic,cap_api_mem_peak_mb,"API memory during capacity test, peak",MB,hybrid,10,139.75,139.45,139.975,6.940966010733445,1.082508822446903e-05,1.0
+realistic,cap_api_mem_peak_mb,"API memory during capacity test, peak",MB,hybridrp,10,149.45,147.92499999999998,150.725,6.940966010733445,1.082508822446903e-05,1.0
+realistic,cap_fn_mem_peak_mb,"Functions memory during capacity test, peak",MB,hybrid,10,167.35,166.925,169.075,2.539587690469077,0.054926497650955856,0.51
+realistic,cap_fn_mem_peak_mb,"Functions memory during capacity test, peak",MB,hybridrp,10,171.6,169.275,173.8,2.539587690469077,0.054926497650955856,0.51
+realistic,cap_email_delivered_pct,Notifications delivered within drain window,%,hybrid,10,100.0,100.0,100.0,0.0,1.0,0.0
+realistic,cap_email_delivered_pct,Notifications delivered within drain window,%,hybridrp,10,100.0,100.0,100.0,0.0,1.0,0.0
+realistic,cap_email_delay_p95,Notification delay p95 under load,ms,hybrid,10,203.0,203.0,204.0,-5.172413793103448,1.082508822446903e-05,-1.0
+realistic,cap_email_delay_p95,Notification delay p95 under load,ms,hybridrp,10,192.5,191.0,198.25,-5.172413793103448,1.082508822446903e-05,-1.0
+realistic,cap_drain_s,Notification backlog drain after load,s,hybrid,10,0.1895,0.09525,0.19775,-5.013192612137208,0.25482257680400094,-0.31
+realistic,cap_drain_s,Notification backlog drain after load,s,hybridrp,10,0.18,0.17675,0.18375,-5.013192612137208,0.25482257680400094,-0.31
+fanout,fanout_slope_ms,Submit latency added per extra approver (p50),ms,hybrid,3,7.41890054189944,7.41216971368715,7.585416430167597,-93.13682904980311,0.1,-1.0
+fanout,fanout_slope_ms,Submit latency added per extra approver (p50),ms,hybridrp,3,0.5091718268156427,0.5000748296089387,0.5294465782122906,-93.13682904980311,0.1,-1.0
+fanout,fanout_p50_max,Submit latency p50 at the largest fan-out,ms,hybrid,3,102.8382815,102.57980475,103.70833024999999,-77.83109055551458,0.1,-1.0
+fanout,fanout_p50_max,Submit latency p50 at the largest fan-out,ms,hybridrp,3,22.7981255,22.75211475,22.98701225,-77.83109055551458,0.1,-1.0
+fanout,fanout_delay_p95_max,Notification delay p95 at the largest fan-out,ms,hybrid,3,249.0,248.77499999999998,250.27499999999998,-20.883534136546185,0.1,-1.0
+fanout,fanout_delay_p95_max,Notification delay p95 at the largest fan-out,ms,hybridrp,3,197.0,195.5,198.0,-20.883534136546185,0.1,-1.0
+outage,outage_delivered_pct,Delivered after provider recovery (no intervention),%,hybrid,5,78.87788778877888,78.87788778877888,78.87788778877888,26.778242677824263,0.007936507936507936,1.0
+outage,outage_delivered_pct,Delivered after provider recovery (no intervention),%,hybridrp,5,100.0,100.0,100.0,26.778242677824263,0.007936507936507936,1.0
+outage,outage_recovery_s,Last delivery after provider recovery,s,hybrid,5,3.488,3.243,3.547,3924.0252293577983,0.007936507936507936,1.0
+outage,outage_recovery_s,Last delivery after provider recovery,s,hybridrp,5,140.358,140.329,140.771,3924.0252293577983,0.007936507936507936,1.0
+outage,outage_dead_lettered_pct,Dead-lettered,%,hybrid,5,21.122112211221122,21.122112211221122,21.122112211221122,-99.99999999999999,0.007936507936507936,-1.0
+outage,outage_dead_lettered_pct,Dead-lettered,%,hybridrp,5,0.0,0.0,0.0,-99.99999999999999,0.007936507936507936,-1.0
+outage,outage_after_replay_pct,Delivered after dead-letter replay,%,hybrid,5,100.0,100.0,100.0,0.0,1.0,0.0
+outage,outage_after_replay_pct,Delivered after dead-letter replay,%,hybridrp,5,100.0,100.0,100.0,0.0,1.0,0.0
+outage,outage_failed_calls_per_msg,Failed provider calls per notification,,hybrid,5,5.920792079207921,5.910891089108911,5.94,-64.32552954292085,0.007936507936507936,-1.0
+outage,outage_failed_calls_per_msg,Failed provider calls per notification,,hybridrp,5,2.112211221122112,2.1056105610561056,2.132013201320132,-64.32552954292085,0.007936507936507936,-1.0
+outage,outage_duplicates,Duplicate notifications,,hybrid,5,0.0,0.0,0.0,,1.0,0.0
+outage,outage_duplicates,Duplicate notifications,,hybridrp,5,0.0,0.0,0.0,,1.0,0.0

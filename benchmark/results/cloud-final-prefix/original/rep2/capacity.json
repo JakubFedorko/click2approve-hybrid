@@ -1,0 +1,84 @@
+{
+ "test": "capacity",
+ "step_seconds": 60,
+ "approvers": 3,
+ "start_ms": 1797167624687,
+ "steps": [
+  {
+   "step": "s0005",
+   "target_rps": 5,
+   "window_start_ms": 1797167624687,
+   "window_end_ms": 1797167684687,
+   "ok": 301,
+   "failed": 0,
+   "dropped": 0,
+   "latency_ms": {
+    "count": 301,
+    "avg": 59.83662713289036,
+    "min": 48.067612,
+    "med": 57.729435,
+    "p90": 70.111899,
+    "p95": 73.622266,
+    "p99": 93.484428,
+    "max": 136.186682
+   }
+  },
+  {
+   "step": "s0010",
+   "target_rps": 10,
+   "window_start_ms": 1797167684687,
+   "window_end_ms": 1797167744687,
+   "ok": 601,
+   "failed": 0,
+   "dropped": 0,
+   "latency_ms": {
+    "count": 601,
+    "avg": 59.44439464559067,
+    "min": 43.20712,
+    "med": 56.643101,
+    "p90": 71.903164,
+    "p95": 77.182099,
+    "p99": 93.896675,
+    "max": 184.6586
+   }
+  },
+  {
+   "step": "s0020",
+   "target_rps": 20,
+   "window_start_ms": 1797167744687,
+   "window_end_ms": 1797167804687,
+   "ok": 841,
+   "failed": 78,
+   "dropped": 202,
+   "latency_ms": {
+    "count": 841,
+    "avg": 1082.175193585018,
+    "min": 42.966646,
+    "med": 57.012296,
+    "p90": 5699.270456,
+    "p95": 8763.447969,
+    "p99": 9752.999382400001,
+    "max": 9987.569455
+   }
+  },
+  {
+   "step": "s0040",
+   "target_rps": 40,
+   "window_start_ms": 1797167804687,
+   "window_end_ms": 1797167864687,
+   "ok": 0,
+   "failed": 1012,
+   "dropped": 1321,
+   "latency_ms": {
+    "count": 0,
+    "avg": 0,
+    "min": 0,
+    "med": 0,
+    "p90": 0,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   }
+  }
+ ]
+}

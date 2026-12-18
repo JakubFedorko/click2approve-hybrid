@@ -1,0 +1,7 @@
+[15:55:16] trial probe/probe1 (mode probe, seed 1, cold probe 1) against https://app-c2a-api-cii6flnv63l2g.azurewebsites.net
+[15:55:16]   API ready
+[15:55:16]   seed: register 20 users
+[15:55:22]   cold-start probe: one request, 3 notifications
+[15:55:25]   coldprobe: [1] req/s x 1 s
+[15:55:29]   cold-start probe: 6/6 delivered, 0 duplicates, delay p50=704.0 p95=1143.75 max=1144 ms (before clock correction)
+[15:55:30] done in 14 s

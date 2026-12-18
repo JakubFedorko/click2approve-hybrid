@@ -1,0 +1,100 @@
+experiment,metric,label,unit,arch,n,median,q1,q3,delta_pct_hybrid_vs_original,mann_whitney_p,cliffs_delta
+realistic,startup_s,API time-to-ready,s,original,10,2.8305,2.82025,2.84475,2.6497085320614797,0.002846998203035355,0.76
+realistic,startup_s,API time-to-ready,s,hybrid,10,2.9055,2.867,3.07925,2.6497085320614797,0.002846998203035355,0.76
+realistic,functions_startup_s,Functions host time-to-ready,s,hybrid,10,2.8280000000000003,2.58075,2.876,,,
+realistic,idle_api_mem_mb,"API memory, idle",MB,original,10,86.92964285714285,86.78821428571429,87.02160714285715,2.712374128502935,1.082508822446903e-05,1.0
+realistic,idle_api_mem_mb,"API memory, idle",MB,hybrid,10,89.2875,89.25660714285715,89.32142857142857,2.712374128502935,1.082508822446903e-05,1.0
+realistic,idle_api_threads,"API threads, idle",,original,10,38.0,38.0,38.0,0.0,0.633841390807335,-0.14
+realistic,idle_api_threads,"API threads, idle",,hybrid,10,38.0,37.0,38.0,0.0,0.633841390807335,-0.14
+realistic,idle_fn_mem_mb,"Functions memory, idle",MB,hybrid,10,81.83035714285714,81.54964285714286,81.94678571428571,,,
+realistic,lat_p50,Submit latency p50 (unloaded),ms,original,10,22.0966125,22.00680375,22.42849875,136.7840771973532,1.082508822446903e-05,1.0
+realistic,lat_p50,Submit latency p50 (unloaded),ms,hybrid,10,52.32126,51.9224575,53.23734225,136.7840771973532,1.082508822446903e-05,1.0
+realistic,lat_p95,Submit latency p95 (unloaded),ms,original,10,27.1485205,26.695587037499998,27.71430275,124.7019315472458,1.082508822446903e-05,1.0
+realistic,lat_p95,Submit latency p95 (unloaded),ms,hybrid,10,61.00324995,59.728986000000006,62.951268750000004,124.7019315472458,1.082508822446903e-05,1.0
+realistic,lat_p99,Submit latency p99 (unloaded),ms,original,10,30.51699551499999,29.41809205,37.48071259999997,122.95593695177683,1.082508822446903e-05,1.0
+realistic,lat_p99,Submit latency p99 (unloaded),ms,hybrid,10,68.03945327999995,65.197014,72.11594955,122.95593695177683,1.082508822446903e-05,1.0
+realistic,email_delay_p50,Notification delay p50 (unloaded),ms,original,10,173.0,173.0,173.0,9.53757225433526,1.082508822446903e-05,1.0
+realistic,email_delay_p50,Notification delay p50 (unloaded),ms,hybrid,10,189.5,189.0,190.0,9.53757225433526,1.082508822446903e-05,1.0
+realistic,email_delay_p95,Notification delay p95 (unloaded),ms,original,10,178.5,178.0,179.0,13.165266106442576,1.082508822446903e-05,1.0
+realistic,email_delay_p95,Notification delay p95 (unloaded),ms,hybrid,10,202.0,201.0,202.67499999999998,13.165266106442576,1.082508822446903e-05,1.0
+realistic,durability_delivered_pct,Notifications delivered across restart,%,original,10,51.27299484915379,51.111111111111114,51.434878587196465,95.03444316877152,1.082508822446903e-05,1.0
+realistic,durability_delivered_pct,Notifications delivered across restart,%,hybrid,10,100.0,100.0,100.0,95.03444316877152,1.082508822446903e-05,1.0
+realistic,durability_duplicates,Duplicate notifications across restart,,original,10,0.0,0.0,0.0,,1.0,0.0
+realistic,durability_duplicates,Duplicate notifications across restart,,hybrid,10,0.0,0.0,0.0,,1.0,0.0
+realistic,cap_api_cpu_top_pct,API CPU at highest sustained load step,% core,original,10,19.095021830012605,18.996366605263002,19.249472909964886,-5.316438204620894,0.0004871289701011063,-0.86
+realistic,cap_api_cpu_top_pct,API CPU at highest sustained load step,% core,hybrid,10,18.079846794261115,17.979457457645324,18.351538072513577,-5.316438204620894,0.0004871289701011063,-0.86
+realistic,cap_fn_cpu_top_pct,Functions CPU at highest sustained load step,% core,hybrid,10,38.317284444280475,38.137565100695156,38.96482870622105,,,
+realistic,cap_api_mem_avg_mb,"API memory during capacity test, mean",MB,original,10,169.42666666666668,168.45433333333332,170.474,-23.07522561516423,1.082508822446903e-05,-1.0
+realistic,cap_api_mem_avg_mb,"API memory during capacity test, mean",MB,hybrid,10,130.3310810810811,129.89481081081078,131.08295945945946,-23.07522561516423,1.082508822446903e-05,-1.0
+realistic,cap_api_mem_peak_mb,"API memory during capacity test, peak",MB,original,10,180.9,180.27499999999998,181.95,-22.747374239911558,1.082508822446903e-05,-1.0
+realistic,cap_api_mem_peak_mb,"API memory during capacity test, peak",MB,hybrid,10,139.75,139.45,139.975,-22.747374239911558,1.082508822446903e-05,-1.0
+realistic,cap_fn_mem_peak_mb,"Functions memory during capacity test, peak",MB,hybrid,10,167.35,166.925,169.075,,,
+realistic,cap_email_delivered_pct,Notifications delivered within drain window,%,original,10,100.0,100.0,100.0,0.0,1.0,0.0
+realistic,cap_email_delivered_pct,Notifications delivered within drain window,%,hybrid,10,100.0,100.0,100.0,0.0,1.0,0.0
+realistic,cap_email_delay_p95,Notification delay p95 under load,ms,original,10,176.0,176.0,178.25,15.340909090909092,1.082508822446903e-05,1.0
+realistic,cap_email_delay_p95,Notification delay p95 under load,ms,hybrid,10,203.0,203.0,204.0,15.340909090909092,1.082508822446903e-05,1.0
+realistic,cap_drain_s,Notification backlog drain after load,s,original,10,0.167,0.165,0.169,13.473053892215562,0.18373422243391282,0.36
+realistic,cap_drain_s,Notification backlog drain after load,s,hybrid,10,0.1895,0.09525,0.19775,13.473053892215562,0.18373422243391282,0.36
+stubbed,startup_s,API time-to-ready,s,original,10,2.7855,2.64525,2.8055,1.5078082929456207,0.01854337612851545,0.62
+stubbed,startup_s,API time-to-ready,s,hybrid,10,2.8275,2.811,2.851,1.5078082929456207,0.01854337612851545,0.62
+stubbed,idle_api_mem_mb,"API memory, idle",MB,original,10,80.36249999999998,80.31125,80.51571428571428,1.0870386418683495,0.0004871289701011063,0.86
+stubbed,idle_api_mem_mb,"API memory, idle",MB,hybrid,10,81.23607142857144,81.00821428571429,81.34421428571429,1.0870386418683495,0.0004871289701011063,0.86
+stubbed,idle_api_threads,"API threads, idle",,original,10,37.0,37.0,37.75,0.0,0.8699690402476781,-0.04
+stubbed,idle_api_threads,"API threads, idle",,hybrid,10,37.0,37.0,37.0,0.0,0.8699690402476781,-0.04
+stubbed,lat_p50,Submit latency p50 (unloaded),ms,original,10,21.591748000000003,21.145663875,21.676898,-1.7893410019420553,0.21756262313537855,-0.34
+stubbed,lat_p50,Submit latency p50 (unloaded),ms,hybrid,10,21.205398,20.9033155,21.554993,-1.7893410019420553,0.21756262313537855,-0.34
+stubbed,lat_p95,Submit latency p95 (unloaded),ms,original,10,25.949275,25.4816176875,26.2521328125,-2.1394952267452494,0.3149992422438243,-0.28
+stubbed,lat_p95,Submit latency p95 (unloaded),ms,hybrid,10,25.394091500000002,25.05772525,26.359074,-2.1394952267452494,0.3149992422438243,-0.28
+stubbed,lat_p99,Submit latency p99 (unloaded),ms,original,10,29.042081419999988,28.303407987499988,30.787664349999986,-0.6627693697857433,0.43587217735824546,-0.22
+stubbed,lat_p99,Submit latency p99 (unloaded),ms,hybrid,10,28.849599399999992,28.3527395,29.35114473499999,-0.6627693697857433,0.43587217735824546,-0.22
+stubbed,max_sustainable_rps,"Max sustainable load (p95 < 500 ms, errors < 1 %)",req/s,original,10,200.0,200.0,200.0,0.0,1.0,-0.1
+stubbed,max_sustainable_rps,"Max sustainable load (p95 < 500 ms, errors < 1 %)",req/s,hybrid,10,200.0,200.0,200.0,0.0,1.0,-0.1
+stubbed,cap_api_cpu_ms_per_req,API CPU time per request (marginal),ms,original,10,9.933647732951169,9.912749010207662,9.997833607315183,0.724108200673043,0.06301283855463422,0.5
+stubbed,cap_api_cpu_ms_per_req,API CPU time per request (marginal),ms,hybrid,10,10.00557809081144,9.975878125883963,10.030082328610796,0.724108200673043,0.06301283855463422,0.5
+stubbed,cap_api_cpu_top_pct,API CPU at highest sustained load step,% core,original,10,197.8884182196575,196.59441949615766,198.93700606115036,0.4810571206661777,0.6305289138106476,0.14
+stubbed,cap_api_cpu_top_pct,API CPU at highest sustained load step,% core,hybrid,10,198.84037454647682,196.58924323369567,199.2341412280192,0.4810571206661777,0.6305289138106476,0.14
+stubbed,cap_api_mem_avg_mb,"API memory during capacity test, mean",MB,original,10,168.4780120481928,167.0331325301205,172.19096385542167,2.040593763799563,0.08920955205784926,0.46
+stubbed,cap_api_mem_avg_mb,"API memory during capacity test, mean",MB,hybrid,10,171.9159638554217,170.6796686746988,175.03855421686745,2.040593763799563,0.08920955205784926,0.46
+stubbed,cap_api_mem_peak_mb,"API memory during capacity test, peak",MB,original,10,449.6,440.325,452.375,2.224199288256228,0.06301283855463422,0.5
+stubbed,cap_api_mem_peak_mb,"API memory during capacity test, peak",MB,hybrid,10,459.6,449.825,475.0,2.224199288256228,0.06301283855463422,0.5
+fanout,fanout_slope_ms,Submit latency added per extra approver (p50),ms,original,3,0.28764865921787686,0.2683018561452512,0.45844263407821195,2479.1535278042306,0.1,1.0
+fanout,fanout_slope_ms,Submit latency added per extra approver (p50),ms,hybrid,3,7.41890054189944,7.41216971368715,7.585416430167597,2479.1535278042306,0.1,1.0
+fanout,fanout_p50_max,Submit latency p50 at the largest fan-out,ms,original,3,24.0904475,24.00764675,24.524277249999997,326.88406473146665,0.1,1.0
+fanout,fanout_p50_max,Submit latency p50 at the largest fan-out,ms,hybrid,3,102.8382815,102.57980475,103.70833024999999,326.88406473146665,0.1,1.0
+fanout,fanout_delay_p95_max,Notification delay p95 at the largest fan-out,ms,original,3,181.0,180.5,181.5,37.569060773480665,0.1,1.0
+fanout,fanout_delay_p95_max,Notification delay p95 at the largest fan-out,ms,hybrid,3,249.0,248.77499999999998,250.27499999999998,37.569060773480665,0.1,1.0
+outage,outage_delivered_pct,Delivered after provider recovery (no intervention),%,original,5,100.0,100.0,100.0,-21.12211221122112,0.007936507936507936,-1.0
+outage,outage_delivered_pct,Delivered after provider recovery (no intervention),%,hybrid,5,78.87788778877888,78.87788778877888,78.87788778877888,-21.12211221122112,0.007936507936507936,-1.0
+outage,outage_recovery_s,Last delivery after provider recovery,s,original,5,60.253,60.176,74.723,-94.21107662688995,0.007936507936507936,-1.0
+outage,outage_recovery_s,Last delivery after provider recovery,s,hybrid,5,3.488,3.243,3.547,-94.21107662688995,0.007936507936507936,-1.0
+outage,outage_dead_lettered_pct,Dead-lettered,%,hybrid,5,21.122112211221122,21.122112211221122,21.122112211221122,,,
+outage,outage_after_replay_pct,Delivered after dead-letter replay,%,hybrid,5,100.0,100.0,100.0,,,
+outage,outage_failed_calls_per_msg,Failed provider calls per notification,,original,5,0.7733333333333333,0.7722772277227723,0.7833333333333333,665.6196654148173,0.007936507936507936,1.0
+outage,outage_failed_calls_per_msg,Failed provider calls per notification,,hybrid,5,5.920792079207921,5.910891089108911,5.94,665.6196654148173,0.007936507936507936,1.0
+outage,outage_duplicates,Duplicate notifications,,original,5,0.0,0.0,0.0,,1.0,0.0
+outage,outage_duplicates,Duplicate notifications,,hybrid,5,0.0,0.0,0.0,,1.0,0.0
+soak,soak_api_mem_growth,API memory growth during soak,MB/min,original,3,11.232299686821419,11.102643306443369,11.332505998453536,-95.45173334232165,0.1,-1.0
+soak,soak_api_mem_growth,API memory growth during soak,MB/min,hybrid,3,0.5108749415462079,0.3849454352378378,0.6553662840770117,-95.45173334232165,0.1,-1.0
+soak,soak_api_mem_end,API memory at end of soak,MB,original,3,267.0866666666667,266.50333333333333,272.92,-51.02463619798817,0.1,-1.0
+soak,soak_api_mem_end,API memory at end of soak,MB,hybrid,3,130.80666666666667,129.84,132.33333333333334,-51.02463619798817,0.1,-1.0
+soak,soak_fn_mem_growth,Functions memory growth during soak,MB/min,hybrid,3,-0.8907769781492316,-0.9360468896662283,-0.6907452590863896,,,
+soak,soak_fn_mem_end,Functions memory at end of soak,MB,hybrid,3,172.7133333333333,172.6,173.67999999999998,,,
+soak,soak_p95_first,"Submit latency p95, first minute",ms,original,3,24.652783,24.455692499999998,24.6788455,147.84639121676446,0.1,1.0
+soak,soak_p95_first,"Submit latency p95, first minute",ms,hybrid,3,61.101033,60.647866,65.7732185,147.84639121676446,0.1,1.0
+soak,soak_p95_last,"Submit latency p95, last minute",ms,original,3,24.472937,24.288304500000002,24.5907725,150.70655802366505,0.1,1.0
+soak,soak_p95_last,"Submit latency p95, last minute",ms,hybrid,3,61.355258,61.201324,63.196614999999994,150.70655802366505,0.1,1.0
+soak,soak_api_cpu_pct,"API CPU during soak, mean",% core,original,3,15.765664984375977,15.760261939739255,15.808106476563193,-5.879442057790912,0.1,-1.0
+soak,soak_api_cpu_pct,"API CPU during soak, mean",% core,hybrid,3,14.838731846594161,14.790423533488255,14.874312308214096,-5.879442057790912,0.1,-1.0
+soak,soak_fn_cpu_pct,"Functions CPU during soak, mean",% core,hybrid,3,30.26074883856857,30.141572568008197,30.33701513197613,,,
+soak,soak_delay_p95,Notification delay p95 during soak,ms,original,3,176.0,176.0,177.0,17.045454545454547,0.1,1.0
+soak,soak_delay_p95,Notification delay p95 during soak,ms,hybrid,3,206.0,204.0,207.5,17.045454545454547,0.1,1.0
+soak,soak_delivered_pct,Notifications delivered,%,original,3,100.0,100.0,100.0,0.0,1.0,0.0
+soak,soak_delivered_pct,Notifications delivered,%,hybrid,3,100.0,100.0,100.0,0.0,1.0,0.0
+highload,max_sustainable_rps,"Max sustainable load (p95 < 500 ms, errors < 1 %)",req/s,original-stubbed,10,200.0,200.0,200.0,0.0,1.0,0.0
+highload,max_sustainable_rps,"Max sustainable load (p95 < 500 ms, errors < 1 %)",req/s,original-side-effects,3,200.0,200.0,200.0,0.0,1.0,0.0
+highload,cap_api_cpu_ms_per_req,API CPU time per request (marginal),ms,original-stubbed,10,9.933647732951169,9.912749010207662,9.997833607315183,3.399359421078672,0.006993006993006993,1.0
+highload,cap_api_cpu_ms_per_req,API CPU time per request (marginal),ms,original-side-effects,3,10.271328123018012,10.22488897142052,10.326588830660913,3.399359421078672,0.006993006993006993,1.0
+highload,cap_api_mem_peak_mb,"API memory during capacity test, peak",MB,original-stubbed,10,449.6,440.325,452.375,73.35409252669037,0.006993006993006993,1.0
+highload,cap_api_mem_peak_mb,"API memory during capacity test, peak",MB,original-side-effects,3,779.4,776.75,799.9,73.35409252669037,0.006993006993006993,1.0
+highload,cap_email_delivered_pct,Notifications delivered within drain window,%,original-side-effects,3,26.472632756067338,26.457706590574325,26.516703640721815,,,
+highload,cap_drain_s,Notification backlog drain after load,s,original-side-effects,3,121.299,121.2805,121.361,,,

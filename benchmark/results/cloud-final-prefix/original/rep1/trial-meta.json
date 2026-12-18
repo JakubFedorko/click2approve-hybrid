@@ -1,0 +1,34 @@
+{
+    "leg":  "original",
+    "trial":  "rep1",
+    "arch":  "original",
+    "mode":  "rep",
+    "image":  "crc2acii6flnv63l2g.azurecr.io/c2a/api-original:202612131351",
+    "cold_probe":  false,
+    "started_utc":  "2026-12-13T12:59:32Z",
+    "hours_since_created":  0.15,
+    "functions_idle_min":  1.5,
+    "api":  {
+                "configure_s":  41.2,
+                "ready_after_start_s":  0.5
+            },
+    "database":  "c2a_original_rep1_135932",
+    "environment":  {
+                        "MODE":  "rep",
+                        "SEED":  1,
+                        "COLD_PROBE":  0,
+                        "ID_OFFSET":  10100000,
+                        "USER_COUNT":  20,
+                        "APPROVERS":  3,
+                        "WARMUP_RPS":  10,
+                        "WARMUP_SECONDS":  30,
+                        "LATENCY_RPS":  2,
+                        "LATENCY_SECONDS":  120,
+                        "CAPACITY_STEPS":  "5,10,20,40",
+                        "CAPACITY_SECONDS":  60
+                    },
+    "loadgen_state":  "Terminated",
+    "ended_utc":  "2026-12-13T13:08:53Z",
+    "estimated_cost_eur":  0.66,
+    "status":  "ok"
+}

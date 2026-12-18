@@ -1,0 +1,9 @@
+[13:20:04] trial original/rep3 (mode rep, seed 1, cold probe 0) against https://app-c2a-api-cii6flnv63l2g.azurewebsites.net
+[13:20:04]   API ready
+[13:20:04]   seed: register 20 users
+[13:20:11]   warmup: [10] req/s x 30 s
+[13:20:48]   latency: [2] req/s x 120 s
+[13:22:51]   latency notifications: 723/723 delivered, 0 duplicates, delay p50=211.0 p95=230.0 max=248 ms (before clock correction)
+[13:22:54]   capacity: [5,10,20,40] req/s x 60 s
+[13:27:10]   capacity notifications: 6117/6117 delivered, 0 duplicates, delay p50=215.0 p95=290.0 max=85570 ms (before clock correction)
+[13:27:10] done in 426 s

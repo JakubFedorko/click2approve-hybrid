@@ -1,0 +1,8 @@
+{
+ "best_rtt_ms": 3,
+ "bound_ms": 1.5,
+ "median_rtt_ms": 4,
+ "offset_ms": 1,
+ "samples": 40,
+ "taken_ms": 1797167309450
+}

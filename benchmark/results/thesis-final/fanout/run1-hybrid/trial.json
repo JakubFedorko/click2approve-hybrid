@@ -1,0 +1,191 @@
+﻿{
+    "arch":  "hybrid",
+    "experiment":  "fanout",
+    "mode":  "fanout",
+    "run":  1,
+    "order":  2,
+    "config":  {
+                   "Preset":  "thorough",
+                   "UserCount":  20,
+                   "Approvers":  3,
+                   "WarmupRps":  10,
+                   "LatencyRps":  2,
+                   "DrainIdleSeconds":  20,
+                   "EmailDelayMs":  150,
+                   "BurstRps":  15,
+                   "BurstEmailDelayMs":  500,
+                   "RestartAfterSeconds":  2,
+                   "DurabilityIdleSeconds":  45,
+                   "OutageRps":  5,
+                   "SoakRps":  8,
+                   "FanoutRps":  2,
+                   "CooldownSeconds":  15,
+                   "K6Image":  "grafana/k6:1.7.1",
+                   "CoreRuns":  10,
+                   "FanoutRuns":  3,
+                   "OutageRuns":  5,
+                   "SoakRuns":  3,
+                   "HighloadRuns":  3,
+                   "IdleSeconds":  30,
+                   "WarmupSeconds":  30,
+                   "LatencySeconds":  120,
+                   "CapacitySeconds":  30,
+                   "StubbedSteps":  "10,25,50,75,100,125,150,175,200,250,300",
+                   "RealisticSteps":  "2,4,6,8,10",
+                   "HighloadSteps":  "10,25,50,75,100,125,150,200",
+                   "BurstSeconds":  10,
+                   "DurabilityTimeoutSeconds":  180,
+                   "DrainTimeoutSeconds":  120,
+                   "OutageBurstSeconds":  20,
+                   "OutageSeconds":  90,
+                   "RecoverySeconds":  360,
+                   "SoakMinutes":  10,
+                   "FanoutApprovers":  "1,3,5,10",
+                   "FanoutSeconds":  40
+               },
+    "startup_ms":  2941,
+    "functions_startup_ms":  2848,
+    "fanout":  [
+                   {
+                       "approvers":  1,
+                       "expected":  81,
+                       "latency_ms":  {
+                                          "count":  81,
+                                          "avg":  35.18736716049383,
+                                          "min":  30.810605,
+                                          "med":  34.793861,
+                                          "p90":  38.263983,
+                                          "p95":  39.142699,
+                                          "p99":  41.381657400000016,
+                                          "max":  45.421043
+                                      },
+                       "email":  {
+                                     "received":  81,
+                                     "unique_recipients":  81,
+                                     "duplicates":  0,
+                                     "failed":  0,
+                                     "first_ms":  1797145599895,
+                                     "last_ms":  1797145639890,
+                                     "delay_ms":  {
+                                                      "count":  81,
+                                                      "p50":  180.0,
+                                                      "p90":  183.0,
+                                                      "p95":  184.0,
+                                                      "p99":  185.60000000000002,
+                                                      "max":  188
+                                                  },
+                                     "config":  {
+                                                    "delay_ms":  150,
+                                                    "fail":  false
+                                                },
+                                     "now_ms":  1797145640185
+                                 }
+                   },
+                   {
+                       "approvers":  3,
+                       "expected":  243,
+                       "latency_ms":  {
+                                          "count":  81,
+                                          "avg":  53.9806072469136,
+                                          "min":  46.36637,
+                                          "med":  50.331817,
+                                          "p90":  54.692507,
+                                          "p95":  56.941504,
+                                          "p99":  107.2213908000007,
+                                          "max":  303.895126
+                                      },
+                       "email":  {
+                                     "received":  243,
+                                     "unique_recipients":  243,
+                                     "duplicates":  0,
+                                     "failed":  0,
+                                     "first_ms":  1797145645068,
+                                     "last_ms":  1797145685082,
+                                     "delay_ms":  {
+                                                      "count":  243,
+                                                      "p50":  188.0,
+                                                      "p90":  197.0,
+                                                      "p95":  199.0,
+                                                      "p99":  336.4000000000029,
+                                                      "max":  447
+                                                  },
+                                     "config":  {
+                                                    "delay_ms":  150,
+                                                    "fail":  false
+                                                },
+                                     "now_ms":  1797145685346
+                                 }
+                   },
+                   {
+                       "approvers":  5,
+                       "expected":  400,
+                       "latency_ms":  {
+                                          "count":  80,
+                                          "avg":  65.96172815000003,
+                                          "min":  60.331006,
+                                          "med":  65.68056,
+                                          "p90":  70.3194515,
+                                          "p95":  71.11442235,
+                                          "p99":  73.16789342999998,
+                                          "max":  75.624148
+                                      },
+                       "email":  {
+                                     "received":  400,
+                                     "unique_recipients":  400,
+                                     "duplicates":  0,
+                                     "failed":  0,
+                                     "first_ms":  1797145690242,
+                                     "last_ms":  1797145729770,
+                                     "delay_ms":  {
+                                                      "count":  400,
+                                                      "p50":  197.0,
+                                                      "p90":  211.0,
+                                                      "p95":  213.0,
+                                                      "p99":  216.0,
+                                                      "max":  220
+                                                  },
+                                     "config":  {
+                                                    "delay_ms":  150,
+                                                    "fail":  false
+                                                },
+                                     "now_ms":  1797145730480
+                                 }
+                   },
+                   {
+                       "approvers":  10,
+                       "expected":  810,
+                       "latency_ms":  {
+                                          "count":  81,
+                                          "avg":  109.47118067901229,
+                                          "min":  96.839016,
+                                          "med":  104.578379,
+                                          "p90":  111.480629,
+                                          "p95":  113.55721,
+                                          "p99":  182.1035214000009,
+                                          "max":  433.343707
+                                      },
+                       "email":  {
+                                     "received":  810,
+                                     "unique_recipients":  810,
+                                     "duplicates":  0,
+                                     "failed":  0,
+                                     "first_ms":  1797145735410,
+                                     "last_ms":  1797145775791,
+                                     "delay_ms":  {
+                                                      "count":  810,
+                                                      "p50":  218.0,
+                                                      "p90":  247.10000000000002,
+                                                      "p95":  251.54999999999995,
+                                                      "p99":  518.3699999999998,
+                                                      "max":  579
+                                                  },
+                                     "config":  {
+                                                    "delay_ms":  150,
+                                                    "fail":  false
+                                                },
+                                     "now_ms":  1797145776046
+                                 }
+                   }
+               ],
+    "status":  "ok"
+}

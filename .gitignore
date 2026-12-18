@@ -1,0 +1,6 @@
+# Python caches, .NET build outputs, and the files the cloud evaluation builds before deploying
+__pycache__/
+bin/
+obj/
+benchmark/cloud/build/
+*.stackdump

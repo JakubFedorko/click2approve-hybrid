@@ -1,0 +1,129 @@
+{
+    "tables":  [
+                   {
+                       "columns":  [
+                                       {
+                                           "name":  "minute",
+                                           "type":  "datetime"
+                                       },
+                                       {
+                                           "name":  "OperationName",
+                                           "type":  "string"
+                                       },
+                                       {
+                                           "name":  "ProblemId",
+                                           "type":  "string"
+                                       },
+                                       {
+                                           "name":  "count",
+                                           "type":  "long"
+                                       }
+                                   ],
+                       "name":  "PrimaryResult",
+                       "rows":  [
+                                    [
+                                        "2026-12-13T12:58:00Z",
+                                        "",
+                                        "Azure.RequestFailedException at Azure.Messaging.ServiceBus.Administration.HttpRequestAndResponse.ThrowIfRequestFailed",
+                                        2
+                                    ],
+                                    [
+                                        "2026-12-13T12:58:00Z",
+                                        "",
+                                        "Azure.RequestFailedException at Microsoft.Azure.WebJobs.Extensions.ServiceBus.Listeners.ServiceBusTargetScaler+\u003cGetScaleResultAsync\u003ed__11.MoveNext",
+                                        2
+                                    ],
+                                    [
+                                        "2026-12-13T13:18:00Z",
+                                        "",
+                                        "Azure.RequestFailedException at Microsoft.Azure.WebJobs.Extensions.ServiceBus.Listeners.ServiceBusTargetScaler+\u003cGetScaleResultAsync\u003ed__11.MoveNext",
+                                        2
+                                    ],
+                                    [
+                                        "2026-12-13T13:34:00Z",
+                                        "",
+                                        "Azure.RequestFailedException at Microsoft.Azure.WebJobs.Extensions.ServiceBus.Listeners.ServiceBusTargetScaler+\u003cGetScaleResultAsync\u003ed__11.MoveNext",
+                                        2
+                                    ],
+                                    [
+                                        "2026-12-13T13:55:00Z",
+                                        "",
+                                        "Azure.RequestFailedException at Microsoft.Azure.WebJobs.Extensions.ServiceBus.Listeners.ServiceBusTargetScaler+\u003cGetScaleResultAsync\u003ed__11.MoveNext",
+                                        2
+                                    ],
+                                    [
+                                        "2026-12-13T13:59:00Z",
+                                        "",
+                                        "Azure.RequestFailedException at Azure.Messaging.ServiceBus.Administration.HttpRequestAndResponse.ThrowIfRequestFailed",
+                                        2
+                                    ],
+                                    [
+                                        "2026-12-13T14:11:00Z",
+                                        "",
+                                        "Azure.RequestFailedException at Microsoft.Azure.WebJobs.Extensions.ServiceBus.Listeners.ServiceBusTargetScaler+\u003cGetScaleResultAsync\u003ed__11.MoveNext",
+                                        2
+                                    ],
+                                    [
+                                        "2026-12-13T14:35:00Z",
+                                        "",
+                                        "Azure.RequestFailedException at Microsoft.Azure.WebJobs.Extensions.ServiceBus.Listeners.ServiceBusTargetScaler+\u003cGetScaleResultAsync\u003ed__11.MoveNext",
+                                        2
+                                    ],
+                                    [
+                                        "2026-12-13T14:50:00Z",
+                                        "",
+                                        "Azure.RequestFailedException at Microsoft.Azure.WebJobs.Extensions.ServiceBus.Listeners.ServiceBusTargetScaler+\u003cGetScaleResultAsync\u003ed__11.MoveNext",
+                                        2
+                                    ],
+                                    [
+                                        "2026-12-13T14:58:00Z",
+                                        "",
+                                        "Azure.RequestFailedException at Azure.Messaging.ServiceBus.Administration.HttpRequestAndResponse.ThrowIfRequestFailed",
+                                        2
+                                    ],
+                                    [
+                                        "2026-12-13T14:58:00Z",
+                                        "",
+                                        "Azure.RequestFailedException at Microsoft.Azure.WebJobs.Extensions.ServiceBus.Listeners.ServiceBusTargetScaler+\u003cGetScaleResultAsync\u003ed__11.MoveNext",
+                                        2
+                                    ],
+                                    [
+                                        "2026-12-13T15:20:00Z",
+                                        "",
+                                        "Azure.RequestFailedException at Microsoft.Azure.WebJobs.Extensions.ServiceBus.Listeners.ServiceBusTargetScaler+\u003cGetScaleResultAsync\u003ed__11.MoveNext",
+                                        2
+                                    ],
+                                    [
+                                        "2026-12-13T15:29:00Z",
+                                        "",
+                                        "Azure.RequestFailedException at Microsoft.Azure.WebJobs.Extensions.ServiceBus.Listeners.ServiceBusTargetScaler+\u003cGetScaleResultAsync\u003ed__11.MoveNext",
+                                        2
+                                    ],
+                                    [
+                                        "2026-12-13T15:29:00Z",
+                                        "",
+                                        "Azure.RequestFailedException at Azure.Messaging.ServiceBus.Administration.HttpRequestAndResponse.ThrowIfRequestFailed",
+                                        2
+                                    ],
+                                    [
+                                        "2026-12-13T15:50:00Z",
+                                        "",
+                                        "Azure.RequestFailedException at Microsoft.Azure.WebJobs.Extensions.ServiceBus.Listeners.ServiceBusTargetScaler+\u003cGetScaleResultAsync\u003ed__11.MoveNext",
+                                        2
+                                    ],
+                                    [
+                                        "2026-12-13T16:05:00Z",
+                                        "",
+                                        "Azure.RequestFailedException at Microsoft.Azure.WebJobs.Extensions.ServiceBus.Listeners.ServiceBusTargetScaler+\u003cGetScaleResultAsync\u003ed__11.MoveNext",
+                                        2
+                                    ],
+                                    [
+                                        "2026-12-13T16:24:00Z",
+                                        "",
+                                        "Azure.RequestFailedException at Microsoft.Azure.WebJobs.Extensions.ServiceBus.Listeners.ServiceBusTargetScaler+\u003cGetScaleResultAsync\u003ed__11.MoveNext",
+                                        2
+                                    ]
+                                ]
+                   }
+               ]
+}

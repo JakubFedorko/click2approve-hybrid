@@ -1,0 +1,1 @@
+{"query":"AppTraces | where Message has_any (\"Host started\", \"Host initialized\", \"Job host started\", \"Starting Host\", \"Host lock lease acquired\") | project TimeGenerated, AppRoleInstance, Message | order by TimeGenerated asc","timespan":"2026-12-13T12:50:23Z/2026-12-13T16:27:26Z"}

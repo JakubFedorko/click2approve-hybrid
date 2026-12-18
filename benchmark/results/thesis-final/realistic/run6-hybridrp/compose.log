@@ -1,0 +1,897 @@
+﻿servicebus-1  | info: EmulatorLauncher[0]
+servicebus-1  |       Emulator Service is Launching On Platform:CBL-Mariner/Linux,X64
+servicebus-1  | info: EmulatorHealthCheckHelper[0]
+servicebus-1  |       Waiting for 10 seconds before starting the health check for SQL
+servicebus-1  | info: SQL-Setup[0]
+servicebus-1  |       Dropping databases 'SbMessageContainerDatabase00001' at 'Data Source=sqlserver,1433;User id=sa;Password=Bench_Passw0rd!;Initial Catalog=master;Encrypt=false;'...
+servicebus-1  | info: SQL-Setup[0]
+servicebus-1  |       Dropping databases 'SbGatewayDatabase' at 'Data Source=sqlserver,1433;User id=sa;Password=Bench_Passw0rd!;Initial Catalog=master;Encrypt=false;'...
+servicebus-1  | info: SQL-Setup[0]
+servicebus-1  |       Creating database 'SbGatewayDatabase' at 'Data Source=sqlserver,1433;User id=sa;Password=Bench_Passw0rd!;Initial Catalog=master;Encrypt=false;'...
+servicebus-1  | info: SQL-Setup[0]
+servicebus-1  |       CREATE DATABASE SbGatewayDatabase
+servicebus-1  | info: SQL-Setup[0]
+servicebus-1  |       Creating database 'SbMessageContainerDatabase00001' at 'Data Source=sqlserver,1433;User id=sa;Password=Bench_Passw0rd!;Initial Catalog=master;Encrypt=false;'...
+servicebus-1  | info: SQL-Setup[0]
+servicebus-1  |       CREATE DATABASE SbMessageContainerDatabase00001
+servicebus-1  | info: a.G.aGp[0]
+servicebus-1  |       Instantiating service components
+servicebus-1  | [01:58:11 WRN] <Trc Id="60006" Ch="Debug" Lvl="Warning" Kw="1000000000011110" UTC="2026-12-13T01:58:11.224Z" Msg="An exception was handled at TenantCacheComponent.OnEndRefresh. Exception message ExceptionId: 7a5c1d94-3856-4f9d-8fe1-540d4c99a104-System.PlatformNotSupportedException: Operation is not supported on this platform.&#xA;   at System.EventHandler.BeginInvoke(Object sender, EventArgs e, AsyncCallback callback, Object object)&#xA;   at a.d.adq.aE(IAsyncResult)." />
+servicebus-1  | [01:58:11 WRN] <Trc Id="60000" Ch="Operational" Lvl="Warning" Kw="4000000000011110" UTC="2026-12-13T01:58:11.246Z" Msg="Exception occurred while creating performance counters. Exception message &amp;apos;System.PlatformNotSupportedException: Performance Counters are not supported on this platform.&#xA;   at System.Diagnostics.PerformanceData.CounterSet..ctor(Guid providerGuid, Guid counterSetGuid, CounterSetInstanceType instanceType)&#xA;   at I.Id.ad()&#xA;   at I.Id.ab()&#xA;   at h.hY.A(PerformanceCounterLevel)&amp;apos;." />
+servicebus-1  | [01:58:11 WRN] <Trc Id="60000" Ch="Operational" Lvl="Warning" Kw="4000000000011110" UTC="2026-12-13T01:58:11.783Z" Msg="Exception occurred while creating performance counters. Exception message &amp;apos;System.PlatformNotSupportedException: Performance Counters are not supported on this platform.&#xA;   at System.Diagnostics.PerformanceData.CounterSet..ctor(Guid providerGuid, Guid counterSetGuid, CounterSetInstanceType instanceType)&#xA;   at I.Ib.ab()&#xA;   at h.hY.A(PerformanceCounterLevel)&amp;apos;." />
+servicebus-1  | [01:58:11 FTL] <Trc Id="30718" Ch="Operational" Lvl="Critical" Kw="4000000000010009" UTC="2026-12-13T01:58:11.802Z" Msg="TrackingId: a2b785dc-8849-4c5d-9a60-e46ecc08a9c4_G0, SubsystemId: NoSystemTracker. Server GC is disabled" />
+servicebus-1  | [01:58:11 WRN] <Trc Id="60000" Ch="Operational" Lvl="Warning" Kw="4000000000011110" UTC="2026-12-13T01:58:11.867Z" Msg="Exception occurred while creating performance counters. Exception message &amp;apos;System.PlatformNotSupportedException: Performance Counters are not supported on this platform.&#xA;   at System.Diagnostics.PerformanceData.CounterSet..ctor(Guid providerGuid, Guid counterSetGuid, CounterSetInstanceType instanceType)&#xA;   at I.Ie.aC()&#xA;   at I.Ie.ab()&#xA;   at h.hY.A(PerformanceCounterLevel)&amp;apos;." />
+servicebus-1  | [01:58:11 WRN] <Trc Id="60006" Ch="Debug" Lvl="Warning" Kw="1000000000011110" UTC="2026-12-13T01:58:11.917Z" Msg="An exception was handled at TenantCache.OnEndRefresh. Exception message System.PlatformNotSupportedException: Operation is not supported on this platform.&#xA;   at System.EventHandler.BeginInvoke(Object sender, EventArgs e, AsyncCallback callback, Object object)&#xA;   at T.TC.A(IAsyncResult)." />
+servicebus-1  | [01:58:12 WRN] <Trc Id="30504" Ch="Operational" Lvl="Warning" Kw="4000000000000100" UTC="2026-12-13T01:58:12.081Z" Msg="SQL command processing error. Database info: Server = sqlserver,1433, DatabaseName = SbMessageContainerDatabase00001. Exception: command text: [dbo].[GetEntityWithAssociatedInfo], exception = ExceptionId: 4383d1f9-2643-43d4-877b-42cd4d7155c9-Entity &amp;apos;Microsoft.ServiceBus.MessageContainer:Queue:BufferQueue-1&amp;apos; was not found. To know more visit https://aka.ms/sbResourceMgrExceptions. . TrackingId: e857e97c-52f1-45cb-8ee1-336a3d4cc8e2_G0, SubsystemId: NoSystemTracker." />
+servicebus-1  | [01:58:12 WRN] <Trc Id="32004" Ch="Debug" Lvl="Warning" Kw="1000000000000100" UTC="2026-12-13T01:58:12.082Z" Msg="TrackingId: 2082a176-9dfb-411d-bd04-2005ba3431b1_G0, SubsystemId: Microsoft.ServiceBus.MessageContainer:Queue:BufferQueue-1. Failed to add entity data to the cache. Error message = ExceptionId: 4383d1f9-2643-43d4-877b-42cd4d7155c9-f.fT: Entity &amp;apos;Microsoft.ServiceBus.MessageContainer:Queue:BufferQueue-1&amp;apos; was not found. To know more visit https://aka.ms/sbResourceMgrExceptions. ." />
+servicebus-1  | [01:58:12 ERR] <Trc Id="31110" Ch="Debug" Lvl="Error" Kw="1000000000001118" UTC="2026-12-13T01:58:12.084Z" Msg="MessageEntity instance creation failed. Entity name = Microsoft.ServiceBus.MessageContainer:Queue:BufferQueue-1, Container:1, error = ExceptionId: 4383d1f9-2643-43d4-877b-42cd4d7155c9-f.fT: Entity &amp;apos;Microsoft.ServiceBus.MessageContainer:Queue:BufferQueue-1&amp;apos; was not found. To know more visit https://aka.ms/sbResourceMgrExceptions. , details = 2026-12-13T01:58:12.066-&amp;gt;1:MEM.OCI-GetInfo-&amp;gt;18:MEM.OCI-F." />
+servicebus-1  | [01:58:12 WRN] <Trc Id="60000" Ch="Operational" Lvl="Warning" Kw="4000000000011110" UTC="2026-12-13T01:58:12.269Z" Msg="Exception occurred while creating performance counters. Exception message &amp;apos;System.PlatformNotSupportedException: Performance Counters are not supported on this platform.&#xA;   at System.Diagnostics.PerformanceData.CounterSet..ctor(Guid providerGuid, Guid counterSetGuid, CounterSetInstanceType instanceType)&#xA;   at I.IC.ac()&#xA;   at I.IC.ab()&#xA;   at h.hY.A(PerformanceCounterLevel)&amp;apos;." />
+servicebus-1  | info: a.G.aGX[0]
+servicebus-1  |       ServiceBus Emulator is launching with config :{"Namespaces":[{"Name":"sbemulatorns","Queues":[{"Name":"approval-notifications","Properties":{"DeadLetteringOnMessageExpiration":true,"DefaultMessageTimeToLive":"PT1H","DuplicateDetectionHistoryTimeWindow":"PT5M","ForwardDeadLetteredMessagesTo":"","ForwardTo":"","LockDuration":"PT30S","MaxDeliveryCount":5,"RequiresDuplicateDetection":true,"RequiresSession":false}},{"Name":"workflow-events","Properties":{"DeadLetteringOnMessageExpiration":true,"DefaultMessageTimeToLive":"PT1H","DuplicateDetectionHistoryTimeWindow":"PT5M","ForwardDeadLetteredMessagesTo":"","ForwardTo":"","LockDuration":"PT30S","MaxDeliveryCount":5,"RequiresDuplicateDetection":true,"RequiresSession":false}}],"Topics":[]}],"Logging":{"Type":"Console"}}
+servicebus-1  | info: a.G.aGX[0]
+servicebus-1  |       Creating user defined entities for SB Emulator
+servicebus-1  | info: a.G.aGX[0]
+servicebus-1  |       Creating queue: approval-notifications 
+servicebus-1  | info: a.G.aGX[0]
+servicebus-1  |       Creating queue: workflow-events 
+servicebus-1  | info: a.G.aGX[0]
+servicebus-1  |       Triggering Entity Sync
+servicebus-1  | info: a.G.aGX[0]
+servicebus-1  |       Entity Sync complete; Operation Result:True
+servicebus-1  | info: a.G.aGX[0]
+servicebus-1  |       User defined entities created for SB Emulator
+servicebus-1  | info: Microsoft.Hosting.Lifetime[0]
+servicebus-1  |       Application started. Press Ctrl+C to shut down.
+servicebus-1  | info: Microsoft.Hosting.Lifetime[0]
+servicebus-1  |       Hosting environment: Production
+servicebus-1  | info: Microsoft.Hosting.Lifetime[0]
+servicebus-1  |       Content root path: /ServiceBus_Emulator
+servicebus-1  | info: a.G.aGp[0]
+servicebus-1  |       Emulator Service is Successfully Up! ; Use connection string: "Endpoint=sb://localhost;SharedAccessKeyName=RootManageSharedAccessKey;SharedAccessKey=SAS_KEY_VALUE;UseDevelopmentEmulator=true;". For more networking-options refer: "https://github.com/Azure/azure-service-bus-emulator-installer?tab=readme-ov-file#interact-with-the-emulator"
+servicebus-1  | [01:58:19 WRN] <Trc Id="60004" Ch="Debug" Lvl="Warning" Kw="1000000000011110" UTC="2026-12-13T01:58:19.349Z" Msg="Details: ShouldUseWindowsFabricResolver: Not using SF-based resolver, which is very unexpected. We should almost always use a ServiceFabric-based resolver. ContainerId = 1, useWindowsFabric = True, windowsFabricOnWindowsAzure = True.." />
+servicebus-1  | [01:58:19 WRN] <Trc Id="60004" Ch="Debug" Lvl="Warning" Kw="1000000000011110" UTC="2026-12-13T01:58:19.355Z" Msg="Details: ShouldUseWindowsFabricResolver: Not using SF-based resolver, which is very unexpected. We should almost always use a ServiceFabric-based resolver. ContainerId = 1, useWindowsFabric = True, windowsFabricOnWindowsAzure = True.." />
+servicebus-1  | [01:58:58 WRN] <Trc Id="60004" Ch="Debug" Lvl="Warning" Kw="1000000000011110" UTC="2026-12-13T01:58:58.355Z" Msg="Details: ShouldUseWindowsFabricResolver: Not using SF-based resolver, which is very unexpected. We should almost always use a ServiceFabric-based resolver. ContainerId = 1, useWindowsFabric = True, windowsFabricOnWindowsAzure = True.." />
+servicebus-1  | [01:58:58 WRN] <Trc Id="60004" Ch="Debug" Lvl="Warning" Kw="1000000000011110" UTC="2026-12-13T01:58:58.599Z" Msg="Details: ShouldUseWindowsFabricResolver: Not using SF-based resolver, which is very unexpected. We should almost always use a ServiceFabric-based resolver. ContainerId = 1, useWindowsFabric = True, windowsFabricOnWindowsAzure = True.." />
+servicebus-1  | [02:01:11 WRN] <Trc Id="40065" Ch="Debug" Lvl="Warning" Kw="1000000000001008" UTC="2026-12-13T02:01:11.820Z" Msg="TrackingId: 0b067125-8d8a-4782-bc9c-39237acfab2b, SubsystemId: NoSystemTracker, Gateway: A management exception occurred. Details: ExceptionId: 196c5230-e4c9-4f21-8a06-3300f87d84bd-System.NotImplementedException: The method or operation is not implemented.&#xA;   at a.G.aGt.B(AsyncCallback, Object)&#xA;   at p.pV.F.A.A(F, TimeSpan, AsyncCallback, Object)&#xA;   at c.cA`1.A(CurrentThreadType)" />
+servicebus-1  | [02:01:11 ERR] <Trc Id="40104" Ch="Debug" Lvl="Error" Kw="1000000000001000" UTC="2026-12-13T02:01:11.822Z" Msg="Gateway Management: TrackingId: 0b067125-8d8a-4782-bc9c-39237acfab2b, SubsystemId: NoSystemTracker, Details: GatewayExceptionDetail: StatusCode: &amp;apos;InternalServerError&amp;apos;, Message: Internal Server Error. To know more visit https://aka.ms/sbResourceMgrExceptions. ., Original exception: ExceptionId: 196c5230-e4c9-4f21-8a06-3300f87d84bd-System.NotImplementedException: The method or operation is not implemented." />
+servicebus-1  | [02:01:11 ERR] <Trc Id="40064" Ch="Debug" Lvl="Error" Kw="1000000000001008" UTC="2026-12-13T02:01:11.823Z" Msg="TrackingId: 0b067125-8d8a-4782-bc9c-39237acfab2b, SubsystemId: NoSystemTracker, Gateway: A management exception occurred. Exception: ExceptionId: 9682b247-9012-4da2-af22-909f0bd12102-M.MD: Internal Server Error. To know more visit https://aka.ms/sbResourceMgrExceptions. &#xA; ---&amp;gt; System.NotImplementedException: The method or operation is not implemented.&#xA;   at a.G.aGt.B(AsyncCallback, Object)&#xA;   at p.pV.F.A.A(F, TimeSpan, AsyncCallback, Object)&#xA;   at c.cA`1.A(CurrentThreadType)&#xA;   --- End of inner exception stack trace ---&#xA;   at e.eL.C[TAsyncResult](IAsyncResult)&#xA;   at p.pV.F.A(IAsyncResult)&#xA;   at p.pV.aD(IAsyncResult)&#xA;   at p.pV.ad(IAsyncResult)" />
+servicebus-1  | [02:01:12 FTL] <Trc Id="30588" Ch="Operational" Lvl="Critical" Kw="4000000000000100" UTC="2026-12-13T02:01:12.316Z" Msg="ContainerId: 1 failed to report load to Winfab runtime.  Exception Details: ExceptionId: e653e035-38d3-4b56-96cb-dc85bf56992a-System.ArgumentException: Service &amp;apos;q.qN&amp;apos; not found.&#xA;   at P.PZ.A[A]()&#xA;   at a.B.aBa.aJ()&#xA;   at a.B.aBa.A(Object)" />
+servicebus-1  | [02:01:55 WRN] <Trc Id="60004" Ch="Debug" Lvl="Warning" Kw="1000000000011110" UTC="2026-12-13T02:01:55.351Z" Msg="Details: ShouldUseWindowsFabricResolver: Not using SF-based resolver, which is very unexpected. We should almost always use a ServiceFabric-based resolver. ContainerId = 1, useWindowsFabric = True, windowsFabricOnWindowsAzure = True.." />
+servicebus-1  | [02:01:55 WRN] <Trc Id="60004" Ch="Debug" Lvl="Warning" Kw="1000000000011110" UTC="2026-12-13T02:01:55.351Z" Msg="Details: ShouldUseWindowsFabricResolver: Not using SF-based resolver, which is very unexpected. We should almost always use a ServiceFabric-based resolver. ContainerId = 1, useWindowsFabric = True, windowsFabricOnWindowsAzure = True.." />
+servicebus-1  | [02:01:59 WRN] <Trc Id="60004" Ch="Debug" Lvl="Warning" Kw="1000000000011110" UTC="2026-12-13T02:01:59.312Z" Msg="Details: ShouldUseWindowsFabricResolver: Not using SF-based resolver, which is very unexpected. We should almost always use a ServiceFabric-based resolver. ContainerId = 1, useWindowsFabric = True, windowsFabricOnWindowsAzure = True.." />
+servicebus-1  | [02:01:59 WRN] <Trc Id="60004" Ch="Debug" Lvl="Warning" Kw="1000000000011110" UTC="2026-12-13T02:01:59.384Z" Msg="Details: ShouldUseWindowsFabricResolver: Not using SF-based resolver, which is very unexpected. We should almost always use a ServiceFabric-based resolver. ContainerId = 1, useWindowsFabric = True, windowsFabricOnWindowsAzure = True.." />
+servicebus-1  | [02:04:11 WRN] <Trc Id="40065" Ch="Debug" Lvl="Warning" Kw="1000000000001008" UTC="2026-12-13T02:04:11.816Z" Msg="TrackingId: 0b067125-8d8a-4782-bc9c-39237acfab2b, SubsystemId: NoSystemTracker, Gateway: A management exception occurred. Details: ExceptionId: f71fc920-1c0d-42fa-8918-2d8d542a9919-System.NotImplementedException: The method or operation is not implemented.&#xA;   at a.G.aGt.B(AsyncCallback, Object)&#xA;   at p.pV.F.A.A(F, TimeSpan, AsyncCallback, Object)&#xA;   at c.cA`1.A(CurrentThreadType)" />
+servicebus-1  | [02:04:11 ERR] <Trc Id="40104" Ch="Debug" Lvl="Error" Kw="1000000000001000" UTC="2026-12-13T02:04:11.816Z" Msg="Gateway Management: TrackingId: 0b067125-8d8a-4782-bc9c-39237acfab2b, SubsystemId: NoSystemTracker, Details: GatewayExceptionDetail: StatusCode: &amp;apos;InternalServerError&amp;apos;, Message: Internal Server Error. To know more visit https://aka.ms/sbResourceMgrExceptions. ., Original exception: ExceptionId: f71fc920-1c0d-42fa-8918-2d8d542a9919-System.NotImplementedException: The method or operation is not implemented." />
+servicebus-1  | [02:04:11 ERR] <Trc Id="40064" Ch="Debug" Lvl="Error" Kw="1000000000001008" UTC="2026-12-13T02:04:11.817Z" Msg="TrackingId: 0b067125-8d8a-4782-bc9c-39237acfab2b, SubsystemId: NoSystemTracker, Gateway: A management exception occurred. Exception: ExceptionId: 212611ee-96bc-4071-a92e-d14944cf56bb-M.MD: Internal Server Error. To know more visit https://aka.ms/sbResourceMgrExceptions. &#xA; ---&amp;gt; System.NotImplementedException: The method or operation is not implemented.&#xA;   at a.G.aGt.B(AsyncCallback, Object)&#xA;   at p.pV.F.A.A(F, TimeSpan, AsyncCallback, Object)&#xA;   at c.cA`1.A(CurrentThreadType)&#xA;   --- End of inner exception stack trace ---&#xA;   at e.eL.C[TAsyncResult](IAsyncResult)&#xA;   at p.pV.F.A(IAsyncResult)&#xA;   at p.pV.aD(IAsyncResult)&#xA;   at p.pV.ad(IAsyncResult)" />
+servicebus-1  | [02:04:12 FTL] <Trc Id="30588" Ch="Operational" Lvl="Critical" Kw="4000000000000100" UTC="2026-12-13T02:04:12.306Z" Msg="ContainerId: 1 failed to report load to Winfab runtime.  Exception Details: ExceptionId: a566a9cc-eaa4-4f48-a8bd-8ebb56bd0f17-System.ArgumentException: Service &amp;apos;q.qN&amp;apos; not found.&#xA;   at P.PZ.A[A]()&#xA;   at a.B.aBa.aJ()&#xA;   at a.B.aBa.A(Object)" />
+db-1          | 2026-12-13 01:57:53+00:00 [Note] [Entrypoint]: Entrypoint script for MySQL Server 8.4.13-1.el9 started.
+db-1          | 2026-12-13 01:57:54+00:00 [Note] [Entrypoint]: Switching to dedicated user 'mysql'
+db-1          | 2026-12-13 01:57:54+00:00 [Note] [Entrypoint]: Entrypoint script for MySQL Server 8.4.13-1.el9 started.
+db-1          | 2026-12-13 01:57:54+00:00 [Note] [Entrypoint]: Initializing database files
+db-1          | 2026-12-13T01:57:54.443536Z 0 [System] [MY-015017] [Server] MySQL Server Initialization - start.
+db-1          | 2026-12-13T01:57:54.445244Z 0 [System] [MY-013169] [Server] /usr/sbin/mysqld (mysqld 8.4.13) initializing of server in progress as process 80
+db-1          | 2026-12-13T01:57:54.445246Z 0 [System] [MY-015150] [Server] Server version with update: '8.4.13.0'
+db-1          | 2026-12-13T01:57:54.455331Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+db-1          | 2026-12-13T01:57:54.968038Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+db-1          | 2026-12-13T01:57:56.585492Z 6 [Warning] [MY-010453] [Server] root@localhost is created with an empty password ! Please consider switching off the --initialize-insecure option.
+db-1          | 2026-12-13T01:57:59.019632Z 0 [System] [MY-015018] [Server] MySQL Server Initialization - end.
+db-1          | 2026-12-13 01:57:59+00:00 [Note] [Entrypoint]: Database files initialized
+db-1          | 2026-12-13 01:57:59+00:00 [Note] [Entrypoint]: Starting temporary server
+db-1          | 2026-12-13T01:57:59.144019Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+db-1          | 2026-12-13T01:57:59.520388Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.4.13) starting as process 137
+db-1          | 2026-12-13T01:57:59.520392Z 0 [System] [MY-015150] [Server] Server version with update: '8.4.13.0'
+db-1          | 2026-12-13T01:57:59.544396Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+db-1          | 2026-12-13T01:58:00.043337Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+db-1          | 2026-12-13T01:58:00.501122Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+db-1          | 2026-12-13T01:58:00.501175Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+db-1          | 2026-12-13T01:58:00.505416Z 0 [Warning] [MY-011810] [Server] Insecure configuration for --pid-file: Location '/var/run/mysqld' in the path is accessible to all OS users. Consider choosing a different directory.
+db-1          | 2026-12-13T01:58:00.539709Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Socket: /var/run/mysqld/mysqlx.sock
+db-1          | 2026-12-13T01:58:00.539895Z 0 [System] [MY-010931] [Server] /usr/sbin/mysqld: ready for connections. Version: '8.4.13'  socket: '/var/run/mysqld/mysqld.sock'  port: 0  MySQL Community Server - GPL.
+db-1          | 2026-12-13 01:58:00+00:00 [Note] [Entrypoint]: Temporary server started.
+db-1          | '/var/lib/mysql/mysql.sock' -> '/var/run/mysqld/mysqld.sock'
+db-1          | 2026-12-13 01:58:02+00:00 [Note] [Entrypoint]: Creating database click2approve
+db-1          | 2026-12-13 01:58:02+00:00 [Note] [Entrypoint]: Creating user user
+db-1          | 2026-12-13 01:58:02+00:00 [Note] [Entrypoint]: Giving user user access to schema click2approve
+db-1          | 
+db-1          | 2026-12-13 01:58:02+00:00 [Note] [Entrypoint]: Stopping temporary server
+db-1          | 2026-12-13T01:58:02.562457Z 13 [System] [MY-013172] [Server] Received SHUTDOWN from user root. Shutting down mysqld (Version: 8.4.13).
+db-1          | 2026-12-13T01:58:03.824513Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.4.13)  MySQL Community Server - GPL.
+db-1          | 2026-12-13T01:58:03.824571Z 0 [System] [MY-015016] [Server] MySQL Server - end.
+db-1          | 2026-12-13 01:58:04+00:00 [Note] [Entrypoint]: Temporary server stopped
+db-1          | 
+db-1          | 2026-12-13 01:58:04+00:00 [Note] [Entrypoint]: MySQL init process done. Ready for start up.
+db-1          | 
+db-1          | 2026-12-13T01:58:04.585998Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+db-1          | 2026-12-13T01:58:04.928154Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.4.13) starting as process 1
+db-1          | 2026-12-13T01:58:04.928158Z 0 [System] [MY-015150] [Server] Server version with update: '8.4.13.0'
+db-1          | 2026-12-13T01:58:04.936881Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+db-1          | 2026-12-13T01:58:05.410985Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+db-1          | 2026-12-13T01:58:05.772954Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+db-1          | 2026-12-13T01:58:05.773009Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+db-1          | 2026-12-13T01:58:05.778612Z 0 [Warning] [MY-011810] [Server] Insecure configuration for --pid-file: Location '/var/run/mysqld' in the path is accessible to all OS users. Consider choosing a different directory.
+db-1          | 2026-12-13T01:58:05.813478Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060, socket: /var/run/mysqld/mysqlx.sock
+db-1          | 2026-12-13T01:58:05.813645Z 0 [System] [MY-010931] [Server] /usr/sbin/mysqld: ready for connections. Version: '8.4.13'  socket: '/var/run/mysqld/mysqld.sock'  port: 3306  MySQL Community Server - GPL.
+functions-1   | WEBSITES_INCLUDE_CLOUD_CERTS is not set to true.
+functions-1   | 
+sqlserver-1   | SQL Server 2022 will run as non-root by default.
+api-1         | warn: Microsoft.AspNetCore.DataProtection.Repositories.FileSystemXmlRepository[60]
+functions-1   | MS_FUNCTION_LOGS 4,,mesh-placeholder,,RuntimeVersionInventory,Functions.Linux.RuntimeInventory,"runtime=dotnet-isolated;actualVersion=8.0.34;probeStatus=success","Runtime version inventory.",4.1055.300.17,2026-12-13T01:58:17.622Z,,"",,,,,,
+functions-1   | warn: Azure.Core[8]
+functions-1   |       Error response [5f4eb062-f653-42fd-91c9-9e5ebf3151d7] 404 The specified container does not exist. (00.1s)
+functions-1   |       Server:Azurite-Blob/3.37.0
+functions-1   |       x-ms-error-code:ContainerNotFound
+functions-1   |       x-ms-request-id:807e6a2a-1192-48cb-8443-c951239e1142
+functions-1   |       Date:Sun, 13 Dec 2026 01:58:19 GMT
+functions-1   |       Connection:keep-alive
+functions-1   |       Keep-Alive:REDACTED
+functions-1   |       
+sqlserver-1   | This container is running as user mssql.
+sqlserver-1   | To learn more visit https://go.microsoft.com/fwlink/?linkid=2099216.
+api-1         |       Storing keys in a directory '/root/.aspnet/DataProtection-Keys' that may not be persisted outside of the container. Protected data will be unavailable when container is destroyed. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+api-1         | warn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[35]
+api-1         |       No XML encryptor configured. Key {a6612cc1-5e02-43a6-a9f1-0b9c637c7354} may be persisted to storage in unencrypted form.
+api-1         | warn: Microsoft.AspNetCore.Hosting.Diagnostics[15]
+api-1         |       Overriding HTTP_PORTS '8080' and HTTPS_PORTS ''. Binding to values defined by URLS instead 'http://*:5555'.
+sqlserver-1   | 2026-12-13 01:57:57.15 Server      Setup step is copying system data file 'C:\templatedata\master.mdf' to '/var/opt/mssql/data/master.mdf'.
+functions-1   | warn: Azure.Core[8]
+sqlserver-1   | 
+2026-12-13 01:57:57.18 Server      Did not find an existing master data file /var/opt/mssql/data/master.mdf, copying the missing default master and other system database files. If you have moved the database location, but not moved the database files, startup may fail. To repair: shutdown SQL Server, move the master database to configured location, and restart.
+sqlserver-1   | 
+2026-12-13 01:57:57.18 Server      Setup step is copying system data file 'C:\templatedata\mastlog.ldf' to '/var/opt/mssql/data/mastlog.ldf'.
+sqlserver-1   | 
+2026-12-13 01:57:57.19 Server      Setup step is copying system data file 'C:\templatedata\model.mdf' to '/var/opt/mssql/data/model.mdf'.
+sqlserver-1   | 
+2026-12-13 01:57:57.21 Server      Setup step is copying system data file 'C:\templatedata\modellog.ldf' to '/var/opt/mssql/data/modellog.ldf'.
+sqlserver-1   | 
+2026-12-13 01:57:57.23 Server      Setup step is copying system data file 'C:\templatedata\msdbdata.mdf' to '/var/opt/mssql/data/msdbdata.mdf'.
+sqlserver-1   | 
+2026-12-13 01:57:57.27 Server      Setup step is copying system data file 'C:\templatedata\msdblog.ldf' to '/var/opt/mssql/data/msdblog.ldf'.
+sqlserver-1   | 
+2026-12-13 01:57:57.27 Server      Setup step is FORCE copying system data file 'C:\templatedata\model_replicatedmaster.mdf' to '/var/opt/mssql/data/model_replicatedmaster.mdf'.
+functions-1   |       Error response [608042d3-5c4f-4b4a-abb8-d98d01424df4] 404 The specified container does not exist. (00.0s)
+functions-1   |       Server:Azurite-Blob/3.37.0
+sqlserver-1   | 
+2026-12-13 01:57:57.28 Server      Setup step is FORCE copying system data file 'C:\templatedata\model_replicatedmaster.ldf' to '/var/opt/mssql/data/model_replicatedmaster.ldf'.
+sqlserver-1   | 
+2026-12-13 01:57:57.29 Server      Setup step is FORCE copying system data file 'C:\templatedata\model_msdbdata.mdf' to '/var/opt/mssql/data/model_msdbdata.mdf'.
+sqlserver-1   | 
+2026-12-13 01:57:57.32 Server      Setup step is FORCE copying system data file 'C:\templatedata\model_msdblog.ldf' to '/var/opt/mssql/data/model_msdblog.ldf'.
+sqlserver-1   | 
+2026-12-13 01:57:57.34 Server      Microsoft SQL Server 2022 (RTM-CU27-GDR) (KB5126934) - 16.0.4305.5 (X64) 
+sqlserver-1   | 
+	Oct  2 2026 17:28:11 
+functions-1   |       x-ms-error-code:ContainerNotFound
+functions-1   |       x-ms-request-id:29729b91-16dc-4217-8061-fd01e5281422
+functions-1   |       Date:Sun, 13 Dec 2026 01:58:19 GMT
+functions-1   |       Connection:keep-alive
+functions-1   |       Keep-Alive:REDACTED
+functions-1   |       Transfer-Encoding:chunked
+functions-1   |       Content-Type:application/xml
+functions-1   |       
+functions-1   | warn: Azure.Core[8]
+sqlserver-1   | 
+	Copyright (C) 2022 Microsoft Corporation
+sqlserver-1   | 
+	Developer Edition (64-bit) on Linux (Ubuntu 22.04.5 LTS) <X64>
+sqlserver-1   | 
+2026-12-13 01:57:57.34 Server      UTC adjustment: 0:00
+functions-1   |       Error response [90a62281-948f-43d8-b419-7293eadc5d56] 404 The specified container does not exist. (00.0s)
+functions-1   |       Server:Azurite-Blob/3.37.0
+sqlserver-1   | 
+2026-12-13 01:57:57.34 Server      (c) Microsoft Corporation.
+sqlserver-1   | 
+2026-12-13 01:57:57.35 Server      All rights reserved.
+sqlserver-1   | 
+2026-12-13 01:57:57.35 Server      Server process ID is 488.
+sqlserver-1   | 
+2026-12-13 01:57:57.35 Server      Logging SQL Server messages in file '/var/opt/mssql/log/errorlog'.
+sqlserver-1   | 
+2026-12-13 01:57:57.35 Server      Registry startup parameters: 
+sqlserver-1   | 
+	 -d /var/opt/mssql/data/master.mdf
+sqlserver-1   | 
+	 -l /var/opt/mssql/data/mastlog.ldf
+sqlserver-1   | 
+	 -e /var/opt/mssql/log/errorlog
+sqlserver-1   | 
+2026-12-13 01:57:57.35 Server      SQL Server detected 1 sockets with 8 cores per socket and 16 logical processors per socket, 16 total logical processors; using 16 logical processors based on SQL Server licensing. This is an informational message; no user action is required.
+sqlserver-1   | 
+2026-12-13 01:57:57.35 Server      SQL Server is starting at normal priority base (=7). This is an informational message only. No user action is required.
+sqlserver-1   | 
+2026-12-13 01:57:57.35 Server      Detected 1639 MB of RAM, 1362 MB of available memory, 1362 MB of available page file. This is an informational message; no user action is required.
+sqlserver-1   | 
+2026-12-13 01:57:57.35 Server      Using conventional memory in the memory manager.
+sqlserver-1   | 
+2026-12-13 01:57:57.35 Server      Detected pause instruction latency: 31 cycles.
+sqlserver-1   | 
+2026-12-13 01:57:57.36 Server      SQL Server detected the following NUMA node configuration (NUMA Node number 0, Processor Group number 0, CPU Mask 0x000000000000ffff).
+sqlserver-1   | 
+2026-12-13 01:57:57.36 Server      Page exclusion bitmap is enabled.
+sqlserver-1   | 
+2026-12-13 01:57:57.43 Server      Buffer pool extension is not supported on Linux platform.
+sqlserver-1   | 
+2026-12-13 01:57:57.43 Server      Buffer Pool: Allocating 2097152 bytes for 209746 hashPages.
+sqlserver-1   | 
+2026-12-13 01:57:57.53 Server      Buffer pool extension is already disabled. No action is necessary.
+sqlserver-1   | 
+2026-12-13 01:57:57.83 Server      Installing Client TLS certificates to the store.
+sqlserver-1   | 
+2026-12-13 01:57:57.84 Server      CPU vectorization level(s) detected:  SSE SSE2 SSE3 SSSE3 SSE41 SSE42 AVX AVX2 POPCNT BMI1 BMI2
+sqlserver-1   | 
+2026-12-13 01:57:57.91 Server      Successfully initialized the TLS configuration. Allowed TLS protocol versions are ['1.0 1.1 1.2']. Allowed TLS ciphers are ['ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-AES128-SHA256:ECDHE-ECDSA-AES256-SHA384:ECDHE-ECDSA-AES256-SHA:ECDHE-ECDSA-AES128-SHA:AES256-GCM-SHA384:AES128-GCM-SHA256:AES256-SHA256:AES128-SHA256:AES256-SHA:AES128-SHA:!DHE-RSA-AES256-GCM-SHA384:!DHE-RSA-AES128-GCM-SHA256:!DHE-RSA-AES256-SHA:!DHE-RSA-AES128-SHA'].
+sqlserver-1   | 
+2026-12-13 01:57:57.93 Server      Query Store settings initialized with enabled = 1, 
+sqlserver-1   | 
+2026-12-13 01:57:57.95 Server      The maximum number of dedicated administrator connections for this instance is '1'
+sqlserver-1   | 
+2026-12-13 01:57:57.96 Server      Node configuration: node 0: CPU mask: 0x000000000000ffff:0 Active CPU mask: 0x000000000000ffff:0. This message provides a description of the NUMA configuration for this computer. This is an informational message only. No user action is required.
+api-1         | warn: Microsoft.AspNetCore.DataProtection.Repositories.FileSystemXmlRepository[60]
+api-1         |       Storing keys in a directory '/root/.aspnet/DataProtection-Keys' that may not be persisted outside of the container. Protected data will be unavailable when container is destroyed. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+api-1         | warn: Microsoft.AspNetCore.Hosting.Diagnostics[15]
+api-1         |       Overriding HTTP_PORTS '8080' and HTTPS_PORTS ''. Binding to values defined by URLS instead 'http://*:5555'.
+functions-1   |       x-ms-error-code:ContainerNotFound
+functions-1   |       x-ms-request-id:eff65181-169b-4058-881d-b60583e8a0e0
+functions-1   |       Date:Sun, 13 Dec 2026 01:58:19 GMT
+functions-1   |       Connection:keep-alive
+functions-1   |       Keep-Alive:REDACTED
+functions-1   |       Transfer-Encoding:chunked
+functions-1   |       Content-Type:application/xml
+functions-1   |       
+functions-1   | warn: Azure.Core[8]
+functions-1   |       Error response [d4dfd50b-4c4d-4f40-b78f-bb4764e52c7d] 404 The specified container does not exist. (00.0s)
+functions-1   |       Server:Azurite-Blob/3.37.0
+functions-1   |       x-ms-error-code:ContainerNotFound
+functions-1   |       x-ms-request-id:13266689-dbe6-4373-80fc-4c406b6bd032
+functions-1   |       Date:Sun, 13 Dec 2026 01:58:19 GMT
+functions-1   |       Connection:keep-alive
+functions-1   |       Keep-Alive:REDACTED
+functions-1   |       
+functions-1   | warn: Azure.Core[8]
+functions-1   |       Error response [abe0ec7e-6c60-476c-8926-a2818a6f2a2c] 404 The specified container does not exist. (00.0s)
+functions-1   |       Server:Azurite-Blob/3.37.0
+functions-1   |       x-ms-error-code:ContainerNotFound
+sqlserver-1   | 
+2026-12-13 01:57:57.97 Server      Using dynamic lock allocation.  Initial allocation of 2500 Lock blocks and 5000 Lock Owner blocks per node.  This is an informational message only.  No user action is required.
+sqlserver-1   | 
+2026-12-13 01:57:57.97 Server      Lock partitioning is enabled.  This is an informational message only. No user action is required.
+sqlserver-1   | 
+2026-12-13 01:57:58.00 Server      In-Memory OLTP initialized on lowend machine.
+sqlserver-1   | 
+2026-12-13 01:57:58.05 Server      [INFO] Created Extended Events session 'hkenginexesession'
+sqlserver-1   | 
+2026-12-13 01:57:58.05 Server      Database Instant File Initialization: enabled. For security and performance considerations see the topic 'Database Instant File Initialization' in SQL Server Books Online. This is an informational message only. No user action is required.
+sqlserver-1   | 
+ForceFlush is enabled for this instance. 
+sqlserver-1   | 
+2026-12-13 01:57:58.06 Server      Total Log Writer threads: 2. This is an informational message; no user action is required.
+sqlserver-1   | 
+2026-12-13 01:57:58.07 Server      clwb is selected for pmem flush operation.
+functions-1   |       x-ms-request-id:3c039e16-4a1b-4503-bcfd-0ad8d43343d4
+sqlserver-1   | 
+2026-12-13 01:57:58.07 Server      Software Usage Metrics is disabled.
+sqlserver-1   | 
+Failed to open password policy registry path. Using default password policy values.2026-12-13 01:57:58.09 Server      CLR version v4.0.30319 loaded.
+sqlserver-1   | 
+2026-12-13 01:57:58.09 spid43s     [1]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+sqlserver-1   | 
+2026-12-13 01:57:58.09 spid43s     Starting up database 'master'.
+sqlserver-1   | 
+BulkAdmin AllowedPathsList cleared (path filtering disabled)ForceFlush feature is enabled for log durability.
+sqlserver-1   | 
+2026-12-13 01:57:58.26 spid43s     Converting database 'master' from version 927 to the current version 957.
+sqlserver-1   | 
+2026-12-13 01:57:58.26 spid43s     Database 'master' running the upgrade step from version 927 to version 928.
+sqlserver-1   | 
+2026-12-13 01:57:58.30 spid43s     Database 'master' running the upgrade step from version 928 to version 929.
+sqlserver-1   | 
+2026-12-13 01:57:58.32 spid43s     Database 'master' running the upgrade step from version 929 to version 930.
+sqlserver-1   | 
+2026-12-13 01:57:58.33 spid43s     Database 'master' running the upgrade step from version 930 to version 931.
+sqlserver-1   | 
+2026-12-13 01:57:58.34 spid43s     Database 'master' running the upgrade step from version 931 to version 932.
+sqlserver-1   | 
+2026-12-13 01:57:58.36 spid43s     Database 'master' running the upgrade step from version 932 to version 933.
+azurite-1     | Azurite Blob service is starting at http://0.0.0.0:10000
+azurite-1     | Azurite Blob service is successfully listening at http://0.0.0.0:10000
+azurite-1     | Azurite Queue service is starting at http://0.0.0.0:10001
+functions-1   |       Date:Sun, 13 Dec 2026 01:58:19 GMT
+azurite-1     | Azurite Queue service is successfully listening at http://0.0.0.0:10001
+sqlserver-1   | 
+2026-12-13 01:57:58.37 spid43s     Database 'master' running the upgrade step from version 933 to version 934.
+sqlserver-1   | 
+2026-12-13 01:57:58.39 spid43s     Database 'master' running the upgrade step from version 934 to version 935.
+azurite-1     | Azurite Table service is starting at http://0.0.0.0:10002
+azurite-1     | Azurite Table service is successfully listening at http://0.0.0.0:10002
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:01:58:19 +0000] "HEAD /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/Host.Functions.CleanupExpiredRequests.Listener HTTP/1.1" 404 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:01:58:19 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/Host.Functions.CleanupExpiredRequests.Listener?comp=lease HTTP/1.1" 404 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:01:58:19 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/Host.Functions.CleanupExpiredRequests.Listener HTTP/1.1" 404 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:01:58:19 +0000] "HEAD /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/Host.Functions.SendReminders.Listener HTTP/1.1" 404 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:01:58:19 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/Host.Functions.SendReminders.Listener?comp=lease HTTP/1.1" 404 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:01:58:19 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts?restype=container HTTP/1.1" 201 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:01:58:19 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/Host.Functions.SendReminders.Listener HTTP/1.1" 201 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:01:58:19 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/Host.Functions.CleanupExpiredRequests.Listener HTTP/1.1" 201 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:01:58:19 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/Host.Functions.SendReminders.Listener?comp=lease HTTP/1.1" 201 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:01:58:19 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/Host.Functions.CleanupExpiredRequests.Listener?comp=lease HTTP/1.1" 201 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:01:58:19 +0000] "GET /devstoreaccount1/azure-webjobs-hosts/timers/3802dbcd0ed1-2137340777/Host.Functions.CleanupExpiredRequests/status HTTP/1.1" 404 -
+functions-1   |       Connection:keep-alive
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:01:58:19 +0000] "GET /devstoreaccount1/azure-webjobs-hosts/timers/3802dbcd0ed1-2137340777/Host.Functions.SendReminders/status HTTP/1.1" 404 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:01:58:19 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts?restype=container HTTP/1.1" 409 -
+sqlserver-1   | 
+2026-12-13 01:57:58.41 Server      Common language runtime (CLR) functionality initialized.
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:01:58:19 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts?restype=container HTTP/1.1" 409 -
+functions-1   |       Keep-Alive:REDACTED
+functions-1   |       Transfer-Encoding:chunked
+sqlserver-1   | 
+2026-12-13 01:57:58.47 Server      External governance manager initialized
+sqlserver-1   | 
+2026-12-13 01:57:58.47 spid43s     Database 'master' running the upgrade step from version 935 to version 936.
+sqlserver-1   | 
+2026-12-13 01:57:58.49 spid43s     Database 'master' running the upgrade step from version 936 to version 937.
+functions-1   |       Content-Type:application/xml
+functions-1   |       
+sqlserver-1   | 
+2026-12-13 01:57:58.50 spid43s     Database 'master' running the upgrade step from version 937 to version 938.
+sqlserver-1   | 
+2026-12-13 01:57:58.51 spid43s     Database 'master' running the upgrade step from version 938 to version 939.
+sqlserver-1   | 
+2026-12-13 01:57:58.52 spid43s     Database 'master' running the upgrade step from version 939 to version 940.
+sqlserver-1   | 
+2026-12-13 01:57:58.53 spid43s     Database 'master' running the upgrade step from version 940 to version 941.
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:01:58:19 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/timers/3802dbcd0ed1-2137340777/Host.Functions.SendReminders/status HTTP/1.1" 201 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:01:58:19 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/timers/3802dbcd0ed1-2137340777/Host.Functions.CleanupExpiredRequests/status HTTP/1.1" 201 -
+sqlserver-1   | 
+2026-12-13 01:57:58.54 spid43s     Database 'master' running the upgrade step from version 941 to version 942.
+sqlserver-1   | 
+2026-12-13 01:57:58.56 spid43s     Database 'master' running the upgrade step from version 942 to version 943.
+sqlserver-1   | 
+2026-12-13 01:57:58.59 spid43s     Database 'master' running the upgrade step from version 943 to version 944.
+sqlserver-1   | 
+2026-12-13 01:57:58.60 spid43s     Database 'master' running the upgrade step from version 944 to version 945.
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:01:58:23 +0000] "HEAD /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/host HTTP/1.1" 404 -
+sqlserver-1   | 
+2026-12-13 01:57:58.61 spid43s     Database 'master' running the upgrade step from version 945 to version 946.
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:01:58:23 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/host?comp=lease HTTP/1.1" 404 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:01:58:23 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/host HTTP/1.1" 201 -
+sqlserver-1   | 
+2026-12-13 01:57:58.63 spid43s     Database 'master' running the upgrade step from version 946 to version 947.
+functions-1   | warn: Azure.Core[8]
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:01:58:23 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/host?comp=lease HTTP/1.1" 201 -
+sqlserver-1   | 
+2026-12-13 01:57:58.64 spid43s     Database 'master' running the upgrade step from version 947 to version 948.
+sqlserver-1   | 
+2026-12-13 01:57:58.65 spid43s     Database 'master' running the upgrade step from version 948 to version 949.
+sqlserver-1   | 
+2026-12-13 01:57:58.66 spid43s     Database 'master' running the upgrade step from version 949 to version 950.
+functions-1   |       Error response [01692dec-32a9-4af3-b8b4-c5621f5f2ce5] 404 The specified blob does not exist. (00.0s)
+sqlserver-1   | 
+2026-12-13 01:57:58.67 spid43s     Database 'master' running the upgrade step from version 950 to version 951.
+sqlserver-1   | 
+2026-12-13 01:57:58.69 spid43s     Database 'master' running the upgrade step from version 951 to version 952.
+functions-1   |       Server:Azurite-Blob/3.37.0
+functions-1   |       x-ms-error-code:BlobNotFound
+functions-1   |       x-ms-request-id:ed27ce2f-27a0-47b6-be15-5a684f30a86d
+sqlserver-1   | 
+2026-12-13 01:57:58.70 spid43s     Database 'master' running the upgrade step from version 952 to version 953.
+sqlserver-1   | 
+2026-12-13 01:57:58.71 spid43s     Database 'master' running the upgrade step from version 953 to version 954.
+functions-1   |       Date:Sun, 13 Dec 2026 01:58:19 GMT
+functions-1   |       Connection:keep-alive
+functions-1   |       Keep-Alive:REDACTED
+functions-1   |       Transfer-Encoding:chunked
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:01:58:23 +0000] "HEAD /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/host HTTP/1.1" 200 0
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:01:58:23 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/host?comp=metadata HTTP/1.1" 200 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:01:58:24 +0000] "GET /devstoreaccount1/azure-webjobs-hosts?restype=container HTTP/1.1" 200 -
+functions-1   |       Content-Type:application/xml
+functions-1   |       
+functions-1   | warn: Azure.Core[8]
+functions-1   |       Error response [94f2f397-c727-4023-8f14-0b634db99923] 404 The specified blob does not exist. (00.0s)
+sqlserver-1   | 
+2026-12-13 01:57:58.72 spid43s     Database 'master' running the upgrade step from version 954 to version 955.
+sqlserver-1   | 
+2026-12-13 01:57:58.74 spid43s     Database 'master' running the upgrade step from version 955 to version 956.
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:01:58:35 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/host?comp=lease HTTP/1.1" 200 -
+functions-1   |       Server:Azurite-Blob/3.37.0
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:01:58:47 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/host?comp=lease HTTP/1.1" 200 -
+sqlserver-1   | 
+2026-12-13 01:57:58.77 spid43s     Database 'master' running the upgrade step from version 956 to version 957.
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:01:58:49 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/Host.Functions.SendReminders.Listener?comp=lease HTTP/1.1" 200 -
+functions-1   |       x-ms-error-code:BlobNotFound
+functions-1   |       x-ms-request-id:a0808888-4c6b-4bd1-898f-d07d0a123d95
+sqlserver-1   | 
+2026-12-13 01:57:58.85 spid46s     [32767]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+sqlserver-1   | 
+2026-12-13 01:57:58.85 spid46s     Starting up database 'mssqlsystemresource'.
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:01:58:49 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/Host.Functions.CleanupExpiredRequests.Listener?comp=lease HTTP/1.1" 200 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:01:58:54 +0000] "GET /devstoreaccount1/azure-webjobs-hosts?restype=container HTTP/1.1" 200 -
+sqlserver-1   | 
+2026-12-13 01:57:58.86 spid46s     The resource database build version is 16.00.4305. This is an informational message only. No user action is required.
+sqlserver-1   | 
+2026-12-13 01:57:58.86 spid54s     Password policy update was successful.
+sqlserver-1   | 
+2026-12-13 01:57:58.89 spid46s     [3]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+sqlserver-1   | 
+2026-12-13 01:57:58.89 spid46s     Starting up database 'model'.
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:01:58:59 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/host?comp=lease HTTP/1.1" 200 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:01:59:11 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/host?comp=lease HTTP/1.1" 200 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:01:59:19 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/Host.Functions.SendReminders.Listener?comp=lease HTTP/1.1" 200 -
+sqlserver-1   | 
+2026-12-13 01:57:58.89 spid43s     [32762]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+sqlserver-1   | 
+2026-12-13 01:57:58.90 spid43s     Starting up database 'model_replicatedmaster'.
+sqlserver-1   | 
+2026-12-13 01:57:58.99 spid46s     Converting database 'model' from version 927 to the current version 957.
+sqlserver-1   | 
+2026-12-13 01:57:58.99 spid46s     Database 'model' running the upgrade step from version 927 to version 928.
+sqlserver-1   | 
+2026-12-13 01:57:59.02 spid46s     Database 'model' running the upgrade step from version 928 to version 929.
+sqlserver-1   | 
+2026-12-13 01:57:59.02 spid43s     Converting database 'model_replicatedmaster' from version 927 to the current version 957.
+sqlserver-1   | 
+2026-12-13 01:57:59.02 spid43s     Database 'model_replicatedmaster' running the upgrade step from version 927 to version 928.
+sqlserver-1   | 
+2026-12-13 01:57:59.04 spid43s     Database 'model_replicatedmaster' running the upgrade step from version 928 to version 929.
+functions-1   |       Date:Sun, 13 Dec 2026 01:58:19 GMT
+functions-1   |       Connection:keep-alive
+functions-1   |       Keep-Alive:REDACTED
+functions-1   |       Transfer-Encoding:chunked
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:01:59:19 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/Host.Functions.CleanupExpiredRequests.Listener?comp=lease HTTP/1.1" 200 -
+functions-1   |       Content-Type:application/xml
+sqlserver-1   | 
+2026-12-13 01:57:59.05 spid46s     Database 'model' running the upgrade step from version 929 to version 930.
+sqlserver-1   | 
+2026-12-13 01:57:59.07 spid46s     Database 'model' running the upgrade step from version 930 to version 931.
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:01:59:23 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/host?comp=lease HTTP/1.1" 200 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:01:59:24 +0000] "GET /devstoreaccount1/azure-webjobs-hosts?restype=container HTTP/1.1" 200 -
+sqlserver-1   | 
+2026-12-13 01:57:59.08 spid46s     Database 'model' running the upgrade step from version 931 to version 932.
+sqlserver-1   | 
+2026-12-13 01:57:59.10 spid46s     Database 'model' running the upgrade step from version 932 to version 933.
+sqlserver-1   | 
+2026-12-13 01:57:59.10 spid43s     Database 'model_replicatedmaster' running the upgrade step from version 929 to version 930.
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:01:59:35 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/host?comp=lease HTTP/1.1" 200 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:01:59:47 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/host?comp=lease HTTP/1.1" 200 -
+sqlserver-1   | 
+2026-12-13 01:57:59.11 spid46s     Database 'model' running the upgrade step from version 933 to version 934.
+functions-1   |       
+functions-1   | warn: Azure.Core[8]
+functions-1   |       Error response [ee639af9-30c0-4b34-bc66-449178e4c7fa] 409 The specified container already exists. (00.0s)
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:01:59:49 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/Host.Functions.SendReminders.Listener?comp=lease HTTP/1.1" 200 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:01:59:49 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/Host.Functions.CleanupExpiredRequests.Listener?comp=lease HTTP/1.1" 200 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:01:59:54 +0000] "GET /devstoreaccount1/azure-webjobs-hosts?restype=container HTTP/1.1" 200 -
+functions-1   |       Server:Azurite-Blob/3.37.0
+functions-1   |       x-ms-error-code:ContainerAlreadyExists
+functions-1   |       x-ms-request-id:b0923f09-6dae-48fe-9d39-2b249ea5d72a
+functions-1   |       Date:Sun, 13 Dec 2026 01:58:19 GMT
+email-mock-1  | email-mock listening on :8080 (delay_ms=150)
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:01:59:59 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/host?comp=lease HTTP/1.1" 200 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:00:00 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts?restype=container HTTP/1.1" 409 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:00:00 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/timers/3802dbcd0ed1-2137340777/Host.Functions.CleanupExpiredRequests/status HTTP/1.1" 201 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:00:11 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/host?comp=lease HTTP/1.1" 200 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:00:19 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/Host.Functions.SendReminders.Listener?comp=lease HTTP/1.1" 200 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:00:19 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/Host.Functions.CleanupExpiredRequests.Listener?comp=lease HTTP/1.1" 200 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:00:23 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/host?comp=lease HTTP/1.1" 200 -
+sqlserver-1   | 
+2026-12-13 01:57:59.11 spid43s     Database 'model_replicatedmaster' running the upgrade step from version 930 to version 931.
+sqlserver-1   | 
+2026-12-13 01:57:59.13 spid46s     Database 'model' running the upgrade step from version 934 to version 935.
+sqlserver-1   | 
+2026-12-13 01:57:59.13 spid43s     Database 'model_replicatedmaster' running the upgrade step from version 931 to version 932.
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:00:24 +0000] "GET /devstoreaccount1/azure-webjobs-hosts?restype=container HTTP/1.1" 200 -
+sqlserver-1   | 
+2026-12-13 01:57:59.14 spid43s     Database 'model_replicatedmaster' running the upgrade step from version 932 to version 933.
+functions-1   |       Connection:keep-alive
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:00:35 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/host?comp=lease HTTP/1.1" 200 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:00:47 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/host?comp=lease HTTP/1.1" 200 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:00:49 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/Host.Functions.SendReminders.Listener?comp=lease HTTP/1.1" 200 -
+functions-1   |       Keep-Alive:REDACTED
+functions-1   |       Transfer-Encoding:chunked
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:00:49 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/Host.Functions.CleanupExpiredRequests.Listener?comp=lease HTTP/1.1" 200 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:00:54 +0000] "GET /devstoreaccount1/azure-webjobs-hosts?restype=container HTTP/1.1" 200 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:00:59 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/host?comp=lease HTTP/1.1" 200 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:01:11 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/host?comp=lease HTTP/1.1" 200 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:01:19 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/Host.Functions.SendReminders.Listener?comp=lease HTTP/1.1" 200 -
+sqlserver-1   | 
+2026-12-13 01:57:59.14 spid46s     Database 'model' running the upgrade step from version 935 to version 936.
+sqlserver-1   | 
+2026-12-13 01:57:59.16 spid46s     Database 'model' running the upgrade step from version 936 to version 937.
+sqlserver-1   | 
+2026-12-13 01:57:59.16 spid43s     Database 'model_replicatedmaster' running the upgrade step from version 933 to version 934.
+sqlserver-1   | 
+2026-12-13 01:57:59.17 spid46s     Database 'model' running the upgrade step from version 937 to version 938.
+sqlserver-1   | 
+2026-12-13 01:57:59.17 spid43s     Database 'model_replicatedmaster' running the upgrade step from version 934 to version 935.
+functions-1   |       Content-Type:application/xml
+sqlserver-1   | 
+2026-12-13 01:57:59.18 spid43s     Database 'model_replicatedmaster' running the upgrade step from version 935 to version 936.
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:01:19 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/Host.Functions.CleanupExpiredRequests.Listener?comp=lease HTTP/1.1" 200 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:01:23 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/host?comp=lease HTTP/1.1" 200 -
+functions-1   |       
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:01:24 +0000] "GET /devstoreaccount1/azure-webjobs-hosts?restype=container HTTP/1.1" 200 -
+functions-1   | warn: Azure.Core[8]
+functions-1   |       Error response [c89bf542-eafd-4e2a-8bab-c59be9667f3d] 409 The specified container already exists. (00.0s)
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:01:35 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/host?comp=lease HTTP/1.1" 200 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:01:47 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/host?comp=lease HTTP/1.1" 200 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:01:49 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/Host.Functions.SendReminders.Listener?comp=lease HTTP/1.1" 200 -
+functions-1   |       Server:Azurite-Blob/3.37.0
+functions-1   |       x-ms-error-code:ContainerAlreadyExists
+functions-1   |       x-ms-request-id:fbf2bd5c-7309-4735-93b2-6d8d10f8e7a3
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:01:49 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/Host.Functions.CleanupExpiredRequests.Listener?comp=lease HTTP/1.1" 200 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:01:55 +0000] "HEAD /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/Host.Functions.CleanupExpiredRequests.Listener HTTP/1.1" 200 0
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:01:55 +0000] "HEAD /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/Host.Functions.SendReminders.Listener HTTP/1.1" 200 0
+functions-1   |       Date:Sun, 13 Dec 2026 01:58:19 GMT
+functions-1   |       Connection:keep-alive
+functions-1   |       Keep-Alive:REDACTED
+functions-1   |       Transfer-Encoding:chunked
+functions-1   |       Content-Type:application/xml
+functions-1   |       
+sqlserver-1   | 
+2026-12-13 01:57:59.19 spid46s     Database 'model' running the upgrade step from version 938 to version 939.
+sqlserver-1   | 
+2026-12-13 01:57:59.20 spid46s     Database 'model' running the upgrade step from version 939 to version 940.
+functions-1   | warn: Azure.Core[8]
+sqlserver-1   | 
+2026-12-13 01:57:59.20 spid43s     Database 'model_replicatedmaster' running the upgrade step from version 936 to version 937.
+functions-1   |       Error response [0a37c4bc-373f-4cb0-a637-4142c825a349] 404 The specified blob does not exist. (00.0s)
+functions-1   |       Server:Azurite-Blob/3.37.0
+functions-1   |       x-ms-error-code:BlobNotFound
+functions-1   |       x-ms-request-id:873a9211-aaa4-474e-abf3-28852a1d0bdc
+sqlserver-1   | 
+2026-12-13 01:57:59.21 spid43s     Database 'model_replicatedmaster' running the upgrade step from version 937 to version 938.
+sqlserver-1   | 
+2026-12-13 01:57:59.21 spid46s     Database 'model' running the upgrade step from version 940 to version 941.
+sqlserver-1   | 
+2026-12-13 01:57:59.23 spid46s     Database 'model' running the upgrade step from version 941 to version 942.
+sqlserver-1   | 
+2026-12-13 01:57:59.23 spid43s     Database 'model_replicatedmaster' running the upgrade step from version 938 to version 939.
+sqlserver-1   | 
+2026-12-13 01:57:59.24 spid46s     Database 'model' running the upgrade step from version 942 to version 943.
+sqlserver-1   | 
+2026-12-13 01:57:59.24 spid43s     Database 'model_replicatedmaster' running the upgrade step from version 939 to version 940.
+functions-1   |       Date:Sun, 13 Dec 2026 01:58:23 GMT
+sqlserver-1   | 
+2026-12-13 01:57:59.26 spid43s     Database 'model_replicatedmaster' running the upgrade step from version 940 to version 941.
+functions-1   |       Connection:keep-alive
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:01:59 +0000] "HEAD /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/host HTTP/1.1" 200 0
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:02:00 +0000] "GET /devstoreaccount1/azure-webjobs-hosts?restype=container HTTP/1.1" 200 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:02:04 +0000] "HEAD /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/host HTTP/1.1" 200 0
+sqlserver-1   | 
+2026-12-13 01:57:59.27 spid46s     Database 'model' running the upgrade step from version 943 to version 944.
+sqlserver-1   | 
+2026-12-13 01:57:59.27 spid43s     Database 'model_replicatedmaster' running the upgrade step from version 941 to version 942.
+sqlserver-1   | 
+2026-12-13 01:57:59.28 spid46s     Database 'model' running the upgrade step from version 944 to version 945.
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:02:04 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/host?comp=lease HTTP/1.1" 201 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:02:04 +0000] "HEAD /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/host HTTP/1.1" 200 0
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:02:04 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/host?comp=metadata HTTP/1.1" 200 -
+sqlserver-1   | 
+2026-12-13 01:57:59.29 spid43s     Database 'model_replicatedmaster' running the upgrade step from version 942 to version 943.
+functions-1   |       Keep-Alive:REDACTED
+functions-1   |       
+functions-1   | warn: Azure.Core[8]
+functions-1   |       Error response [03d1c561-2be2-4445-9653-7f464bdc0a78] 404 The specified blob does not exist. (00.0s)
+functions-1   |       Server:Azurite-Blob/3.37.0
+functions-1   |       x-ms-error-code:BlobNotFound
+sqlserver-1   | 
+2026-12-13 01:57:59.30 spid46s     Database 'model' running the upgrade step from version 945 to version 946.
+sqlserver-1   | 
+2026-12-13 01:57:59.32 spid46s     Database 'model' running the upgrade step from version 946 to version 947.
+sqlserver-1   | 
+2026-12-13 01:57:59.33 spid46s     Database 'model' running the upgrade step from version 947 to version 948.
+sqlserver-1   | 
+2026-12-13 01:57:59.34 spid43s     Database 'model_replicatedmaster' running the upgrade step from version 943 to version 944.
+sqlserver-1   | 
+2026-12-13 01:57:59.35 spid46s     Database 'model' running the upgrade step from version 948 to version 949.
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:02:16 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/host?comp=lease HTTP/1.1" 200 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:02:28 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/host?comp=lease HTTP/1.1" 200 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:02:30 +0000] "GET /devstoreaccount1/azure-webjobs-hosts?restype=container HTTP/1.1" 200 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:02:40 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/host?comp=lease HTTP/1.1" 200 -
+functions-1   |       x-ms-request-id:662f7493-8ce5-4e23-aea0-7f877b4b9c1f
+functions-1   |       Date:Sun, 13 Dec 2026 01:58:23 GMT
+functions-1   |       Connection:keep-alive
+functions-1   |       Keep-Alive:REDACTED
+sqlserver-1   | 
+2026-12-13 01:57:59.36 spid43s     Database 'model_replicatedmaster' running the upgrade step from version 944 to version 945.
+sqlserver-1   | 
+2026-12-13 01:57:59.36 spid46s     Database 'model' running the upgrade step from version 949 to version 950.
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:02:52 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/host?comp=lease HTTP/1.1" 200 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:02:55 +0000] "HEAD /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/Host.Functions.CleanupExpiredRequests.Listener HTTP/1.1" 200 0
+functions-1   |       Transfer-Encoding:chunked
+functions-1   |       Content-Type:application/xml
+functions-1   |       
+functions-1   | warn: Azure.Core[8]
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:02:55 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/Host.Functions.CleanupExpiredRequests.Listener?comp=lease HTTP/1.1" 201 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:02:55 +0000] "GET /devstoreaccount1/azure-webjobs-hosts/timers/3802dbcd0ed1-2137340777/Host.Functions.CleanupExpiredRequests/status HTTP/1.1" 200 113
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:02:55 +0000] "HEAD /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/Host.Functions.SendReminders.Listener HTTP/1.1" 200 0
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:02:55 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/Host.Functions.SendReminders.Listener?comp=lease HTTP/1.1" 201 -
+sqlserver-1   | 
+2026-12-13 01:57:59.38 spid46s     Database 'model' running the upgrade step from version 950 to version 951.
+sqlserver-1   | 
+2026-12-13 01:57:59.38 spid43s     Database 'model_replicatedmaster' running the upgrade step from version 945 to version 946.
+sqlserver-1   | 
+2026-12-13 01:57:59.39 spid43s     Database 'model_replicatedmaster' running the upgrade step from version 946 to version 947.
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:02:55 +0000] "GET /devstoreaccount1/azure-webjobs-hosts/timers/3802dbcd0ed1-2137340777/Host.Functions.SendReminders/status HTTP/1.1" 200 121
+sqlserver-1   | 
+2026-12-13 01:57:59.40 spid46s     Database 'model' running the upgrade step from version 951 to version 952.
+sqlserver-1   | 
+2026-12-13 01:57:59.41 spid43s     Database 'model_replicatedmaster' running the upgrade step from version 947 to version 948.
+sqlserver-1   | 
+2026-12-13 01:57:59.41 spid46s     Database 'model' running the upgrade step from version 952 to version 953.
+sqlserver-1   | 
+2026-12-13 01:57:59.42 spid43s     Database 'model_replicatedmaster' running the upgrade step from version 948 to version 949.
+sqlserver-1   | 
+2026-12-13 01:57:59.43 spid46s     Database 'model' running the upgrade step from version 953 to version 954.
+sqlserver-1   | 
+2026-12-13 01:57:59.44 spid43s     Database 'model_replicatedmaster' running the upgrade step from version 949 to version 950.
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:03:00 +0000] "GET /devstoreaccount1/azure-webjobs-hosts?restype=container HTTP/1.1" 200 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:03:04 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/host?comp=lease HTTP/1.1" 200 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:03:16 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/host?comp=lease HTTP/1.1" 200 -
+functions-1   |       Error response [7629df63-45c8-4fb5-bf9a-33f08a08c7a4] 409 The specified container already exists. (00.0s)
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:03:25 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/Host.Functions.CleanupExpiredRequests.Listener?comp=lease HTTP/1.1" 200 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:03:25 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/Host.Functions.SendReminders.Listener?comp=lease HTTP/1.1" 200 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:03:28 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/host?comp=lease HTTP/1.1" 200 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:03:30 +0000] "GET /devstoreaccount1/azure-webjobs-hosts?restype=container HTTP/1.1" 200 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:03:40 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/host?comp=lease HTTP/1.1" 200 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:03:52 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/host?comp=lease HTTP/1.1" 200 -
+functions-1   |       Server:Azurite-Blob/3.37.0
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:03:55 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/Host.Functions.CleanupExpiredRequests.Listener?comp=lease HTTP/1.1" 200 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:03:55 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/Host.Functions.SendReminders.Listener?comp=lease HTTP/1.1" 200 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:04:00 +0000] "GET /devstoreaccount1/azure-webjobs-hosts?restype=container HTTP/1.1" 200 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:04:04 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/host?comp=lease HTTP/1.1" 200 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:04:16 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/host?comp=lease HTTP/1.1" 200 -
+sqlserver-1   | 
+2026-12-13 01:57:59.45 spid46s     Database 'model' running the upgrade step from version 954 to version 955.
+sqlserver-1   | 
+2026-12-13 01:57:59.46 spid43s     Database 'model_replicatedmaster' running the upgrade step from version 950 to version 951.
+sqlserver-1   | 
+2026-12-13 01:57:59.47 spid46s     Database 'model' running the upgrade step from version 955 to version 956.
+sqlserver-1   | 
+2026-12-13 01:57:59.49 spid43s     Database 'model_replicatedmaster' running the upgrade step from version 951 to version 952.
+sqlserver-1   | 
+2026-12-13 01:57:59.49 spid46s     Database 'model' running the upgrade step from version 956 to version 957.
+sqlserver-1   | 
+2026-12-13 01:57:59.51 spid43s     Database 'model_replicatedmaster' running the upgrade step from version 952 to version 953.
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:04:25 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/Host.Functions.CleanupExpiredRequests.Listener?comp=lease HTTP/1.1" 200 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:04:25 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/Host.Functions.SendReminders.Listener?comp=lease HTTP/1.1" 200 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:04:28 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/host?comp=lease HTTP/1.1" 200 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:04:30 +0000] "GET /devstoreaccount1/azure-webjobs-hosts?restype=container HTTP/1.1" 200 -
+sqlserver-1   | 
+2026-12-13 01:57:59.55 spid43s     Database 'model_replicatedmaster' running the upgrade step from version 953 to version 954.
+sqlserver-1   | 
+2026-12-13 01:57:59.58 spid43s     Database 'model_replicatedmaster' running the upgrade step from version 954 to version 955.
+sqlserver-1   | 
+2026-12-13 01:57:59.58 spid54s     A self-generated certificate was successfully loaded for encryption.
+sqlserver-1   | 
+2026-12-13 01:57:59.59 spid54s     Server is listening on [ 'any' <ipv6> 1433] accept sockets 1.
+sqlserver-1   | 
+2026-12-13 01:57:59.59 spid54s     Server is listening on [ 'any' <ipv4> 1433] accept sockets 1.
+sqlserver-1   | 
+2026-12-13 01:57:59.60 spid43s     Database 'model_replicatedmaster' running the upgrade step from version 955 to version 956.
+sqlserver-1   | 
+2026-12-13 01:57:59.61 Server      Server is listening on [ ::1 <ipv6> 1434] accept sockets 1.
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:04:40 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/host?comp=lease HTTP/1.1" 200 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:04:52 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/host?comp=lease HTTP/1.1" 200 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:04:55 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/Host.Functions.CleanupExpiredRequests.Listener?comp=lease HTTP/1.1" 200 -
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:04:55 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/Host.Functions.SendReminders.Listener?comp=lease HTTP/1.1" 200 -
+functions-1   |       x-ms-error-code:ContainerAlreadyExists
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:05:00 +0000] "GET /devstoreaccount1/azure-webjobs-hosts?restype=container HTTP/1.1" 200 -
+sqlserver-1   | 
+2026-12-13 01:57:59.61 Server      Server is listening on [ 127.0.0.1 <ipv4> 1434] accept sockets 1.
+sqlserver-1   | 
+2026-12-13 01:57:59.61 Server      Dedicated admin connection support was established for listening locally on port 1434.
+sqlserver-1   | 
+2026-12-13 01:57:59.62 spid54s     Server is listening on [ ::1 <ipv6> 1431] accept sockets 1.
+sqlserver-1   | 
+2026-12-13 01:57:59.62 spid54s     Server is listening on [ 127.0.0.1 <ipv4> 1431] accept sockets 1.
+functions-1   |       x-ms-request-id:7316ea32-7f51-47bd-a79c-faa6cefb8169
+functions-1   |       Date:Sun, 13 Dec 2026 02:00:00 GMT
+functions-1   |       Connection:keep-alive
+azurite-1     | 172.19.0.8 - - [13/Dec/2026:02:05:04 +0000] "PUT /devstoreaccount1/azure-webjobs-hosts/locks/3802dbcd0ed1-2137340777/host?comp=lease HTTP/1.1" 200 -
+functions-1   |       Keep-Alive:REDACTED
+functions-1   |       Transfer-Encoding:chunked
+functions-1   |       Content-Type:application/xml
+functions-1   |       
+sqlserver-1   | 
+2026-12-13 01:57:59.62 spid54s     SQL Server is now ready for client connections. This is an informational message; no user action is required.
+sqlserver-1   | 
+2026-12-13 01:57:59.63 spid43s     Database 'model_replicatedmaster' running the upgrade step from version 956 to version 957.
+sqlserver-1   | 
+2026-12-13 01:57:59.79 spid43s     [32761]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+functions-1   | WEBSITES_INCLUDE_CLOUD_CERTS is not set to true.
+sqlserver-1   | 
+2026-12-13 01:57:59.79 spid43s     Starting up database 'model_msdb'.
+sqlserver-1   | 
+2026-12-13 01:57:59.90 spid43s     Converting database 'model_msdb' from version 927 to the current version 957.
+sqlserver-1   | 
+2026-12-13 01:57:59.90 spid43s     Database 'model_msdb' running the upgrade step from version 927 to version 928.
+sqlserver-1   | 
+2026-12-13 01:57:59.92 spid43s     Database 'model_msdb' running the upgrade step from version 928 to version 929.
+sqlserver-1   | 
+2026-12-13 01:57:59.96 spid43s     Database 'model_msdb' running the upgrade step from version 929 to version 930.
+sqlserver-1   | 
+2026-12-13 01:58:00.03 spid43s     Database 'model_msdb' running the upgrade step from version 930 to version 931.
+sqlserver-1   | 
+2026-12-13 01:58:00.04 spid43s     Database 'model_msdb' running the upgrade step from version 931 to version 932.
+sqlserver-1   | 
+2026-12-13 01:58:00.06 spid43s     Database 'model_msdb' running the upgrade step from version 932 to version 933.
+sqlserver-1   | 
+2026-12-13 01:58:00.07 spid43s     Database 'model_msdb' running the upgrade step from version 933 to version 934.
+sqlserver-1   | 
+2026-12-13 01:58:00.09 spid43s     Database 'model_msdb' running the upgrade step from version 934 to version 935.
+sqlserver-1   | 
+2026-12-13 01:58:00.10 spid43s     Database 'model_msdb' running the upgrade step from version 935 to version 936.
+sqlserver-1   | 
+2026-12-13 01:58:00.12 spid43s     Database 'model_msdb' running the upgrade step from version 936 to version 937.
+sqlserver-1   | 
+2026-12-13 01:58:00.13 spid43s     Database 'model_msdb' running the upgrade step from version 937 to version 938.
+sqlserver-1   | 
+2026-12-13 01:58:00.15 spid43s     Database 'model_msdb' running the upgrade step from version 938 to version 939.
+sqlserver-1   | 
+2026-12-13 01:58:00.16 spid43s     Database 'model_msdb' running the upgrade step from version 939 to version 940.
+sqlserver-1   | 
+2026-12-13 01:58:00.18 spid43s     Database 'model_msdb' running the upgrade step from version 940 to version 941.
+sqlserver-1   | 
+2026-12-13 01:58:00.20 spid43s     Database 'model_msdb' running the upgrade step from version 941 to version 942.
+sqlserver-1   | 
+2026-12-13 01:58:00.21 spid43s     Database 'model_msdb' running the upgrade step from version 942 to version 943.
+sqlserver-1   | 
+2026-12-13 01:58:00.26 spid43s     Database 'model_msdb' running the upgrade step from version 943 to version 944.
+sqlserver-1   | 
+2026-12-13 01:58:00.27 spid43s     Database 'model_msdb' running the upgrade step from version 944 to version 945.
+sqlserver-1   | 
+2026-12-13 01:58:00.30 spid43s     Database 'model_msdb' running the upgrade step from version 945 to version 946.
+sqlserver-1   | 
+2026-12-13 01:58:00.31 spid43s     Database 'model_msdb' running the upgrade step from version 946 to version 947.
+sqlserver-1   | 
+2026-12-13 01:58:00.33 spid43s     Database 'model_msdb' running the upgrade step from version 947 to version 948.
+sqlserver-1   | 
+2026-12-13 01:58:00.35 spid43s     Database 'model_msdb' running the upgrade step from version 948 to version 949.
+sqlserver-1   | 
+2026-12-13 01:58:00.37 spid43s     Database 'model_msdb' running the upgrade step from version 949 to version 950.
+sqlserver-1   | 
+2026-12-13 01:58:00.39 spid43s     Database 'model_msdb' running the upgrade step from version 950 to version 951.
+sqlserver-1   | 
+2026-12-13 01:58:00.41 spid43s     Database 'model_msdb' running the upgrade step from version 951 to version 952.
+sqlserver-1   | 
+2026-12-13 01:58:00.42 spid43s     Database 'model_msdb' running the upgrade step from version 952 to version 953.
+sqlserver-1   | 
+2026-12-13 01:58:00.43 spid43s     Database 'model_msdb' running the upgrade step from version 953 to version 954.
+sqlserver-1   | 
+2026-12-13 01:58:00.44 spid43s     Database 'model_msdb' running the upgrade step from version 954 to version 955.
+sqlserver-1   | 
+2026-12-13 01:58:00.45 spid43s     Database 'model_msdb' running the upgrade step from version 955 to version 956.
+sqlserver-1   | 
+2026-12-13 01:58:00.49 spid43s     Database 'model_msdb' running the upgrade step from version 956 to version 957.
+sqlserver-1   | 
+2026-12-13 01:58:00.55 spid43s     Resource governor reconfiguration succeeded.
+sqlserver-1   | 
+2026-12-13 01:58:00.55 spid60s     Attribute synchronization initialized
+sqlserver-1   | 
+2026-12-13 01:58:00.55 spid43s     SQL Server Audit is starting the audits. This is an informational message. No user action is required.
+sqlserver-1   | 
+2026-12-13 01:58:00.55 spid60s     Attribute synchronization manager initialized
+sqlserver-1   | 
+2026-12-13 01:58:00.55 spid43s     SQL Server Audit has started the audits. This is an informational message. No user action is required.
+sqlserver-1   | 
+2026-12-13 01:58:00.58 spid43s     SQL Trace ID 1 was started by login "sa".
+sqlserver-1   | 
+2026-12-13 01:58:00.59 spid43s     Server name is 'b52bcceb71fd'. This is an informational message only. No user action is required.
+sqlserver-1   | 
+2026-12-13 01:58:00.62 spid46s     Clearing tempdb database.
+sqlserver-1   | 
+2026-12-13 01:58:00.62 spid65s     Always On: The availability replica manager is starting. This is an informational message only. No user action is required.
+sqlserver-1   | 
+2026-12-13 01:58:00.62 spid65s     Always On: The availability replica manager is waiting for the instance of SQL Server to allow client connections. This is an informational message only. No user action is required.
+sqlserver-1   | 
+2026-12-13 01:58:00.62 spid68s     [4]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+sqlserver-1   | 
+2026-12-13 01:58:00.62 spid68s     Starting up database 'msdb'.
+sqlserver-1   | 
+2026-12-13 01:58:00.72 spid68s     Converting database 'msdb' from version 927 to the current version 957.
+sqlserver-1   | 
+2026-12-13 01:58:00.72 spid68s     Database 'msdb' running the upgrade step from version 927 to version 928.
+sqlserver-1   | 
+2026-12-13 01:58:00.75 spid68s     Database 'msdb' running the upgrade step from version 928 to version 929.
+sqlserver-1   | 
+2026-12-13 01:58:00.78 spid46s     [2]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+sqlserver-1   | 
+2026-12-13 01:58:00.78 spid46s     Starting up database 'tempdb'.
+sqlserver-1   | 
+2026-12-13 01:58:00.81 spid68s     Database 'msdb' running the upgrade step from version 929 to version 930.
+sqlserver-1   | 
+2026-12-13 01:58:00.84 spid68s     Database 'msdb' running the upgrade step from version 930 to version 931.
+sqlserver-1   | 
+2026-12-13 01:58:00.85 spid46s     The tempdb database has 1 data file(s).
+sqlserver-1   | 
+2026-12-13 01:58:00.86 spid65s     The Service Broker endpoint is in disabled or stopped state.
+sqlserver-1   | 
+2026-12-13 01:58:00.86 spid65s     The Database Mirroring endpoint is in disabled or stopped state.
+sqlserver-1   | 
+2026-12-13 01:58:00.88 spid65s     Service Broker manager has started.
+sqlserver-1   | 
+2026-12-13 01:58:00.89 spid68s     Database 'msdb' running the upgrade step from version 931 to version 932.
+sqlserver-1   | 
+2026-12-13 01:58:00.91 spid68s     Database 'msdb' running the upgrade step from version 932 to version 933.
+sqlserver-1   | 
+2026-12-13 01:58:00.94 spid68s     Database 'msdb' running the upgrade step from version 933 to version 934.
+sqlserver-1   | 
+2026-12-13 01:58:00.96 spid68s     Database 'msdb' running the upgrade step from version 934 to version 935.
+sqlserver-1   | 
+2026-12-13 01:58:00.99 spid68s     Database 'msdb' running the upgrade step from version 935 to version 936.
+sqlserver-1   | 
+2026-12-13 01:58:01.01 spid68s     Database 'msdb' running the upgrade step from version 936 to version 937.
+sqlserver-1   | 
+2026-12-13 01:58:01.03 spid68s     Database 'msdb' running the upgrade step from version 937 to version 938.
+sqlserver-1   | 
+2026-12-13 01:58:01.05 spid68s     Database 'msdb' running the upgrade step from version 938 to version 939.
+sqlserver-1   | 
+2026-12-13 01:58:01.07 spid68s     Database 'msdb' running the upgrade step from version 939 to version 940.
+sqlserver-1   | 
+2026-12-13 01:58:01.09 spid68s     Database 'msdb' running the upgrade step from version 940 to version 941.
+sqlserver-1   | 
+2026-12-13 01:58:01.11 spid68s     Database 'msdb' running the upgrade step from version 941 to version 942.
+sqlserver-1   | 
+2026-12-13 01:58:01.13 spid68s     Database 'msdb' running the upgrade step from version 942 to version 943.
+sqlserver-1   | 
+2026-12-13 01:58:01.19 spid68s     Database 'msdb' running the upgrade step from version 943 to version 944.
+sqlserver-1   | 
+2026-12-13 01:58:01.21 spid68s     Database 'msdb' running the upgrade step from version 944 to version 945.
+sqlserver-1   | 
+2026-12-13 01:58:01.25 spid68s     Database 'msdb' running the upgrade step from version 945 to version 946.
+sqlserver-1   | 
+2026-12-13 01:58:01.28 spid68s     Database 'msdb' running the upgrade step from version 946 to version 947.
+sqlserver-1   | 
+2026-12-13 01:58:01.30 spid68s     Database 'msdb' running the upgrade step from version 947 to version 948.
+sqlserver-1   | 
+2026-12-13 01:58:01.32 spid68s     Database 'msdb' running the upgrade step from version 948 to version 949.
+sqlserver-1   | 
+2026-12-13 01:58:01.34 spid68s     Database 'msdb' running the upgrade step from version 949 to version 950.
+sqlserver-1   | 
+2026-12-13 01:58:01.37 spid68s     Database 'msdb' running the upgrade step from version 950 to version 951.
+sqlserver-1   | 
+2026-12-13 01:58:01.40 spid68s     Database 'msdb' running the upgrade step from version 951 to version 952.
+sqlserver-1   | 
+2026-12-13 01:58:01.42 spid68s     Database 'msdb' running the upgrade step from version 952 to version 953.
+sqlserver-1   | 
+2026-12-13 01:58:01.47 spid68s     Database 'msdb' running the upgrade step from version 953 to version 954.
+sqlserver-1   | 
+2026-12-13 01:58:01.49 spid68s     Database 'msdb' running the upgrade step from version 954 to version 955.
+sqlserver-1   | 
+2026-12-13 01:58:01.51 spid68s     Database 'msdb' running the upgrade step from version 955 to version 956.
+sqlserver-1   | 
+2026-12-13 01:58:01.56 spid68s     Database 'msdb' running the upgrade step from version 956 to version 957.
+sqlserver-1   | 
+2026-12-13 01:58:01.67 spid43s     Recovery is complete. This is an informational message only. No user action is required.
+sqlserver-1   | 
+2026-12-13 01:58:01.69 spid52s     The default language (LCID 0) has been set for engine and full-text services.
+sqlserver-1   | 
+2026-12-13 01:58:02.16 spid52s     The tempdb database has 8 data file(s).
+sqlserver-1   | 
+2026-12-13 01:58:05.07 spid68      [5]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+sqlserver-1   | 
+2026-12-13 01:58:05.08 spid68      Starting up database 'SbGatewayDatabase'.
+sqlserver-1   | 
+2026-12-13 01:58:05.08 spid68      RemoveStaleDbEntries: Cleanup of stale DB entries called for database ID: [5]
+sqlserver-1   | 
+2026-12-13 01:58:05.08 spid68      RemoveStaleDbEntries: Cleanup of stale DB entries skipped because master db is not memory optimized. DbId: 5.
+sqlserver-1   | 
+2026-12-13 01:58:05.11 spid68      Parallel redo is started for database 'SbGatewayDatabase' with worker pool size [8].
+sqlserver-1   | 
+2026-12-13 01:58:05.13 spid68      Parallel redo is shutdown for database 'SbGatewayDatabase' with worker pool size [8].
+sqlserver-1   | 
+2026-12-13 01:58:07.18 spid84      [6]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+sqlserver-1   | 
+2026-12-13 01:58:07.18 spid84      Starting up database 'SbMessageContainerDatabase00001'.
+sqlserver-1   | 
+2026-12-13 01:58:07.18 spid84      RemoveStaleDbEntries: Cleanup of stale DB entries called for database ID: [6]
+sqlserver-1   | 
+2026-12-13 01:58:07.18 spid84      RemoveStaleDbEntries: Cleanup of stale DB entries skipped because master db is not memory optimized. DbId: 6.
+sqlserver-1   | 
+2026-12-13 01:58:07.22 spid84      Parallel redo is started for database 'SbMessageContainerDatabase00001' with worker pool size [8].
+sqlserver-1   | 
+2026-12-13 01:58:07.24 spid84      Parallel redo is shutdown for database 'SbMessageContainerDatabase00001' with worker pool size [8].
+sqlserver-1   | 
+2026-12-13 02:03:07.78 spid51      Attempting to load library 'xplog70.dll' into memory. This is an informational message only. No user action is required.
+sqlserver-1   | 
+2026-12-13 02:03:07.81 spid51      Using 'xplog70.dll' version '2022.160.4305' to execute extended stored procedure 'xp_msver'. This is an informational message only; no user action is required.
+sqlserver-1   | 
+2026-12-13 02:04:36.78 spid51      Using 'dbghelp.dll' version '4.0.5'
